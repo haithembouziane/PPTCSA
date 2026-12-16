@@ -5,6 +5,11 @@
 #   concept:    the general idea. A list means "one or more of these" (OR).
 #               "any" means that the source does not name the symptom.
 #   attributes: details. "?" is a slot: the value code of the patient fills it.
+#   parent:     optional. A more general key (or a list) that is always true when
+#               this key is true. Use it only if the forms do not show the relation:
+#               the script finds the parent itself when a form has all the details
+#               of another form, for example bite {agent: animal} is the parent of
+#               bite {agent: animal, species: snake}.
 #   note:       optional remark for the reader.
 #
 # Status: DRAFT. A clinician must review the types and concepts.
@@ -171,11 +176,13 @@ faiblesse faciale:
   type: symptom
   concept: weakness
   attributes: {location: face_or_eyes}
+  parent: rds_paralys_gen
 
 faiblesse_msmi:
   type: symptom
   concept: weakness
   attributes: {location: both_arms_or_legs}
+  parent: rds_paralys_gen
 
 fatig_ext:
   type: symptom
@@ -205,6 +212,7 @@ footnumb:
   type: symptom
   concept: numbness
   attributes: {location: feet}
+  parent: rds_paresthesie_gen
 
 friss:
   type: symptom
@@ -334,11 +342,13 @@ paralysie_visage:
   type: symptom
   concept: weakness
   attributes: {location: face, side: one}
+  parent: rds_paralys_gen
 
 paresthesies_bilat:
   type: symptom
   concept: numbness
   attributes: {location: arms_legs_mouth, side: both}
+  parent: rds_paresthesie_gen
 
 pdc:
   type: symptom
@@ -683,6 +693,7 @@ high temperature:
   type: measurement
   concept: body_temperature
   attributes: {value: high}
+  parent: fievre
 
 high-speed crash:
   type: event
@@ -692,7 +703,7 @@ high-speed crash:
 hypothermia:
   type: measurement
   concept: body_temperature
-  attributes: {value: hypothermic}
+  attributes: {value: low, degree: hypothermic}
 
 ingestion:
   type: event
@@ -806,6 +817,7 @@ pregnancy trauma:
   type: event
   concept: pregnancy
   attributes: {complication: trauma}
+  parent: trauma
 
 priapism:
   type: sign
@@ -829,7 +841,7 @@ sexual assault:
 sleepiness:
   type: sign
   concept: alertness
-  attributes: {value: sleepy}
+  attributes: {value: reduced, level: sleepy}
 
 slow breathing:
   type: measurement
@@ -844,7 +856,7 @@ slow skin pinch:
 snake bite:
   type: event
   concept: bite
-  attributes: {agent: snake}
+  attributes: {agent: animal, species: snake}
 
 stiff neck:
   type: sign
@@ -872,7 +884,7 @@ trauma:
 unresponsiveness:
   type: sign
   concept: alertness
-  attributes: {value: unresponsive}
+  attributes: {value: reduced, level: unresponsive}
 
 unrestrained crash:
   type: event
@@ -902,7 +914,7 @@ vehicle entrapment:
 violent behaviour:
   type: sign
   concept: behaviour
-  attributes: {quality: violent}
+  attributes: {quality: aggressive, degree: violent}
 
 walking difficulty:
   type: sign

@@ -41,7 +41,7 @@ OUTPUT_JSON = "abstract_symptoms.json"
 OUTPUT_REPORT = "abstract_symptoms_report.md"
 
 TYPES = ("symptom", "attribute", "sign", "measurement", "event", "context")
-FIELDS = {"type", "concept", "attributes", "note"}
+FIELDS = {"type", "concept", "attributes", "parent", "note"}
 ANY = "any"
 SLOT = "?"
 SEPARATOR = "_@_"
@@ -105,6 +105,46 @@ def check_entry(key: str, entry, value_type: str | None) -> list[str]:
     return errors
 
 
+def contains(general: dict, specific: dict) -> bool:
+    """True if the specific form has all the details of the general form, and more."""
+    if "slot" in general or general["concepts"] == [ANY]:
+        return False
+    return (set(specific["concepts"]) <= set(general["concepts"])
+            and general["attributes"].items() <= specific["attributes"].items()
+            and (set(specific["concepts"]) != set(general["concepts"])
+                 or general["attributes"] != specific["attributes"]))
+
+
+def add_parents(entries: dict, source: dict) -> list[str]:
+    """Add the direct parents to each entry: from the forms, and from the YAML field."""
+    errors, above = [], {}
+    for key, entry in entries.items():
+        extra = source[key].get("parent", [])
+        extra = extra if isinstance(extra, list) else [extra]
+        for parent in extra:
+            if parent not in entries:
+                errors.append(f"{key}: unknown parent {parent!r}")
+        above[key] = {other for other, form in entries.items() if contains(form, entry)}
+        for parent in extra:
+            if parent in above[key]:
+                errors.append(f"{key}: the form already shows the parent {parent!r}, remove it")
+        above[key] |= {parent for parent in extra if parent in entries}
+
+    def ancestors(key: str, path: tuple = ()) -> set:
+        if key in path:
+            raise ValueError(f"parent cycle: {' -> '.join((*path, key))}")
+        return above[key].union(*(ancestors(parent, (*path, key)) for parent in above[key]))
+
+    for key, entry in entries.items():
+        try:
+            remote = set().union(*(ancestors(parent, (key,)) for parent in above[key]))
+        except ValueError as error:
+            errors.append(str(error))
+            continue
+        entry["parents"] = [parent for parent in entries if parent in above[key] - remote]
+    return errors
+
+
 def build(symptoms: dict, source: dict) -> tuple[dict, list[str]]:
     errors = [f"{key}: missing in the YAML source" for key in symptoms if key not in source]
     errors += [f"{key}: not in symptoms.json" for key in source if key not in symptoms]
@@ -141,6 +181,7 @@ def build(symptoms: dict, source: dict) -> tuple[dict, list[str]]:
         entries[key] = entry
         by_form[(frozenset(concepts), frozenset(attributes.items()))].append(key)
     errors += [f"same abstract form for {keys}" for keys in by_form.values() if len(keys) > 1]
+    errors += add_parents(entries, source)
     return entries, errors
 
 
@@ -211,6 +252,13 @@ def render_report(entries: dict, errors: list[str], codec: Codec | None, source:
     for concept, keys in sorted(concepts.items(), key=lambda item: (-len(item[1]), item[0])):
         if len(keys) > 1:
             lines.append(f"| `{concept}` | {len(keys)}: {', '.join(f'`{key}`' for key in keys)} |")
+    lines += ["", "## General keys and their more specific keys", "",
+              "If a specific key is true, its general key is also true.", "",
+              "| General key | More specific keys |", "|---|---|"]
+    for key in entries:
+        children = [child for child, entry in entries.items() if key in entry["parents"]]
+        if children:
+            lines.append(f"| `{key}` | {', '.join(f'`{child}`' for child in children)} |")
     lines += ["", "## Keys to review", ""]
     lines += [f"- `{key}`: one or more of {', '.join(f'`{c}`' for c in e['concepts'])}"
               for key, e in entries.items() if len(e["concepts"]) > 1]

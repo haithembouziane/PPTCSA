@@ -66,7 +66,7 @@ Patient CSV columns: `AGE`, `SEX`, `PATHOLOGY` (English name),
 | `results/DDXPlus/DDXPlus_Final_Symptoms.json` | E03 | For each of the 49 pathologies: patient count, and for each symptom: `frequency` (% of patients), `count`, and for C/M symptoms the `values` (%) and `value_counts`. |
 | `results/lexicon/lexicon.json` | E04 | Words and phrases for each key, value, scale, side and body part in 5 languages. The matchers in `scripts/` read this file. |
 | `results/lexicon/lexicon_report.md` | E04 | Errors, warnings and form collisions. |
-| `results/abstract/abstract_symptoms.json` | E05 | For each of the 187 keys: its `type`, and its abstract form `concept {attribute: value}`, for example `pain {location: chest, context: at_rest}`. |
+| `results/abstract/abstract_symptoms.json` | E05 | For each of the 187 keys: its `type`, and its abstract form `concept {attribute: value}`, for example `pain {location: chest, context: at_rest}`. `parents` gives the more general keys: `snake bite` → `animal bite`. |
 | `results/abstract/abstract_symptoms_report.md` | E05 | Counts, keys of each concept, keys to review, errors. |
 
 ### 3.3 Old files on Hugging Face

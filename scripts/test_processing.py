@@ -179,6 +179,22 @@ class AbstractSymptomsTests(unittest.TestCase):
             for name in (e05.OUTPUT_JSON, e05.OUTPUT_REPORT):
                 self.assertEqual((Path(one) / name).read_bytes(), (Path(two) / name).read_bytes())
 
+    def test_specific_keys_have_their_general_key_as_parent(self):
+        entries, _ = e05.build(self.symptoms, self.source)
+        for key, parents in {"snake bite": ["animal bite"], "animal bite": [],
+                             "hypothermia": ["low temperature"], "neck swelling": ["oedeme"],
+                             "high temperature": ["fievre"], "high heart rate": [],
+                             "young infant": [], "pregnancy trauma": ["pregnancy", "trauma"]}.items():
+            self.assertEqual(entries[key]["parents"], parents, key)
+
+    def test_wrong_parents_are_errors(self):
+        for key, parent, message in (("toux", "no such key", "unknown parent"),
+                                     ("snake bite", "animal bite", "already shows"),
+                                     ("animal bite", "snake bite", "cycle")):
+            source = {**self.source, key: {**self.source[key], "parent": parent}}
+            _, errors = e05.build(self.symptoms, source)
+            self.assertTrue(any(message in e for e in errors), (key, errors))
+
     def test_missing_key_same_form_and_missing_slot_are_errors(self):
         source = dict(self.source)
         del source["toux"]
