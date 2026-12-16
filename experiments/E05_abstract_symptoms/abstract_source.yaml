@@ -1,0 +1,919 @@
+# E05: abstract form of each symptom key (curated).
+#
+# <key of results/symptoms/symptoms.json>:
+#   type:       symptom | attribute | sign | measurement | event | context
+#   concept:    the general idea. A list means "one or more of these" (OR).
+#               "any" means that the source does not name the symptom.
+#   attributes: details. "?" is a slot: the value code of the patient fills it.
+#   note:       optional remark for the reader.
+#
+# Status: DRAFT. A clinician must review the types and concepts.
+
+adp_dlr:
+  type: symptom
+  concept: lymph_node_problem
+  attributes: {quality: swollen_or_painful}
+
+angor_accelere:
+  type: attribute
+  concept: any
+  attributes: {course: worsening_2_weeks, trigger: less_effort}
+  note: "The question does not say which symptom this detail belongs to."
+
+angor_repos:
+  type: attribute
+  concept: pain
+  attributes: {location: chest, context: at_rest}
+
+anxiete_s:
+  type: symptom
+  concept: anxiety
+
+apnee:
+  type: symptom
+  concept: breathing_pause
+  attributes: {context: asleep}
+  note: "The question is about sleep only."
+
+ballon_abdo:
+  type: symptom
+  concept: bloating
+  attributes: {location: abdomen}
+
+boire_ped:
+  type: symptom
+  concept: reduced_intake
+  attributes: {who: child}
+
+bw_bending:
+  type: attribute
+  concept: pain
+  attributes: {better: leaning_forward}
+
+claud_mâchoire:
+  type: symptom
+  concept: [pain, weakness]
+  attributes: {location: jaw}
+
+confusion:
+  type: symptom
+  concept: confusion
+
+contact_allergie:
+  type: event
+  concept: exposure
+  attributes: {agent: allergen}
+
+convulsion:
+  type: symptom
+  concept: seizure
+
+crach_sg:
+  type: symptom
+  concept: bleeding
+  attributes: {route: coughed_up}
+
+diaph:
+  type: symptom
+  concept: sweating
+  attributes: {intensity: increased}
+
+diarrhee:
+  type: symptom
+  concept: diarrhea
+
+diplopie:
+  type: symptom
+  concept: double_vision
+
+douleurxx:
+  type: symptom
+  concept: pain
+
+douleurxx_carac:
+  type: attribute
+  concept: pain
+  attributes: {quality: "?"}
+
+douleurxx_endroitducorps:
+  type: attribute
+  concept: pain
+  attributes: {location: "?"}
+
+douleurxx_intens:
+  type: attribute
+  concept: pain
+  attributes: {intensity: "?"}
+
+douleurxx_irrad:
+  type: attribute
+  concept: pain
+  attributes: {radiation: "?"}
+
+douleurxx_precis:
+  type: attribute
+  concept: pain
+  attributes: {precision: "?"}
+
+douleurxx_soudain:
+  type: attribute
+  concept: pain
+  attributes: {onset_speed: "?"}
+
+dysarthrie:
+  type: symptom
+  concept: speech_difficulty
+
+dysp_effort:
+  type: symptom
+  concept: dyspnea
+  attributes: {trigger: minimal_effort}
+
+dysphagie:
+  type: symptom
+  concept: swallowing_difficulty
+
+dyspn:
+  type: symptom
+  concept: dyspnea
+  attributes: {intensity: significant}
+
+dyspn_noct:
+  type: symptom
+  concept: dyspnea
+  attributes: {time: night, effect: wakes_up}
+
+erytheme_occ:
+  type: symptom
+  concept: redness
+  attributes: {location: eye}
+
+etouff:
+  type: symptom
+  concept: choking
+
+etourdissement:
+  type: symptom
+  concept: dizziness
+  attributes: {intensity: slight}
+
+expecto:
+  type: symptom
+  concept: cough
+  attributes: {sputum: coloured_or_abundant}
+
+faible:
+  type: symptom
+  concept: dizziness
+  attributes: {intensity: near_fainting}
+
+faiblesse faciale:
+  type: symptom
+  concept: weakness
+  attributes: {location: face_or_eyes}
+
+faiblesse_msmi:
+  type: symptom
+  concept: weakness
+  attributes: {location: both_arms_or_legs}
+
+fatig_ext:
+  type: symptom
+  concept: fatigue
+  attributes: {intensity: extreme}
+
+fatig_mod:
+  type: symptom
+  concept: fatigue
+  attributes: {course: constant}
+
+fatigabilité_msk:
+  type: attribute
+  concept: weakness
+  attributes: {worse: fatigue_or_stress}
+
+fievre:
+  type: symptom
+  concept: fever
+
+flushing:
+  type: symptom
+  concept: redness
+  attributes: {location: cheeks, onset_speed: sudden}
+
+footnumb:
+  type: symptom
+  concept: numbness
+  attributes: {location: feet}
+
+friss:
+  type: symptom
+  concept: chills
+
+gain_poids:
+  type: symptom
+  concept: weight
+  attributes: {change: gain}
+
+gorge_dlr:
+  type: symptom
+  concept: pain
+  attributes: {location: throat}
+
+hyponos:
+  type: symptom
+  concept: smell
+  attributes: {change: loss}
+
+impression_mort:
+  type: symptom
+  concept: fear_of_dying
+
+insp_siffla:
+  type: symptom
+  concept: noisy_breathing
+  attributes: {sound: wheeze, phase: inhale_or_after_cough}
+
+irritable:
+  type: symptom
+  concept: irritability
+
+larmes:
+  type: symptom
+  concept: tearing
+  attributes: {intensity: increased}
+
+laryngospasme:
+  type: symptom
+  concept: choking
+  attributes: {duration: very_short, effect: cannot_breathe_or_speak}
+
+lesions_peau:
+  type: symptom
+  concept: skin_lesion
+
+lesions_peau_couleur:
+  type: attribute
+  concept: skin_lesion
+  attributes: {colour: "?"}
+
+lesions_peau_desquame:
+  type: attribute
+  concept: skin_lesion
+  attributes: {peeling: "?"}
+
+lesions_peau_elevee:
+  type: attribute
+  concept: skin_lesion
+  attributes: {swelling: "?"}
+
+lesions_peau_endroitducorps:
+  type: attribute
+  concept: skin_lesion
+  attributes: {location: "?"}
+
+lesions_peau_intens:
+  type: attribute
+  concept: skin_lesion
+  attributes: {pain_intensity: "?"}
+
+lesions_peau_plusqu1cm:
+  type: attribute
+  concept: skin_lesion
+  attributes: {larger_1cm: "?"}
+
+lesions_peau_prurit:
+  type: attribute
+  concept: skin_lesion
+  attributes: {itch_intensity: "?"}
+
+melena:
+  type: symptom
+  concept: bleeding
+  attributes: {route: stool, colour: black}
+
+msk_dlr:
+  type: symptom
+  concept: pain
+  attributes: {location: muscles, extent: diffuse}
+
+ménorr:
+  type: symptom
+  concept: bleeding
+  attributes: {route: menstrual, intensity: heavy_or_long}
+
+nausee:
+  type: symptom
+  concept: nausea
+
+obstipation:
+  type: symptom
+  concept: stool_or_gas_passage
+  attributes: {polarity: able}
+  note: "The DDXPlus question asks if the patient IS ABLE to pass stools or gas. The key name means the opposite. Check the meaning of a \"yes\" before use."
+
+oedeme:
+  type: symptom
+  concept: swelling
+
+oedeme_endroitducorps:
+  type: attribute
+  concept: swelling
+  attributes: {location: "?"}
+
+pale:
+  type: symptom
+  concept: pallor
+  attributes: {location: skin}
+
+palpit:
+  type: symptom
+  concept: palpitations
+
+paralysie_visage:
+  type: symptom
+  concept: weakness
+  attributes: {location: face, side: one}
+
+paresthesies_bilat:
+  type: symptom
+  concept: numbness
+  attributes: {location: arms_legs_mouth, side: both}
+
+pdc:
+  type: symptom
+  concept: consciousness
+  attributes: {change: loss}
+
+perte_appet:
+  type: symptom
+  concept: appetite
+  attributes: {change: loss}
+
+perte_poids:
+  type: symptom
+  concept: weight
+  attributes: {change: loss}
+
+pertes_vag:
+  type: symptom
+  concept: discharge
+  attributes: {location: vagina}
+
+pls_irreg:
+  type: symptom
+  concept: palpitations
+  attributes: {rhythm: very_irregular}
+
+posttus_emesis:
+  type: symptom
+  concept: vomiting
+  attributes: {trigger: cough}
+
+protu_langue:
+  type: symptom
+  concept: tongue_control_difficulty
+
+prurit_nasal:
+  type: symptom
+  concept: itch
+  attributes: {location: nose_or_throat}
+
+prurit_occ:
+  type: symptom
+  concept: itch
+  attributes: {location: eye, intensity: severe}
+
+psy_depers:
+  type: symptom
+  concept: depersonalisation
+
+ptose:
+  type: symptom
+  concept: eyelid_opening_difficulty
+
+pyrosis:
+  type: symptom
+  concept: pain
+  attributes: {quality: burning, location: stomach, radiation: throat}
+
+rds_anorexie:
+  type: symptom
+  concept: [weight, appetite]
+  attributes: {change: loss}
+
+rds_deg:
+  type: symptom
+  concept: [fatigue, malaise, muscle_ache]
+
+rds_paralys_gen:
+  type: symptom
+  concept: weakness
+  attributes: {location: limbs_or_face, time: past_or_present}
+
+rds_paresthesie_gen:
+  type: symptom
+  concept: numbness
+  attributes: {location: anywhere, time: past_or_present}
+
+rds_sg:
+  type: symptom
+  concept: [bleeding, bruising]
+
+rectorragie:
+  type: symptom
+  concept: bleeding
+  attributes: {route: stool, colour: red}
+
+regard_dévié:
+  type: symptom
+  concept: eye_movement_difficulty
+
+rhino_clair:
+  type: symptom
+  concept: [discharge, congestion]
+  attributes: {location: nose, colour: clear}
+
+rhino_pur:
+  type: symptom
+  concept: discharge
+  attributes: {location: nose, colour: green_yellow}
+
+selles_pale:
+  type: symptom
+  concept: stool_urine_colour
+  attributes: {stool: pale, urine: dark}
+
+sialorhee:
+  type: symptom
+  concept: saliva
+  attributes: {intensity: increased}
+
+spasme_trapeze:
+  type: symptom
+  concept: muscle_spasm
+  attributes: {location: neck, effect: cannot_turn_head}
+
+spasmes_msk:
+  type: symptom
+  concept: muscle_spasm
+  attributes: {location: anywhere}
+
+stridor:
+  type: symptom
+  concept: noisy_breathing
+  attributes: {sound: high_pitched, phase: inhale}
+
+toux:
+  type: symptom
+  concept: cough
+
+toux_Aboy:
+  type: symptom
+  concept: cough
+  attributes: {quality: barking}
+
+toux_sev:
+  type: symptom
+  concept: cough
+  attributes: {intensity: severe}
+
+trismus:
+  type: symptom
+  concept: mouth_opening_difficulty
+
+ulcères_bouche:
+  type: symptom
+  concept: ulcer
+  attributes: {location: mouth, quality: painful}
+
+vo_sg:
+  type: symptom
+  concept: bleeding
+  attributes: {route: vomited}
+
+vo_violent:
+  type: symptom
+  concept: vomiting
+  attributes: {intensity: repeated}
+
+volume_parole:
+  type: symptom
+  concept: voice
+  attributes: {change: deeper_softer_or_hoarse}
+
+wheez:
+  type: symptom
+  concept: noisy_breathing
+  attributes: {sound: wheeze, phase: exhale}
+
+ww_bouffe:
+  type: attribute
+  concept: any
+  attributes: {worse: eating}
+  note: "The question does not say which symptom this detail belongs to."
+
+ww_bouger:
+  type: attribute
+  concept: pain
+  attributes: {worse: movement}
+
+ww_dd:
+  type: attribute
+  concept: any
+  attributes: {worse: lying_down, better: sitting}
+  note: "The question does not say which symptom this detail belongs to."
+
+ww_effort:
+  type: attribute
+  concept: any
+  attributes: {worse: exertion, better: rest}
+  note: "The question does not say which symptom this detail belongs to."
+
+ww_nuit:
+  type: attribute
+  concept: any
+  attributes: {worse: night}
+  note: "The question does not say which symptom this detail belongs to."
+
+ww_respi:
+  type: attribute
+  concept: pain
+  attributes: {worse: deep_breath}
+
+ww_valsalva:
+  type: attribute
+  concept: any
+  attributes: {worse: cough_or_straining}
+  note: "The question does not say which symptom this detail belongs to."
+
+ECG ischaemia:
+  type: measurement
+  concept: ecg
+  attributes: {finding: ischaemia}
+
+accessory muscle use:
+  type: sign
+  concept: breathing_effort
+  attributes: {sign: accessory_muscles}
+
+active labour:
+  type: context
+  concept: pregnancy
+  attributes: {stage: active_labour}
+
+aggressive behaviour:
+  type: sign
+  concept: behaviour
+  attributes: {quality: aggressive}
+
+animal bite:
+  type: event
+  concept: bite
+  attributes: {agent: animal}
+
+anticoagulant use:
+  type: context
+  concept: medication
+  attributes: {agent: anticoagulant}
+
+bleeding disorder:
+  type: context
+  concept: condition
+  attributes: {name: bleeding_disorder}
+
+burn injury:
+  type: event
+  concept: injury
+  attributes: {mechanism: burn}
+
+capillary refill delay:
+  type: measurement
+  concept: capillary_refill
+  attributes: {value: delayed}
+
+central cyanosis:
+  type: sign
+  concept: cyanosis
+  attributes: {location: central}
+
+chemical exposure:
+  type: event
+  concept: exposure
+  attributes: {agent: chemical}
+
+chest indrawing:
+  type: sign
+  concept: breathing_effort
+  attributes: {sign: chest_indrawing}
+
+clinical concern:
+  type: context
+  concept: clinician_concern
+
+cold extremities:
+  type: sign
+  concept: skin_temperature
+  attributes: {location: extremities, value: cold}
+
+crush injury:
+  type: event
+  concept: injury
+  attributes: {mechanism: crush}
+
+cyclist injury:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, role: cyclist}
+
+dehydration:
+  type: context
+  concept: dehydration
+
+difficulty passing urine:
+  type: sign
+  concept: urination_difficulty
+
+dislocation:
+  type: event
+  concept: injury
+  attributes: {lesion: dislocation}
+
+fast pulse:
+  type: measurement
+  concept: pulse
+  attributes: {rate: fast}
+
+grunting:
+  type: sign
+  concept: breathing_effort
+  attributes: {sign: grunting}
+
+head nodding:
+  type: sign
+  concept: breathing_effort
+  attributes: {sign: head_nodding}
+
+heart rate abnormality:
+  type: measurement
+  concept: heart_rate
+  attributes: {value: abnormal}
+
+high blood pressure:
+  type: measurement
+  concept: blood_pressure
+  attributes: {value: high}
+
+high fall:
+  type: event
+  concept: injury
+  attributes: {mechanism: fall, height: high}
+
+high heart rate:
+  type: measurement
+  concept: heart_rate
+  attributes: {value: high}
+
+high respiratory rate:
+  type: measurement
+  concept: respiratory_rate
+  attributes: {value: high}
+
+high temperature:
+  type: measurement
+  concept: body_temperature
+  attributes: {value: high}
+
+high-speed crash:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, speed: high}
+
+hypothermia:
+  type: measurement
+  concept: body_temperature
+  attributes: {value: hypothermic}
+
+ingestion:
+  type: event
+  concept: exposure
+  attributes: {route: ingested}
+
+inhalation injury:
+  type: event
+  concept: injury
+  attributes: {mechanism: inhalation}
+
+limb deformity:
+  type: sign
+  concept: deformity
+  attributes: {location: limb}
+
+limb pulselessness:
+  type: sign
+  concept: pulse
+  attributes: {location: limb, value: absent}
+
+low blood sugar:
+  type: measurement
+  concept: blood_glucose
+  attributes: {value: low}
+
+low heart rate:
+  type: measurement
+  concept: heart_rate
+  attributes: {value: low}
+
+low oxygen saturation:
+  type: measurement
+  concept: oxygen_saturation
+  attributes: {value: low}
+
+low respiratory rate:
+  type: measurement
+  concept: respiratory_rate
+  attributes: {value: low}
+
+low temperature:
+  type: measurement
+  concept: body_temperature
+  attributes: {value: low}
+
+mouth mass:
+  type: sign
+  concept: mass
+  attributes: {location: mouth}
+
+mouth swelling:
+  type: sign
+  concept: swelling
+  attributes: {location: mouth}
+
+multiple injuries:
+  type: event
+  concept: injury
+  attributes: {count: multiple}
+
+nasal flaring:
+  type: sign
+  concept: breathing_effort
+  attributes: {sign: nasal_flaring}
+
+neck swelling:
+  type: sign
+  concept: swelling
+  attributes: {location: neck}
+
+needlestick exposure:
+  type: event
+  concept: exposure
+  attributes: {route: needlestick}
+
+newborn:
+  type: context
+  concept: age_group
+  attributes: {value: newborn}
+
+open fracture:
+  type: event
+  concept: injury
+  attributes: {lesion: open_fracture}
+
+pedestrian injury:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, role: pedestrian}
+
+penetrating injury:
+  type: event
+  concept: injury
+  attributes: {mechanism: penetrating}
+
+poisoning:
+  type: event
+  concept: poisoning
+
+pregnancy:
+  type: context
+  concept: pregnancy
+
+pregnancy complications:
+  type: context
+  concept: pregnancy
+  attributes: {complication: any}
+
+pregnancy trauma:
+  type: event
+  concept: pregnancy
+  attributes: {complication: trauma}
+
+priapism:
+  type: sign
+  concept: priapism
+
+rapid breathing:
+  type: measurement
+  concept: breathing
+  attributes: {rate: fast}
+
+reduced alertness:
+  type: sign
+  concept: alertness
+  attributes: {value: reduced}
+
+sexual assault:
+  type: event
+  concept: assault
+  attributes: {kind: sexual}
+
+sleepiness:
+  type: sign
+  concept: alertness
+  attributes: {value: sleepy}
+
+slow breathing:
+  type: measurement
+  concept: breathing
+  attributes: {rate: slow}
+
+slow skin pinch:
+  type: sign
+  concept: skin_pinch
+  attributes: {value: slow}
+
+snake bite:
+  type: event
+  concept: bite
+  attributes: {agent: snake}
+
+stiff neck:
+  type: sign
+  concept: stiffness
+  attributes: {location: neck}
+
+sunken eyes:
+  type: sign
+  concept: sunken_eyes
+
+throat mass:
+  type: sign
+  concept: mass
+  attributes: {location: throat}
+
+throat swelling:
+  type: sign
+  concept: swelling
+  attributes: {location: throat}
+
+trauma:
+  type: event
+  concept: injury
+
+unresponsiveness:
+  type: sign
+  concept: alertness
+  attributes: {value: unresponsive}
+
+unrestrained crash:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, restraint: none}
+
+urgent surgery:
+  type: context
+  concept: surgery
+  attributes: {need: urgent}
+
+vehicle crash death:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, other_occupant: died}
+
+vehicle ejection:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, event: ejected}
+
+vehicle entrapment:
+  type: event
+  concept: injury
+  attributes: {mechanism: road_crash, event: trapped}
+
+violent behaviour:
+  type: sign
+  concept: behaviour
+  attributes: {quality: violent}
+
+walking difficulty:
+  type: sign
+  concept: walking_difficulty
+
+weak pulse:
+  type: sign
+  concept: pulse
+  attributes: {strength: weak}
+
+young infant:
+  type: context
+  concept: age_group
+  attributes: {value: young_infant}

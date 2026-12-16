@@ -150,6 +150,46 @@ class SymptomQuestionsTests(unittest.TestCase):
         self.assertTrue(any(e.startswith("snake bite:") and "origin" in e for e in errors))
 
 
+sys.path.insert(0, str(PROJECT_ROOT / "experiments/E05_abstract_symptoms"))
+import build_abstract as e05  # noqa: E402
+
+
+class AbstractSymptomsTests(unittest.TestCase):
+    def setUp(self):
+        self.symptoms = e05.load_json(e05.SYMPTOMS)
+        self.source = e05.load_yaml(e05.SOURCE)
+
+    def test_real_build_has_all_keys_and_no_errors(self):
+        entries, errors = e05.build(self.symptoms, self.source)
+        self.assertEqual(errors, [])
+        self.assertEqual(list(entries), list(self.symptoms))
+
+    def test_each_code_converts_to_a_form_and_back(self):
+        entries, _ = e05.build(self.symptoms, self.source)
+        codec = e05.Codec(entries)
+        for code in codec.codes:
+            self.assertEqual(codec.decode(codec.encode(code)), code)
+        self.assertEqual(codec.encode("E_55_@_V_159"),
+                         {"concepts": ["pain"], "attributes": {"location": "breast(R)"}})
+
+    def test_build_is_byte_identical(self):
+        with tempfile.TemporaryDirectory() as one, tempfile.TemporaryDirectory() as two:
+            self.assertEqual(e05.main(["--output", one]), 0)
+            self.assertEqual(e05.main(["--output", two]), 0)
+            for name in (e05.OUTPUT_JSON, e05.OUTPUT_REPORT):
+                self.assertEqual((Path(one) / name).read_bytes(), (Path(two) / name).read_bytes())
+
+    def test_missing_key_same_form_and_missing_slot_are_errors(self):
+        source = dict(self.source)
+        del source["toux"]
+        source["fievre"] = source["friss"]
+        source["douleurxx_intens"] = {"type": "attribute", "concept": "pain"}
+        _, errors = e05.build(self.symptoms, source)
+        self.assertTrue(any(e.startswith("toux:") and "missing" in e for e in errors))
+        self.assertTrue(any("same abstract form" in e and "fievre" in e for e in errors))
+        self.assertTrue(any(e.startswith("douleurxx_intens:") and "slots" in e for e in errors))
+
+
 class DirectMatchTests(unittest.TestCase):
     LEXICON = {"keys": {
         "douleurxx": {"label_en": "pain", "forms": {"fr": ["j'ai mal", "mal à la"], "en": ["pain"]}},

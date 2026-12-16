@@ -12,6 +12,7 @@ The scripts that make files in `results/` are experiments. They are in
 | E02 | `experiments/E02_who_unique_symptoms/extract_who_unique_symptoms.py` | `results/WHO/WHO_unique_symptoms.txt` |
 | E03 | `experiments/E03_ddxplus_symptom_summary/build_ddxplus_symptom_summary.py` | `results/DDXPlus/DDXPlus_Final_Symptoms.json` |
 | E04 | `experiments/E04_symptom_lexicon/build_lexicon.py` | `results/lexicon/` |
+| E05 | `experiments/E05_abstract_symptoms/build_abstract.py` | `results/abstract/` |
 
 The WHO/DDXPlus correspondence table (`results/mapping_WHO_DDXPlus.json`) and
 `results/symptoms/symptoms.json` are curated files. No script makes them.

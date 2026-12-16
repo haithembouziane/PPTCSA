@@ -170,3 +170,36 @@ experiments:
       - languages: [dz_ar, dz_lat]
         by: native speaker of Algerian Darija
         tool: python3 scripts/review_lexicon.py
+
+  E05_abstract_symptoms:
+    title: Abstract form of each symptom
+    status: draft
+    description: >-
+      This experiment gives each of the 187 symptom keys a type and an abstract
+      form, concept {attribute: value}. The forms are in a curated YAML file.
+      The script validates the file against symptoms.json and makes sure that
+      each code can be changed to its abstract form and back.
+    script: experiments/E05_abstract_symptoms/build_abstract.py
+    command: python3 experiments/E05_abstract_symptoms/build_abstract.py
+    readme: experiments/E05_abstract_symptoms/README.md
+    inputs:
+      - path: results/symptoms/symptoms.json
+        role: Schema (keys, types, evidence codes, values).
+      - path: experiments/E05_abstract_symptoms/abstract_source.yaml
+        role: Curated type, concept and attributes of each key.
+    outputs:
+      - path: results/abstract/abstract_symptoms.json
+        role: Type and abstract form of each key.
+      - path: results/abstract/abstract_symptoms_report.md
+        role: Counts, keys of each concept, keys to review and errors.
+    parameters:
+      deterministic: true
+      external_calls: none
+    publish:
+      hf_repo: haibou1/clinical_triage
+      repo_type: dataset
+      path: results/abstract
+      command: python3 scripts/upload_dataset_to_hf.py --path results/abstract --upload
+    review:
+      - scope: types, concepts and the keys in the "Keys to review" section of the report
+        by: clinician

@@ -1,4 +1,4 @@
-# Experiments E01-E04, the lexicon review page and the Hugging Face scripts
+# Experiments E01-E05, the lexicon review page and the Hugging Face scripts
 pyyaml>=6.0
 huggingface_hub>=0.30
 

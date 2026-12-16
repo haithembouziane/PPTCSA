@@ -42,6 +42,7 @@ inputs give the same output bytes.
 | [E02](experiments/E02_who_unique_symptoms/) | List of the unique WHO triage symptoms | `results/WHO/WHO_unique_symptoms.txt` | final |
 | [E03](experiments/E03_ddxplus_symptom_summary/) | Symptom frequencies for each DDXPlus pathology | `results/DDXPlus/DDXPlus_Final_Symptoms.json` | final |
 | [E04](experiments/E04_symptom_lexicon/) | Multilingual symptom lexicon | `results/lexicon/` | draft |
+| [E05](experiments/E05_abstract_symptoms/) | Abstract form of each symptom: `concept {attribute: value}` | `results/abstract/` | draft |
 
 Run all:
 
@@ -50,6 +51,7 @@ python3 experiments/E02_who_unique_symptoms/extract_who_unique_symptoms.py
 python3 experiments/E03_ddxplus_symptom_summary/build_ddxplus_symptom_summary.py --include-defaults
 python3 experiments/E04_symptom_lexicon/build_lexicon.py
 python3 experiments/E01_symptom_questions/build_questions.py
+python3 experiments/E05_abstract_symptoms/build_abstract.py
 ```
 
 ## Tools

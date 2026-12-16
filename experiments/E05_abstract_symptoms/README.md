@@ -1,0 +1,75 @@
+# E05: abstract form of each symptom
+
+Status: DRAFT. A clinician must review the types and concepts.
+
+## 1. Purpose
+
+This experiment gives each of the 187 symptom keys an abstract form:
+`concept {attribute: value}`. Keys with the same general idea get the same
+concept. The form can be changed back to the DDXPlus code.
+
+| Code | Abstract form |
+|---|---|
+| `E_14` | `pain {location: chest, context: at_rest}` |
+| `E_55_@_V_159` | `pain {location: breast(R)}` |
+| `E_56_@_7` | `pain {intensity: 7}` |
+| `E_103` | `smell {change: loss}` |
+| `snake bite` (WHO) | `bite {agent: snake}` |
+
+## 2. Inputs
+
+| File | Use |
+|---|---|
+| `results/symptoms/symptoms.json` | The 187 keys, their type, evidence code and values. |
+| `abstract_source.yaml` | The abstract form of each key. A person writes this file. |
+
+## 3. Method
+
+1. Each key has a `type`, a `concept` and `attributes` in the YAML file.
+   - `type`: `symptom`, `attribute` (a detail of a symptom), `sign` (a person sees it), `measurement`, `event` or `context`.
+   - A list of concepts means "one or more of these". `any` means that the question does not name the symptom.
+   - The value `"?"` is a slot. The value of the patient fills it.
+2. The script finds these errors. An error stops the script with exit code 1, and the script does not write `abstract_symptoms.json`:
+   - A key is missing, unknown, or in the YAML file two times.
+   - A type, concept or attribute is not correct.
+   - A C or M key does not have one slot, or a B or WHO key has a slot.
+   - Two keys or two codes have the same abstract form.
+3. It changes each code to its abstract form and back. The report gives the result.
+
+The script does not use the network or a random value. Thus the same inputs
+always give the same output bytes.
+
+## 4. Outputs
+
+| File | Content |
+|---|---|
+| `results/abstract/abstract_symptoms.json` | For each key: `type`, `concepts`, `attributes`, `form`, `evidence_code`. C and M keys also have `slot` and `values` (code → English name). Some keys have a `note`. |
+| `results/abstract/abstract_symptoms_report.md` | Counts, keys of each concept, keys to review, errors. |
+
+## 5. Procedure
+
+Do these steps from the project root.
+
+1. Run the experiment:
+   ```bash
+   python3 experiments/E05_abstract_symptoms/build_abstract.py
+   ```
+   To validate only, add `--check`.
+2. To see the abstract form of some codes:
+   ```bash
+   python3 experiments/E05_abstract_symptoms/build_abstract.py --show E_14 E_55_@_V_159 "snake bite"
+   ```
+3. Run the tests:
+   ```bash
+   python3 -m unittest scripts/test_processing.py
+   ```
+
+In Python, `Codec(entries).encode(code)` and `.decode(form)` do the two conversions.
+
+## 6. Limits
+
+1. The conversion test shows that no information is lost. It does not show that the concepts are medically correct.
+2. One code gives one form. DDXPlus does not link the details: if a patient has two pain locations and one intensity, the location of that intensity is not known. Do not join the forms.
+3. The values `nowhere` (`V_123`) and `NA` (`V_11`) mean "no information" or "not present". Thus `pain {location: nowhere}` is not a pain.
+4. The DDXPlus question of `obstipation` (`E_150`) has the opposite meaning of the key name. Examine it before use.
+5. A patient can give details that DDXPlus does not have, for example a duration. These details have no code.
