@@ -1,0 +1,14 @@
+# Data lives on Hugging Face: https://huggingface.co/datasets/haibou1/clinical_triage
+# Get it with: python3 scripts/download_from_hf.py
+/data/
+/results/
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

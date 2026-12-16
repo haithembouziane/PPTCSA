@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lexicon review</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --line: #dde1e6; --text: #1d2329; --muted: #65707c;
+    --accent: #2563eb; --ok: #15803d; --warn: #b45309; --bad: #b91c1c;
+    --ok-bg: #dcfce7; --warn-bg: #fef3c7; --pend-bg: #eef0f3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+         color: var(--text); background: var(--bg); height: 100vh; display: flex; flex-direction: column; }
+  header { display: flex; gap: 12px; align-items: center; padding: 8px 14px;
+           background: var(--panel); border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  header h1 { font-size: 16px; margin: 0 8px 0 0; }
+  header input, header select { padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+  #progress { margin-left: auto; color: var(--muted); }
+  #bar { width: 160px; height: 8px; background: var(--pend-bg); border-radius: 4px; overflow: hidden; display: inline-block; vertical-align: middle; }
+  #bar > div { height: 100%; background: var(--ok); }
+  main { flex: 1; display: flex; min-height: 0; }
+  nav { width: 330px; overflow-y: auto; background: var(--panel); border-right: 1px solid var(--line); }
+  nav h3 { position: sticky; top: 0; margin: 0; padding: 6px 12px; font-size: 12px; text-transform: uppercase;
+           letter-spacing: .04em; color: var(--muted); background: #f0f2f5; border-bottom: 1px solid var(--line); }
+  nav .item { display: flex; gap: 8px; align-items: center; padding: 5px 12px; cursor: pointer;
+              border-bottom: 1px solid #f1f3f5; }
+  nav .item:hover { background: #f5f8ff; }
+  nav .item.active { background: #e8efff; }
+  nav .item .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: #c4cad1; }
+  .dot.approved { background: var(--ok); } .dot.needs_work { background: var(--warn); }
+  .ver { color: var(--muted); font-size: 12px; }
+  section#editor { flex: 1; overflow-y: auto; padding: 16px 22px 60px; }
+  .empty { color: var(--muted); margin-top: 40px; text-align: center; }
+  h2 { margin: 0 0 4px; font-size: 20px; }
+  .sub { color: var(--muted); margin-bottom: 12px; }
+  table.facts { border-collapse: collapse; margin-bottom: 14px; width: 100%; max-width: 1000px; }
+  table.facts td { padding: 3px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.facts td:first-child { color: var(--muted); white-space: nowrap; width: 170px; }
+  .langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; max-width: 1400px; }
+  .lang { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+  .lang.changed { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .lang label { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 4px; }
+  .lang label span { font-weight: 400; color: var(--muted); font-size: 12px; }
+  .lang textarea { width: 100%; min-height: 150px; resize: vertical; font: 14px/1.5 ui-monospace, monospace;
+                   border: 1px solid var(--line); border-radius: 6px; padding: 6px; }
+  .lang textarea[dir=rtl] { font-family: "Noto Naskh Arabic", "Amiri", serif; font-size: 16px; }
+  .hint { color: var(--muted); font-size: 12px; margin: 6px 0 12px; }
+  .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 14px 0; max-width: 1400px;
+             background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  .actions input[type=text] { flex: 1; min-width: 220px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+  .status-pick label { margin-right: 8px; cursor: pointer; }
+  button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  #msg { white-space: pre-wrap; font-size: 13px; }
+  #msg.ok { color: var(--ok); } #msg.err { color: var(--bad); }
+  .history { max-width: 1400px; }
+  .rec { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; }
+  .rec .head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .badge { font-size: 12px; padding: 1px 7px; border-radius: 10px; background: var(--pend-bg); }
+  .badge.approved { background: var(--ok-bg); color: var(--ok); }
+  .badge.needs_work { background: var(--warn-bg); color: var(--warn); }
+  .diff { margin-top: 4px; font-size: 13px; }
+  .add { color: var(--ok); } .del { color: var(--bad); text-decoration: line-through; }
+  .rec .head button { margin-left: auto; padding: 2px 8px; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lexicon review</h1>
+  <input id="reviewer" placeholder="Your name (required)" size="18">
+  <input id="search" placeholder="Search entries…" size="22">
+  <select id="filter">
+    <option value="">All statuses</option>
+    <option value="pending">Pending</option>
+    <option value="needs_work">Needs work</option>
+    <option value="approved">Approved</option>
+  </select>
+  <span id="progress"></span>
+</header>
+<main>
+  <nav id="list"></nav>
+  <section id="editor"><div class="empty">Select an entry on the left.</div></section>
+</main>
+
+<script>
+const LANGS = [
+  ["en", "English", "ltr"], ["fr", "French", "ltr"], ["ar", "Arabic (MSA)", "rtl"],
+  ["dz_ar", "Darija (Arabic script)", "rtl"], ["dz_lat", "Darija (Arabizi)", "ltr"],
+];
+const STATUS_LABEL = { pending: "Pending", approved: "Approved", needs_work: "Needs work" };
+let entries = [], current = null, dirty = false;
+
+const $ = (sel, root = document) => root.querySelector(sel);
+function el(tag, props = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") n.className = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v !== undefined && v !== null) n.setAttribute(k, v);
+  }
+  for (const kid of kids.flat()) n.append(kid instanceof Node ? kid : document.createTextNode(String(kid)));
+  return n;
+}
+async function api(path, body) {
+  const res = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" },
+                                         body: JSON.stringify(body) } : {});
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.error || res.statusText);
+  return data;
+}
+
+// ---- entry list -----------------------------------------------------------
+async function loadList() {
+  entries = await api("/api/entries");
+  renderList();
+}
+function renderList() {
+  const q = $("#search").value.trim().toLowerCase();
+  const f = $("#filter").value;
+  const nav = $("#list");
+  nav.textContent = "";
+  let section = null;
+  for (const e of entries) {
+    if (f && e.status !== f) continue;
+    if (q && !(e.title + " " + e.id).toLowerCase().includes(q)) continue;
+    if (e.section !== section) { section = e.section; nav.append(el("h3", {}, section)); }
+    nav.append(el("div", { class: "item" + (current && current.id === e.id ? " active" : ""),
+                           "data-id": e.id, title: e.id, onclick: () => openEntry(e.id) },
+      el("span", { class: "dot " + e.status }),
+      el("span", { class: "t" }, e.title),
+      el("span", { class: "ver" }, "v" + e.version)));
+  }
+  const done = entries.filter(e => e.status === "approved").length;
+  const work = entries.filter(e => e.status === "needs_work").length;
+  $("#progress").textContent = "";
+  $("#progress").append(
+    `${done} / ${entries.length} approved · ${work} need work `,
+    el("span", { id: "bar" }, el("div", { style: `width:${100 * done / Math.max(entries.length, 1)}%` })));
+}
+
+// ---- editor ---------------------------------------------------------------
+async function openEntry(id) {
+  if (dirty && !confirm("You have unsaved changes. Leave this entry?")) return;
+  current = await api("/api/entry?id=" + encodeURIComponent(id));
+  dirty = false;
+  renderEditor();
+  renderList();
+}
+function formsFromEditor() {
+  const out = {};
+  for (const [code] of LANGS)
+    out[code] = $(`#ta-${code}`).value.split("\n").map(s => s.trim()).filter(Boolean);
+  return out;
+}
+function markChanges() {
+  const now = formsFromEditor();
+  dirty = false;
+  for (const [code] of LANGS) {
+    const changed = JSON.stringify(now[code]) !== JSON.stringify(current.forms[code]);
+    $(`#box-${code}`).classList.toggle("changed", changed);
+    $(`#cnt-${code}`).textContent = `${now[code].length} forms` + (changed ? " · changed" : "");
+    dirty ||= changed;
+  }
+}
+function setForms(forms) {
+  for (const [code] of LANGS) $(`#ta-${code}`).value = (forms[code] || []).join("\n");
+  markChanges();
+}
+function renderEditor() {
+  const ed = $("#editor");
+  ed.textContent = "";
+  const c = current;
+  ed.append(el("h2", {}, c.title),
+            el("div", { class: "sub" }, `${c.section} · ${c.id} · current version v${c.version} · `,
+               el("span", { class: "badge " + c.status }, STATUS_LABEL[c.status])));
+  const facts = el("table", { class: "facts" });
+  for (const [k, v] of c.facts) facts.append(el("tr", {}, el("td", {}, k), el("td", {}, v)));
+  ed.append(facts);
+
+  const grid = el("div", { class: "langs" });
+  for (const [code, name, dir] of LANGS) {
+    grid.append(el("div", { class: "lang", id: `box-${code}` },
+      el("label", { for: `ta-${code}` }, name, el("span", { id: `cnt-${code}` })),
+      el("textarea", { id: `ta-${code}`, dir, spellcheck: "false", oninput: markChanges })));
+  }
+  ed.append(grid,
+    el("div", { class: "hint" }, "One form per line. Do not write negated forms. " +
+       "Empty lines and duplicates are removed on save. Ctrl+S saves."));
+
+  const status = el("span", { class: "status-pick" });
+  for (const s of ["approved", "needs_work", "pending"]) {
+    status.append(el("label", {}, el("input", { type: "radio", name: "status", value: s,
+                                                ...(s === (c.status === "pending" ? "approved" : c.status) ? { checked: "" } : {}) }),
+                     " " + STATUS_LABEL[s]));
+  }
+  ed.append(el("div", { class: "actions" },
+    status,
+    el("input", { type: "text", id: "note", placeholder: "Note (why you changed it, what to check)" }),
+    el("button", { onclick: () => setForms(current.forms), title: "Discard unsaved edits" }, "Reset"),
+    el("button", { class: "primary", id: "save", onclick: () => save(false) }, "Save"),
+    el("button", { class: "primary", onclick: () => save(true) }, "Save & next"),
+    el("div", { id: "msg", style: "flex-basis:100%" })));
+
+  // history
+  const hist = el("div", { class: "history" }, el("h3", {}, `History (${c.history.length} versions after the draft)`));
+  const records = [...c.history].reverse();
+  for (const r of records) hist.append(renderRecord(r));
+  if (c.history.length) {
+    const first = c.history[0];
+    hist.append(el("div", { class: "rec" }, el("div", { class: "head" },
+      el("b", {}, "v0"), el("span", {}, "original draft"),
+      el("button", { onclick: () => loadVersion(first.before, "v0") }, "Load into editor"))));
+  } else {
+    hist.append(el("div", { class: "hint" }, "No review yet. This is the original draft (v0)."));
+  }
+  ed.append(hist);
+  setForms(c.forms);
+}
+function renderRecord(r) {
+  const box = el("div", { class: "rec" }, el("div", { class: "head" },
+    el("b", {}, "v" + r.version), el("span", {}, r.time.replace("T", " ")),
+    el("span", {}, r.reviewer), el("span", { class: "badge " + r.status }, STATUS_LABEL[r.status]),
+    r.note ? el("i", {}, r.note) : "",
+    el("button", { onclick: () => loadVersion(r.after, "v" + r.version) }, "Load into editor")));
+  if (!r.changed.length) box.append(el("div", { class: "diff hint" }, "Status change only. No form change."));
+  for (const lang of r.changed) {
+    const before = new Set(r.before[lang]), after = new Set(r.after[lang]);
+    const line = el("div", { class: "diff" }, el("b", {}, lang + ": "));
+    for (const f of r.after[lang]) if (!before.has(f)) line.append(el("span", { class: "add" }, "+" + f), "  ");
+    for (const f of r.before[lang]) if (!after.has(f)) line.append(el("span", { class: "del" }, f), "  ");
+    if (JSON.stringify([...before].sort()) === JSON.stringify([...after].sort())) line.append(el("span", { class: "hint" }, "order changed"));
+    box.append(line);
+  }
+  return box;
+}
+function loadVersion(forms, label) {
+  setForms(forms);
+  $("#note").value = `restore ${label}`;
+  msg(`Loaded ${label} into the editor. Save to make it the current version.`, true);
+}
+function msg(text, ok) { const m = $("#msg"); m.textContent = text; m.className = ok ? "ok" : "err"; }
+
+async function save(next) {
+  const reviewer = $("#reviewer").value.trim();
+  if (!reviewer) { msg("Enter your name at the top first.", false); $("#reviewer").focus(); return; }
+  const btns = document.querySelectorAll(".actions button");
+  btns.forEach(b => b.disabled = true);
+  try {
+    const res = await api("/api/save", {
+      id: current.id, reviewer, forms: formsFromEditor(),
+      status: document.querySelector("input[name=status]:checked").value,
+      note: $("#note").value,
+    });
+    dirty = false;
+    const id = current.id;
+    await loadList();
+    if (next) {
+      const visible = [...document.querySelectorAll("nav .item")].map(n => n.dataset.id);
+      const i = visible.indexOf(id);
+      const target = visible[i + 1] || visible[0];
+      if (target && target !== id) return openEntry(target);
+    }
+    await openEntry(id);
+    const r = res.record;
+    msg(`Saved v${r.version} (${r.changed.length ? "changed: " + r.changed.join(", ") : "status only"}).\n` +
+        `Build: ${res.build.ok ? "OK" : "FAILED"} — ${res.build.output}`, res.build.ok);
+  } catch (err) {
+    msg("Not saved: " + err.message, false);
+  } finally {
+    btns.forEach(b => b.disabled = false);
+  }
+}
+
+// ---- wiring ---------------------------------------------------------------
+$("#reviewer").value = localStorage.getItem("reviewer") || "";
+$("#reviewer").addEventListener("change", e => localStorage.setItem("reviewer", e.target.value.trim()));
+$("#search").addEventListener("input", renderList);
+$("#filter").addEventListener("change", renderList);
+document.addEventListener("keydown", e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === "s" && current) { e.preventDefault(); save(false); }
+});
+window.addEventListener("beforeunload", e => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
+loadList().catch(err => { $("#list").textContent = "Cannot load entries: " + err.message; });
+</script>
+</body>
+</html>

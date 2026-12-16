@@ -1,0 +1,737 @@
+# Body locations for the M symptoms:
+#   douleurxx_endroitducorps, douleurxx_irrad,
+#   lesions_peau_endroitducorps, oedeme_endroitducorps
+#
+# Each entry is one body part. Code fields:
+#   L    code (or list of codes) for the left side
+#   R    code (or list of codes) for the right side
+#   any  code (or list) when the part has no side, or when the text gives
+#        no side. If "any" is missing, the build sets any = L + R.
+#
+# "generic: true" marks a broad word ("head", "back") that maps to several
+# candidate codes. The matcher must choose a policy for these.
+#
+# Some parts have only one side in DDXPlus (axilla, lips, heel = right only).
+# For these, "any" points to the only code.
+#
+# V_123 (nowhere) is the default value. It has no forms.
+# Status: DRAFT. A native speaker must review dz_ar and dz_lat.
+
+# --- Head and face ---------------------------------------------------------
+forehead:
+  any: V_89
+  en: [forehead]
+  fr: [front]
+  ar: [الجبهة, الجبين]
+  dz_ar: [جبهتي, الجبهة]
+  dz_lat: [jebhti, jabha, jebha]
+temple:
+  L: V_167
+  R: V_166
+  en: [temple, temples]
+  fr: [tempe, tempes]
+  ar: [الصدغ]
+  dz_ar: [الصدغ, جنب راسي]
+  dz_lat: [sdagh, jenb rassi]
+top_of_head:
+  any: V_62
+  en: [top of my head, top of the head, crown of my head]
+  fr: [dessus de la tête, sommet du crâne]
+  ar: [أعلى الرأس, قمة الرأس]
+  dz_ar: [فوق راسي, النافوخ]
+  dz_lat: [fou9 rassi, nafoukh]
+back_of_head:
+  any: V_25
+  en: [back of my head, back of the head]
+  fr: [arrière de la tête, derrière la tête]
+  ar: [مؤخرة الرأس, خلف الرأس]
+  dz_ar: [ورا راسي, مور راسي]
+  dz_lat: [wra rassi, mour rassi]
+occiput:
+  any: V_124
+  en: [occiput, occipital]
+  fr: [occiput, occipital]
+  ar: [القذال]
+  dz_ar: [ورا راسي من تحت]
+  dz_lat: [wra rassi men ta7t]
+eye:
+  L: V_126
+  R: V_125
+  en: [eye, eyes]
+  fr: [œil, oeil, yeux]
+  ar: [العين, العينين]
+  dz_ar: [عيني, عينيا]
+  dz_lat: [3ini, 3inaya]
+ear:
+  L: V_130
+  R: V_129
+  en: [ear, ears]
+  fr: [oreille, oreilles]
+  ar: [الأذن, الأذنين]
+  dz_ar: [وذني, الودن]
+  dz_lat: [wedni, wden, oudni]
+nose:
+  any: V_122
+  en: [nose]
+  fr: [nez]
+  ar: [الأنف]
+  dz_ar: [نيفي, منخاري, النيف]
+  dz_lat: [nifi, mankhari, nif]
+cheek:
+  L: V_109
+  R: V_108
+  en: [cheek]
+  fr: [joue]
+  ar: [الخد]
+  dz_ar: [خدي, الخد]
+  dz_lat: [khaddi, khed]
+internal_cheek:
+  L: V_111
+  R: V_110
+  en: [inside of my cheek, inner cheek]
+  fr: [intérieur de la joue]
+  ar: [داخل الخد]
+  dz_ar: [الخد من الداخل]
+  dz_lat: [lkhed men dakhel]
+jaw:
+  any: V_121
+  en: [jaw]
+  fr: [mâchoire]
+  ar: [الفك]
+  dz_ar: [الحنك, حنكي]
+  dz_lat: [7nek, 7anki]
+under_jaw:
+  any: V_163
+  en: [under my jaw, under the jaw]
+  fr: [sous la mâchoire]
+  ar: [تحت الفك]
+  dz_ar: [تحت حنكي]
+  dz_lat: [ta7t 7anki]
+chin:
+  any: V_118
+  en: [chin]
+  fr: [menton]
+  ar: [الذقن]
+  dz_ar: [الدقن]
+  dz_lat: [d9en, deg]
+mouth:
+  any: V_32
+  en: [mouth]
+  fr: [bouche]
+  ar: [الفم]
+  dz_ar: [فمي, الفم]
+  dz_lat: [fommi, foum]
+mouth_corner:
+  L: V_42
+  R: V_41
+  en: [corner of my mouth, corner of the mouth]
+  fr: [coin de la bouche, commissure des lèvres]
+  ar: [زاوية الفم]
+  dz_ar: [طرف فمي]
+  dz_lat: [tarf fommi]
+upper_lip:
+  R: V_117
+  any: V_117
+  en: [upper lip, top lip]
+  fr: [lèvre supérieure, lèvre du haut]
+  ar: [الشفة العليا]
+  dz_ar: [الشفة الفوقانية]
+  dz_lat: [chfa fou9ania]
+lower_lip:
+  R: V_116
+  any: V_116
+  en: [lower lip, bottom lip]
+  fr: [lèvre inférieure, lèvre du bas]
+  ar: [الشفة السفلى]
+  dz_ar: [الشفة اللتحتانية]
+  dz_lat: [chfa ta7tania]
+upper_gum:
+  any: V_91
+  en: [upper gum, top gums]
+  fr: [gencive supérieure, gencive du haut]
+  ar: [اللثة العليا]
+  dz_ar: [اللثة الفوقانية]
+  dz_lat: [lletha fou9ania]
+lower_gum:
+  any: V_90
+  en: [lower gum, bottom gums]
+  fr: [gencive inférieure, gencive du bas]
+  ar: [اللثة السفلى]
+  dz_ar: [اللثة اللتحتانية]
+  dz_lat: [lletha ta7tania]
+tongue_top:
+  any: V_61
+  en: [on my tongue, top of the tongue, tongue]
+  fr: [sur la langue, dessus de la langue, langue]
+  ar: [فوق اللسان, اللسان]
+  dz_ar: [فوق لساني, لساني]
+  dz_lat: [fou9 lsani, lsani]
+under_tongue:
+  any: V_162
+  en: [under my tongue, under the tongue]
+  fr: [sous la langue]
+  ar: [تحت اللسان]
+  dz_ar: [تحت لساني]
+  dz_lat: [ta7t lsani]
+palate:
+  any: V_137
+  dataset_en: palace
+  en: [palate, roof of my mouth, roof of the mouth]
+  fr: [palais]
+  ar: [سقف الحلق, الحنك الأعلى]
+  dz_ar: [سقف فمي]
+  dz_lat: [sa9f fommi]
+tonsil:
+  L: V_21
+  R: V_20
+  en: [tonsil, tonsils]
+  fr: [amygdale, amygdales]
+  ar: [اللوزة, اللوزتين]
+  dz_ar: [اللوزتين, الأميغدال]
+  dz_lat: [louzatayn, les amygdales]
+pharynx:
+  any: V_148
+  en: [pharynx, back of my throat, throat]
+  fr: [pharynx, fond de la gorge, gorge]
+  ar: [البلعوم, الحلق]
+  dz_ar: [الحلق, حلقي]
+  dz_lat: [7al9i, l7al9]
+
+# --- Neck -----------------------------------------------------------------
+back_of_neck:
+  any: V_26
+  en: [back of my neck, back of the neck, nape]
+  fr: [nuque, arrière du cou]
+  ar: [مؤخرة العنق, القفا]
+  dz_ar: [القفا, ورا رقبتي]
+  dz_lat: [l9fa, wra r9obti]
+side_of_neck:
+  L: V_54
+  R: V_53
+  en: [side of my neck, side of the neck]
+  fr: [côté du cou]
+  ar: [جانب الرقبة]
+  dz_ar: [جنب رقبتي]
+  dz_lat: [jenb r9obti]
+thyroid_cartilage:
+  any: V_33
+  en: [adam's apple, thyroid cartilage]
+  fr: [pomme d'adam, cartilage thyroïde]
+  ar: [تفاحة آدم, الغضروف الدرقي]
+  dz_ar: [القرجومة, حبة القرجومة]
+  dz_lat: [gerjouma, gerjoumti]
+trachea:
+  any: V_174
+  en: [windpipe, trachea]
+  fr: [trachée]
+  ar: [القصبة الهوائية]
+  dz_ar: [قصبة النفس]
+  dz_lat: [9asbet nnefs]
+cervical_spine:
+  any: V_38
+  en: [cervical spine, neck spine, cervical vertebrae]
+  fr: [colonne cervicale, cervicales]
+  ar: [الفقرات العنقية]
+  dz_ar: [فقرات الرقبة, السارفيكال]
+  dz_lat: [les cervicales, fa9arat r9ba]
+
+# --- Chest and back -------------------------------------------------------
+upper_chest:
+  any: V_101
+  en: [upper chest, top of my chest]
+  fr: [haut de la poitrine, haut du thorax]
+  ar: [أعلى الصدر]
+  dz_ar: [فوق صدري, الصدر من فوق]
+  dz_lat: [fou9 sdri, sder men fou9]
+lower_chest:
+  any: V_29
+  en: [lower chest, bottom of my chest]
+  fr: [bas de la poitrine, bas du thorax]
+  ar: [أسفل الصدر]
+  dz_ar: [تحت صدري, الصدر من تحت]
+  dz_lat: [ta7t sdri, sder men ta7t]
+side_of_chest:
+  L: V_56
+  R: V_55
+  en: [side of my chest, side of the chest, ribs]
+  fr: [côté de la poitrine, côté du thorax, côtes]
+  ar: [جانب الصدر, الأضلاع]
+  dz_ar: [الضلوع, جنب صدري]
+  dz_lat: [ldlou3, jenb sdri]
+posterior_chest:
+  L: V_171
+  R: V_170
+  en: [back of my chest, upper back]
+  fr: [thorax postérieur, haut du dos]
+  ar: [الجهة الخلفية للصدر, أعلى الظهر]
+  dz_ar: [ظهري من فوق]
+  dz_lat: [dahri men fou9]
+breast:
+  L: V_160
+  R: V_159
+  en: [breast]
+  fr: [sein]
+  ar: [الثدي]
+  dz_ar: [البزولة]
+  dz_lat: [bzoula, sein]
+axilla:
+  R: V_18
+  any: V_18
+  en: [armpit, axilla]
+  fr: [aisselle]
+  ar: [الإبط]
+  dz_ar: [الباط, تحت يدي]
+  dz_lat: [lbat, ta7t yeddi]
+scapula:
+  L: V_128
+  R: V_127
+  en: [shoulder blade]
+  fr: [omoplate]
+  ar: [لوح الكتف]
+  dz_ar: [اللوحة, لوحة الكتف]
+  dz_lat: [lou7a, lou7at lktef]
+thoracic_spine:
+  any: V_39
+  en: [middle of my back, thoracic spine, mid back]
+  fr: [milieu du dos, colonne dorsale, dorsales]
+  ar: [وسط الظهر, الفقرات الصدرية]
+  dz_ar: [وسط ظهري]
+  dz_lat: [wast dahri]
+lumbar_spine:
+  any: V_40
+  en: [lower back, low back, lumbar]
+  fr: [bas du dos, lombaires, colonne lombaire]
+  ar: [أسفل الظهر, الفقرات القطنية]
+  dz_ar: [تحت ظهري, الكلاوي, السنسلة من تحت]
+  dz_lat: [ta7t dahri, lklawi, sensla men ta7t]
+
+# --- Abdomen and pelvis ---------------------------------------------------
+epigastric:
+  any: V_197
+  en: [upper stomach, pit of my stomach, epigastric]
+  fr: [épigastre, creux de l'estomac, estomac]
+  ar: [فم المعدة, أعلى البطن]
+  dz_ar: [فم المعدة, المعدة]
+  dz_lat: [fom lma3da, lma3da, l'estomac]
+belly:
+  any: V_187
+  en: [belly, stomach, tummy, abdomen]
+  fr: [ventre, abdomen]
+  ar: [البطن]
+  dz_ar: [كرشي, الكرش]
+  dz_lat: [kerchi, kerch, karch]
+hypochondrium:
+  L: V_104
+  R: V_103
+  en: [under my ribs, below the ribs]
+  fr: [hypochondre, sous les côtes]
+  ar: [تحت الأضلاع]
+  dz_ar: [تحت الضلوع]
+  dz_lat: [ta7t ldlou3]
+flank:
+  L: V_85
+  R: V_84
+  en: [flank, side of my belly]
+  fr: [flanc]
+  ar: [الخاصرة]
+  dz_ar: [الجنب, جنبي]
+  dz_lat: [jenbi, jenb]
+iliac_fossa:
+  L: V_88
+  R: V_87
+  en: [lower side of my belly, iliac fossa]
+  fr: [fosse iliaque, bas du ventre sur le côté]
+  ar: [الحفرة الحرقفية, أسفل البطن الجانبي]
+  dz_ar: [تحت كرشي من الجنب]
+  dz_lat: [ta7t kerchi men jenb]
+pubis:
+  any: V_153
+  en: [pubic area, pubis]
+  fr: [pubis]
+  ar: [العانة]
+  dz_ar: [العانة, تحت السرة]
+  dz_lat: [3ana, ta7t ssorra]
+buttock:
+  L: V_83
+  R: V_82
+  en: [buttock, buttocks]
+  fr: [fesse, fesses]
+  ar: [الألية, المؤخرة]
+  dz_ar: [الترمة]
+  dz_lat: [torma, les fesses]
+penis:
+  any: V_155
+  en: [penis]
+  fr: [pénis, verge]
+  ar: [القضيب]
+  dz_ar: [القضيب]
+  dz_lat: [9adib]
+scrotum:
+  any: V_158
+  en: [scrotum]
+  fr: [scrotum, bourses]
+  ar: [كيس الصفن]
+  dz_ar: [الصفن]
+  dz_lat: [les bourses]
+testicle:
+  L: V_169
+  R: V_168
+  en: [testicle, testicles, testis]
+  fr: [testicule, testicules]
+  ar: [الخصية]
+  dz_ar: [الخصية]
+  dz_lat: [khosya, khasya]
+vagina:
+  any: V_186
+  en: [vagina]
+  fr: [vagin]
+  ar: [المهبل]
+  dz_ar: [المهبل]
+  dz_lat: [mahbal]
+labia_majora:
+  L: V_96
+  R: V_95
+  en: [labia majora, outer labia]
+  fr: [grande lèvre, grandes lèvres]
+  ar: [الشفر الكبير]
+  dz_ar: [الشفر الكبير]
+  dz_lat: [chafr kbir]
+labia_minora:
+  L: V_147
+  R: V_146
+  en: [labia minora, inner labia]
+  fr: [petite lèvre, petites lèvres]
+  ar: [الشفر الصغير]
+  dz_ar: [الشفر الصغير]
+  dz_lat: [chafr sghir]
+
+# --- Upper limb -----------------------------------------------------------
+shoulder:
+  L: V_195
+  R: V_194
+  en: [shoulder]
+  fr: [épaule]
+  ar: [الكتف]
+  dz_ar: [كتفي, الكتف]
+  dz_lat: [ktefi, ktef]
+biceps:
+  L: V_31
+  R: V_30
+  en: [biceps, upper arm]
+  fr: [biceps, haut du bras]
+  ar: [العضد, العضلة ذات الرأسين]
+  dz_ar: [العضلة تاع يدي]
+  dz_lat: [biceps, l3adala ta3 yeddi]
+triceps:
+  L: V_178
+  R: V_177
+  en: [triceps, back of my upper arm]
+  fr: [triceps, arrière du bras]
+  ar: [العضلة ثلاثية الرؤوس]
+  dz_ar: [الذراع من ورا]
+  dz_lat: [dra3 men wra, triceps]
+elbow:
+  L: V_46
+  R: V_45
+  en: [elbow]
+  fr: [coude]
+  ar: [المرفق, الكوع]
+  dz_ar: [المرفق, الكوع]
+  dz_lat: [lmerfe9, coude]
+forearm:
+  L: V_28
+  R: V_27
+  en: [forearm]
+  fr: [avant-bras]
+  ar: [الساعد]
+  dz_ar: [الذراع, الساعد]
+  dz_lat: [dra3, sa3ed]
+wrist_dorsal:
+  L: V_75
+  R: V_74
+  en: [back of my wrist, back of the wrist]
+  fr: [dos du poignet]
+  ar: [ظهر الرسغ]
+  dz_ar: [ظهر المعصم]
+  dz_lat: [dhar lmo3sam]
+wrist_palmar:
+  L: V_81
+  R: V_80
+  en: [inside of my wrist, inner wrist]
+  fr: [intérieur du poignet]
+  ar: [باطن الرسغ]
+  dz_ar: [المعصم من الداخل]
+  dz_lat: [lmo3sam men dakhel]
+hand_dorsal:
+  L: V_77
+  R: V_76
+  en: [back of my hand, back of the hand, hand]
+  fr: [dos de la main, main]
+  ar: [ظهر اليد, اليد]
+  dz_ar: [ظهر يدي]
+  dz_lat: [dhar yeddi]
+thumb:
+  L: V_152
+  R: V_151
+  en: [thumb]
+  fr: [pouce]
+  ar: [الإبهام]
+  dz_ar: [البوس, الصبع الكبير]
+  dz_lat: [pouce, sba3 lkbir]
+index_finger:
+  L: V_68
+  R: V_67
+  en: [index finger, pointer finger]
+  fr: [index]
+  ar: [السبابة]
+  dz_ar: [صبع الشهادة]
+  dz_lat: [sba3 chhada]
+middle_finger:
+  L: V_70
+  R: V_69
+  en: [middle finger]
+  fr: [majeur, doigt du milieu]
+  ar: [الإصبع الأوسط, الوسطى]
+  dz_ar: [الصبع الوسطاني]
+  dz_lat: [sba3 lwastani]
+ring_finger:
+  L: V_64
+  R: V_63
+  en: [ring finger]
+  fr: [annulaire]
+  ar: [البنصر]
+  dz_ar: [صبع الخاتم]
+  dz_lat: [sba3 lkhatem]
+little_finger:
+  L: V_66
+  R: V_65
+  en: [little finger, pinky]
+  fr: [auriculaire, petit doigt]
+  ar: [الخنصر]
+  dz_ar: [الصبع الصغير]
+  dz_lat: [sba3 sghir]
+
+# --- Lower limb -----------------------------------------------------------
+hip:
+  L: V_100
+  R: V_99
+  en: [hip]
+  fr: [hanche]
+  ar: [الورك]
+  dz_ar: [الورك, لانش]
+  dz_lat: [lwerk, la hanche]
+thigh:
+  L: V_52
+  R: V_51
+  en: [thigh]
+  fr: [cuisse]
+  ar: [الفخذ]
+  dz_ar: [فخذي, الفخذ]
+  dz_lat: [fakhdi, fkhed]
+hamstring:
+  L: V_106
+  R: V_105
+  dataset_en: ischio jambier
+  en: [hamstring, back of my thigh]
+  fr: [ischio-jambiers, ischio, arrière de la cuisse]
+  ar: [خلف الفخذ, أوتار الركبة]
+  dz_ar: [ورا الفخذ]
+  dz_lat: [wra lfkhed]
+knee:
+  L: V_93
+  R: V_92
+  en: [knee]
+  fr: [genou]
+  ar: [الركبة]
+  dz_ar: [ركبتي, الركبة]
+  dz_lat: [rokbti, rokba, genou]
+popliteal_fossa:
+  L: V_48
+  R: V_47
+  en: [back of my knee, behind the knee]
+  fr: [creux poplité, derrière le genou, creux du genou]
+  ar: [خلف الركبة, المأبض]
+  dz_ar: [ورا الركبة]
+  dz_lat: [wra rokba]
+tibia:
+  L: V_173
+  R: V_172
+  en: [shin, tibia]
+  fr: [tibia]
+  ar: [قصبة الساق]
+  dz_ar: [عظم الساق]
+  dz_lat: [l3dem ta3 sa9]
+calf:
+  L: V_120
+  R: V_119
+  en: [calf]
+  fr: [mollet]
+  ar: [ربلة الساق, بطة الساق]
+  dz_ar: [الساق من ورا, البطة]
+  dz_lat: [sa9 men wra, lbetta]
+ankle:
+  L: V_35
+  R: V_34
+  en: [ankle]
+  fr: [cheville]
+  ar: [الكاحل]
+  dz_ar: [الكعبة]
+  dz_lat: [ka3ba, cheville]
+ankle_back:
+  L: V_24
+  R: V_23
+  en: [back of my ankle, achilles tendon]
+  fr: [arrière de la cheville, tendon d'achille]
+  ar: [خلف الكاحل, وتر أخيل]
+  dz_ar: [ورا الكعبة, العرقوب]
+  dz_lat: [wra ka3ba, 3ar9oub]
+heel:
+  R: V_164
+  any: V_164
+  en: [heel]
+  fr: [talon]
+  ar: [العقب]
+  dz_ar: [التالون, الكعب]
+  dz_lat: [talon, ka3b]
+foot_dorsal:
+  L: V_73
+  R: V_72
+  en: [top of my foot, top of the foot]
+  fr: [dessus du pied, dos du pied]
+  ar: [ظهر القدم]
+  dz_ar: [فوق رجلي]
+  dz_lat: [fou9 rejli]
+foot_lateral:
+  L: V_44
+  R: V_43
+  en: [outer side of my foot, outside of my foot]
+  fr: [côté externe du pied, bord externe du pied]
+  ar: [الجانب الخارجي للقدم]
+  dz_ar: [جنب رجلي من برا]
+  dz_lat: [jenb rejli men barra]
+sole:
+  L: V_150
+  R: V_149
+  en: [sole, bottom of my foot]
+  fr: [plante du pied]
+  ar: [باطن القدم]
+  dz_ar: [تحت رجلي]
+  dz_lat: [ta7t rejli]
+big_toe:
+  L: V_132
+  R: V_131
+  en: [big toe]
+  fr: [gros orteil]
+  ar: [إبهام القدم]
+  dz_ar: [الصبع الكبير تاع رجلي]
+  dz_lat: [sba3 lkbir ta3 rejli]
+second_toe:
+  L: V_134
+  R: V_133
+  en: [second toe]
+  fr: [deuxième orteil]
+  ar: [الإصبع الثاني للقدم]
+  dz_ar: [الصبع الثاني تاع رجلي]
+  dz_lat: [sba3 tani ta3 rejli]
+third_toe:
+  L: V_136
+  R: V_135
+  en: [third toe, middle toe]
+  fr: [troisième orteil]
+  ar: [الإصبع الثالث للقدم]
+  dz_ar: [الصبع الثالث تاع رجلي]
+  dz_lat: [sba3 talet ta3 rejli]
+little_toe:
+  L: V_145
+  R: V_144
+  en: [little toe, pinky toe]
+  fr: [petit orteil]
+  ar: [خنصر القدم]
+  dz_ar: [الصبع الصغير تاع رجلي]
+  dz_lat: [sba3 sghir ta3 rejli]
+
+# --- Generic words (several candidate codes) ------------------------------
+head:
+  generic: true
+  any: [V_89, V_166, V_167, V_62, V_25, V_124]
+  en: [head, headache]
+  fr: [tête, mal de tête, maux de tête, céphalée]
+  ar: [الرأس, صداع]
+  dz_ar: [راسي, الراس, وجع الراس]
+  dz_lat: [rassi, rasi, rass, wja3 rass]
+neck:
+  generic: true
+  any: [V_26, V_53, V_54, V_38]
+  en: [neck]
+  fr: [cou]
+  ar: [الرقبة, العنق]
+  dz_ar: [رقبتي, الرقبة]
+  dz_lat: [r9obti, r9ba]
+chest:
+  generic: true
+  any: [V_101, V_29]
+  en: [chest]
+  fr: [poitrine, thorax]
+  ar: [الصدر]
+  dz_ar: [صدري, الصدر]
+  dz_lat: [sdri, sder]
+back:
+  generic: true
+  any: [V_39, V_40, V_170, V_171]
+  en: [back]
+  fr: [dos]
+  ar: [الظهر]
+  dz_ar: [ظهري, الظهر]
+  dz_lat: [dahri, dhar]
+wrist:
+  generic: true
+  L: [V_75, V_81]
+  R: [V_74, V_80]
+  en: [wrist]
+  fr: [poignet]
+  ar: [الرسغ, المعصم]
+  dz_ar: [المعصم]
+  dz_lat: [mo3sam, poignet]
+finger:
+  generic: true
+  L: [V_152, V_68, V_70, V_64, V_66]
+  R: [V_151, V_67, V_69, V_63, V_65]
+  en: [finger, fingers]
+  fr: [doigt, doigts]
+  ar: [الإصبع, الأصابع]
+  dz_ar: [صبعي, الصوابع]
+  dz_lat: [sba3i, swabe3]
+toe:
+  generic: true
+  L: [V_132, V_134, V_136, V_145]
+  R: [V_131, V_133, V_135, V_144]
+  en: [toe, toes]
+  fr: [orteil, orteils]
+  ar: [إصبع القدم, أصابع القدم]
+  dz_ar: [صوابع رجلي]
+  dz_lat: [swabe3 rejli]
+lip:
+  generic: true
+  any: [V_117, V_116]
+  en: [lip, lips]
+  fr: [lèvre, lèvres]
+  ar: [الشفة, الشفاه]
+  dz_ar: [شفتي, الشفايف]
+  dz_lat: [chfa, chfayef]
+gum:
+  generic: true
+  any: [V_91, V_90]
+  en: [gum, gums]
+  fr: [gencive, gencives]
+  ar: [اللثة]
+  dz_ar: [اللثة]
+  dz_lat: [lletha]
+foot:
+  generic: true
+  L: [V_73, V_44, V_150]
+  R: [V_72, V_43, V_149]
+  en: [foot, feet]
+  fr: [pied, pieds]
+  ar: [القدم, القدمين]
+  dz_ar: [رجلي, رجليا]
+  dz_lat: [rejli, rjliya]

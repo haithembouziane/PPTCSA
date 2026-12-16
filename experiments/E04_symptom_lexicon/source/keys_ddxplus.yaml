@@ -1,0 +1,904 @@
+# Surface forms for the 111 DDXPlus symptom keys.
+#
+# Languages:
+#   en      English
+#   fr      French
+#   ar      Modern Standard Arabic
+#   dz_ar   Algerian Darija, Arabic script
+#   dz_lat  Algerian Darija, Latin script (Arabizi: 3=ع 7=ح 9=ق 5/kh=خ gh=غ ch=ش)
+#
+# Rules:
+#   - A form is a word or a short phrase that a patient can write.
+#   - Do not write negated forms here. The matcher handles negation.
+#   - "label" is the corrected English name of the key.
+#   - Status: DRAFT. A native speaker must review dz_ar and dz_lat.
+#
+# YAML note: do not put ", " or ": " inside a form.
+
+adp_dlr:
+  label: swollen or painful lymph nodes
+  en: [swollen lymph nodes, painful lymph nodes, swollen glands, lymph nodes]
+  fr: [ganglions gonflés, ganglions douloureux, ganglions, adénopathie]
+  ar: [تضخم الغدد اللمفاوية, غدد لمفاوية متورمة, الغدد اللمفاوية]
+  dz_ar: [الغدد منفوخين, عندي الغدد, الغانغليون]
+  dz_lat: [ghodad mnefkhin, 3andi lghodad, les ganglions, ganglion]
+
+angor_accelere:
+  label: symptoms worsening with less and less effort
+  en: [getting worse with less effort, worse every day, less effort brings it on, getting worse over two weeks]
+  fr: [de pire en pire, s'aggrave avec moins d'effort, au moindre effort maintenant, ça s'aggrave]
+  ar: [تزداد الأعراض سوءا, تظهر مع مجهود أقل]
+  dz_ar: [راهي تزيد كل يوم, بأقل حركة تجيني, حتى بلا مجهود تجيني]
+  dz_lat: [rahi tzid kol youm, b a9al 7araka tjini, 7ata bla jhad tjini]
+
+angor_repos:
+  label: chest pain at rest
+  en: [chest pain at rest, chest pain while resting, chest hurts even at rest]
+  fr: [douleur thoracique au repos, mal à la poitrine au repos, douleur au repos]
+  ar: [ألم في الصدر أثناء الراحة, ألم الصدر في وقت الراحة]
+  dz_ar: [صدري يوجعني وأنا مريح, وجع في صدري حتى وأنا قاعد]
+  dz_lat: [sdri yoja3ni w ana mri7, wja3 f sdri 7ata w ana 9a3ed]
+
+anxiete_s:
+  label: anxiety
+  en: [anxious, anxiety, nervous, worried, stressed]
+  fr: [anxieux, anxieuse, angoisse, angoissé, stressé, inquiet]
+  ar: [قلق, توتر, متوتر]
+  dz_ar: [مقلق, قلقان, ستريسي, القلقة, خايف]
+  dz_lat: [m9alle9, 9al9an, stressi, stressé, l9al9a, khayef]
+
+apnee:
+  label: breathing stops during sleep
+  en: [stop breathing while sleeping, sleep apnea, sleep apnoea, breathing stops at night]
+  fr: [apnée du sommeil, apnée, arrête de respirer en dormant]
+  ar: [انقطاع النفس أثناء النوم, توقف التنفس أثناء النوم]
+  dz_ar: [نفسي يحبس كي نرقد, ينقطعلي النفس في الليل]
+  dz_lat: [nefsi ye7bes ki nor9od, yen9ta3li nnefs fel lil]
+
+ballon_abdo:
+  label: bloated abdomen
+  en: [bloated, bloating, swollen belly, distended abdomen, swollen stomach]
+  fr: [ballonnement, ballonné, ventre gonflé, ventre ballonné]
+  ar: [انتفاخ البطن, بطن منتفخ]
+  dz_ar: [كرشي منفوخة, كرشي متنفخة, النفخة في كرشي]
+  dz_lat: [kerchi mnefkha, kerchi menfou5a, kerchi mtenfkha, nefkha f kerchi]
+
+boire_ped:
+  label: decreased eating or drinking (child)
+  en: [not drinking, not feeding, refuses to feed, feeds poorly, drinks less]
+  fr: [boit moins, refuse de boire, refuse le biberon, ne boit plus, mange moins]
+  ar: [قلة الرضاعة, يرفض الرضاعة, لا يشرب]
+  dz_ar: [ما يرضعش, ما يشربش, ما حبش يرضع, ما راهش ياكل]
+  dz_lat: [ma yerda3ch, ma yechrebch, ma 7abch yerda3, ma rahch yakol]
+
+bw_bending:
+  label: pain relieved by leaning forward
+  en: [better when leaning forward, eases when I lean forward, relieved by bending forward]
+  fr: [soulagé en se penchant en avant, mieux penché en avant]
+  ar: [يخف الألم عند الانحناء للأمام]
+  dz_ar: [كي ننحني لقدام يخف, كي نميل لقدام يخف]
+  dz_lat: [ki nen7ni l9oddam ykhaf, ki nmil l9oddam ykhaf]
+
+claud_mâchoire:
+  label: jaw pain or weakness
+  en: [jaw pain, jaw weakness, jaw tired when chewing, pain in my jaw]
+  fr: [douleur à la mâchoire, mal à la mâchoire, faiblesse de la mâchoire]
+  ar: [ألم في الفك, ضعف الفك]
+  dz_ar: [حنكي يوجعني, وجع في الحنك, حنكي يعيا كي نمضغ]
+  dz_lat: [7anki yoja3ni, wja3 fel 7nek, 7anki y3ya ki nmdegh]
+
+confusion:
+  label: confusion
+  en: [confused, confusion, disoriented, disorientated]
+  fr: [confus, confusion, désorienté, désorientée]
+  ar: [ارتباك, تشوش, مشوش الذهن]
+  dz_ar: [تلفت, راني تالف, مخلط, ما راني فاهم والو]
+  dz_lat: [tlfet, rani talef, mkhalet, ma rani fahem walou]
+
+contact_allergie:
+  label: contact with a known allergen
+  en: [allergic to, ate something I am allergic to, touched something I am allergic to, allergic reaction]
+  fr: [allergique à, contact avec un allergène, réaction allergique]
+  ar: [حساسية من, لمست شيئا عندي حساسية منه, رد فعل تحسسي]
+  dz_ar: [عندي الحساسية من, كليت حاجة تعطيني الحساسية, الحساسية]
+  dz_lat: [3andi l7assassiya men, klit 7aja t3tini l7assassiya, l7assassiya, allergie]
+
+convulsion:
+  label: seizure
+  en: [seizure, convulsion, convulsions, fit, epileptic fit]
+  fr: [convulsion, convulsions, crise d'épilepsie, crise convulsive]
+  ar: [تشنجات, نوبة صرع, اختلاج]
+  dz_ar: [جاتني الكريز, التشنجات, الصرع, ضربتني الكريز]
+  dz_lat: [jatni la crise, tachannojat, sar3, drbatni la crise]
+
+crach_sg:
+  label: coughing up blood
+  en: [coughing up blood, cough up blood, blood in sputum, spitting blood]
+  fr: [crache du sang, cracher du sang, sang en toussant, hémoptysie]
+  ar: [سعال مصحوب بدم, بصق الدم, نفث الدم]
+  dz_ar: [الدم مع الكحة, نكحكح الدم, نبزق الدم]
+  dz_lat: [dem m3a lk7a, nko7 dem, nkoh dem, nbze9 dem]
+
+diaph:
+  label: excessive sweating
+  en: [sweating a lot, excessive sweating, heavy sweating, sweats]
+  fr: [transpiration excessive, je transpire beaucoup, sueurs, sueurs abondantes]
+  ar: [تعرق شديد, تعرق مفرط, عرق كثير]
+  dz_ar: [نعرق بزاف, العرق بزاف, راني نعرق]
+  dz_lat: [n3re9 bezzaf, l3ra9 bezzaf, rani n3re9]
+
+diarrhee:
+  label: diarrhea
+  en: [diarrhea, diarrhoea, loose stools, watery stools, runny stools]
+  fr: [diarrhée, selles liquides, la courante]
+  ar: [إسهال, براز سائل]
+  dz_ar: [كرشي تجري, الإسهال, كرشي حالة, ندخل للتواليت بزاف]
+  dz_lat: [kerchi tejri, ishal, kerchi 7alla, nodkhol l toilette bezzaf]
+
+diplopie:
+  label: double vision
+  en: [double vision, seeing double, see two images]
+  fr: [vision double, je vois double, diplopie]
+  ar: [رؤية مزدوجة, ازدواج الرؤية]
+  dz_ar: [نشوف زوج, نشوف الحاجة زوج, نشوف دوبل]
+  dz_lat: [nchouf zouj, nchouf l7aja zouj, nchouf double]
+
+douleurxx:
+  label: pain
+  en: [pain, painful, ache, aching, hurts, sore]
+  fr: [douleur, douloureux, douloureuse, j'ai mal, mal au, mal à la]
+  ar: [ألم, وجع, يؤلمني]
+  dz_ar: [وجع, يوجعني, توجعني, يوجعوني]
+  dz_lat: [wja3, yoja3ni, toja3ni, yoj3ouni, ywaja3ni, twaja3ni]
+
+douleurxx_carac:
+  label: pain character
+  en: [the pain feels like, kind of pain, type of pain]
+  fr: [type de douleur, la douleur est comme]
+  ar: [نوع الألم]
+  dz_ar: [الوجع كيما]
+  dz_lat: [lwja3 kima]
+
+douleurxx_endroitducorps:
+  label: pain location
+  en: [pain in, hurts in, ache in]
+  fr: [douleur au, douleur à la, mal au, mal à la]
+  ar: [ألم في]
+  dz_ar: [وجع في]
+  dz_lat: [wja3 f, wja3 fel]
+
+douleurxx_intens:
+  label: pain intensity
+  en: [pain intensity, pain level, how bad the pain is]
+  fr: [intensité de la douleur, niveau de douleur]
+  ar: [شدة الألم]
+  dz_ar: [قوة الوجع]
+  dz_lat: [9owat lwja3]
+
+douleurxx_irrad:
+  label: pain radiation
+  en: [radiates to, spreads to, goes down to, shoots to, travels to]
+  fr: [irradie, se propage vers, descend dans, part vers]
+  ar: [ينتشر إلى, يمتد إلى]
+  dz_ar: [يهبط ل, يروح ل, يمشي حتى ل, يطلع ل]
+  dz_lat: [yahbet l, yrou7 l, ymchi 7ata l, ytla3 l]
+
+douleurxx_precis:
+  label: pain localization precision
+  en: [where exactly, location of the pain]
+  fr: [localisation de la douleur, où exactement]
+  ar: [موضع الألم]
+  dz_ar: [وين بالضبط]
+  dz_lat: [win bedabt]
+
+douleurxx_soudain:
+  label: pain onset speed
+  en: [the pain started, the pain came on]
+  fr: [la douleur a commencé, la douleur est apparue]
+  ar: [بدأ الألم]
+  dz_ar: [بدا الوجع, جاني الوجع]
+  dz_lat: [bda lwja3, jani lwja3]
+
+dysarthrie:
+  label: difficulty articulating words
+  en: [slurred speech, difficulty speaking, trouble talking, can't get my words out]
+  fr: [difficulté à parler, troubles de la parole, dysarthrie, parole pâteuse]
+  ar: [صعوبة في الكلام, ثقل اللسان]
+  dz_ar: [لساني ثقيل, ما نقدرش نهدر مليح, الهدرة ثقلت عليا]
+  dz_lat: [lsani t9il, ma n9derch nahder mli7, lhadra t9let 3liya]
+
+dysp_effort:
+  label: shortness of breath on minimal effort
+  en: [out of breath with little effort, breathless when walking, short of breath on exertion, out of breath on stairs]
+  fr: [essoufflé au moindre effort, essoufflement à l'effort, souffle court en marchant]
+  ar: [ضيق التنفس عند المجهود, ألهث عند المشي]
+  dz_ar: [نفسي يتقطع كي نطلع الدروج, نلهث كي نمشي, شوية حركة ونلهث]
+  dz_lat: [nefsi yet9atta3 ki ntla3 drouj, nelhat ki nemchi, chwiya 7araka w nelhat]
+
+dysphagie:
+  label: difficulty swallowing
+  en: [difficulty swallowing, trouble swallowing, hard to swallow, food gets stuck]
+  fr: [difficulté à avaler, mal à avaler, dysphagie, j'ai du mal à avaler]
+  ar: [صعوبة في البلع, عسر البلع]
+  dz_ar: [ما نقدرش نبلع, البلعة صعيبة, الماكلة تحبس في قرجومتي]
+  dz_lat: [ma n9derch nebla3, lbal3a s3iba, lmakla te7bes f gerjoumti]
+
+dyspn:
+  label: shortness of breath
+  en: [shortness of breath, short of breath, difficulty breathing, can't breathe, breathless, trouble breathing]
+  fr: [essoufflement, essoufflé, difficulté à respirer, du mal à respirer, souffle court]
+  ar: [ضيق في التنفس, صعوبة في التنفس, ضيق النفس]
+  dz_ar: [ضيقة في النفس, نفسي مقطوع, ما نقدرش نتنفس, نتنفس بالسيف]
+  dz_lat: [di9a f nnefs, nefsi m9tou3, ma n9derch ntnaffes, ntnaffes bessif]
+
+dyspn_noct:
+  label: night-time breathlessness that wakes the patient
+  en: [wake up at night short of breath, wake up choking at night, can't breathe at night]
+  fr: [réveillé la nuit par un essoufflement, étouffement la nuit]
+  ar: [ضيق النفس ليلا يوقظني]
+  dz_ar: [نوض في الليل ما نقدرش نتنفس, النفس يقطعلي في الليل]
+  dz_lat: [nnod fel lil ma n9derch ntnaffes, nnefs y9ta3li fel lil]
+
+erytheme_occ:
+  label: red eyes
+  en: [red eyes, red eye, bloodshot eyes, eye redness]
+  fr: [yeux rouges, œil rouge, oeil rouge, rougeur des yeux]
+  ar: [احمرار العين, عيون حمراء]
+  dz_ar: [عينيا حمورين, عيني حمرا]
+  dz_lat: [3inaya 7amrin, 3inaya 7moura, 3ini 7amra]
+
+etouff:
+  label: choking or suffocating sensation
+  en: [choking, suffocating, feel like choking]
+  fr: [étouffement, j'étouffe, sensation d'étouffement]
+  ar: [اختناق, أشعر بالاختناق]
+  dz_ar: [راني نتخنق, نحس روحي نتخنق, الخنقة]
+  dz_lat: [rani netkhne9, n7ess rou7i netkhne9, lkhan9a]
+
+etourdissement:
+  label: mild dizziness or lightheadedness
+  en: [dizzy, dizziness, lightheaded, unsteady]
+  fr: [étourdi, étourdissement, tête qui tourne, vertige léger]
+  ar: [دوار خفيف, دوخة]
+  dz_ar: [الدوخة, راني دايخ, راسي يدور]
+  dz_lat: [dokha, rani daye5, rani dayekh, rasi ydour]
+
+expecto:
+  label: productive cough with coloured or abundant sputum
+  en: [coughing up phlegm, coloured sputum, green phlegm, yellow phlegm, productive cough]
+  fr: [crachats colorés, toux grasse, glaires, expectorations]
+  ar: [بلغم ملون, سعال مع بلغم]
+  dz_ar: [نخرج البلغم, البلغم, كحة بالبلغم]
+  dz_lat: [nkhrej lbalgham, lbalgham, k7a b lbalgham]
+
+faible:
+  label: feeling faint
+  en: [about to faint, feel faint, going to pass out, feel like fainting]
+  fr: [je vais m'évanouir, sensation de malaise, faible et étourdi, envie de m'évanouir]
+  ar: [أشعر بالإغماء, على وشك الإغماء]
+  dz_ar: [حاب يغمى عليا, نحس روحي رايح نطيح, راح يغمى عليا]
+  dz_lat: [7ab yghma 3liya, n7ess rou7i ray7 nti7, ra7 yghma 3liya]
+
+faiblesse faciale:
+  label: facial or eye muscle weakness
+  en: [facial weakness, weak face muscles, weak eye muscles]
+  fr: [faiblesse du visage, faiblesse faciale, muscles du visage faibles]
+  ar: [ضعف عضلات الوجه, ضعف عضلات العين]
+  dz_ar: [وجهي ما فيهش القوة, عضلات وجهي ضعاف]
+  dz_lat: [wejhi ma fihch l9owa, 3adalat wejhi d3af]
+
+faiblesse_msmi:
+  label: weakness in both arms or both legs
+  en: [weak arms and legs, weakness in both legs, weakness in both arms, legs feel weak]
+  fr: [faiblesse des bras et des jambes, jambes faibles, bras faibles]
+  ar: [ضعف في الذراعين والساقين, ضعف الأطراف]
+  dz_ar: [رجليا ما فيهمش القوة, يديا ورجليا ضعاف, رجليا مرخيين]
+  dz_lat: [rjliya ma fihomch l9owa, ydiya w rjliya d3af, rjliya merkhyin]
+
+fatig_ext:
+  label: extreme fatigue (cannot do usual activities)
+  en: [too tired to do anything, stuck in bed, bedridden, exhausted all day]
+  fr: [épuisé, cloué au lit, incapable de faire mes activités, fatigue extrême]
+  ar: [إرهاق شديد, طريح الفراش]
+  dz_ar: [مهلوك, ما نقدرش نوض من الفراش, راني طايح في الفراش]
+  dz_lat: [mahlouk, ma n9derch nnod mel frach, rani ta7 fel frach]
+
+fatig_mod:
+  label: constant fatigue or unrefreshing sleep
+  en: [tired, fatigue, always tired, tiredness, unrefreshing sleep]
+  fr: [fatigué, fatiguée, fatigue, toujours fatigué, sommeil non réparateur]
+  ar: [تعب, إرهاق, تعب مستمر]
+  dz_ar: [عيان, العيا, ديما عيان, نرقد وننوض عيان]
+  dz_lat: [3iyan, l3ya, dima 3iyan, nor9od w nnod 3iyan]
+
+fatigabilité_msk:
+  label: muscle weakness that increases with fatigue or stress
+  en: [weakness worse when tired, muscles weaker with stress, weakness worse at end of day]
+  fr: [faiblesse pire avec la fatigue, faiblesse musculaire augmente avec le stress]
+  ar: [يزداد الضعف مع التعب]
+  dz_ar: [الضعف يزيد كي نعيا, كي نعيا عضلاتي يرخاو]
+  dz_lat: [ed3af yzid ki n3ya, ki n3ya 3adalati yerkhaw]
+
+fievre:
+  label: fever
+  en: [fever, feverish, temperature, a temperature]
+  fr: [fièvre, fiévreux, fiévreuse, température, de la température]
+  ar: [حمى, حرارة, سخونة]
+  dz_ar: [سخانة, السخانة, سخون, راني سخون]
+  dz_lat: [s5ana, skhana, sxana, s5oun, skhoun, rani s5oun]
+
+flushing:
+  label: sudden facial redness
+  en: [flushing, flushed, red face, cheeks turned red, hot flush]
+  fr: [rougeur du visage, joues rouges, visage rouge, bouffées de chaleur]
+  ar: [احمرار الوجه, احمرار الخدين]
+  dz_ar: [وجهي حمار, خدودي حمارو]
+  dz_lat: [wejhi 7mar, khdoudi 7marou]
+
+footnumb:
+  label: numbness or tingling in the feet
+  en: [numb feet, tingling feet, pins and needles in my feet, no feeling in my feet]
+  fr: [pieds engourdis, fourmillements dans les pieds, picotements aux pieds]
+  ar: [تنميل في القدمين, خدر القدمين]
+  dz_ar: [رجليا يتنملو, التنمال في رجليا, ما نحسش برجليا]
+  dz_lat: [rjliya ytnemlou, tanmal f rjliya, ma n7essch b rjliya]
+
+friss:
+  label: chills
+  en: [chills, shivering, shivers, shaking with cold]
+  fr: [frissons, je frissonne, je grelotte]
+  ar: [قشعريرة, رعشة]
+  dz_ar: [نرجف, الرعشة, نرعش]
+  dz_lat: [nerjef, ra3cha, nra3ech]
+
+gain_poids:
+  label: weight gain
+  en: [weight gain, gained weight, put on weight]
+  fr: [prise de poids, j'ai grossi, pris du poids]
+  ar: [زيادة الوزن]
+  dz_ar: [زدت في الميزان, سمنت, زاد الوزن]
+  dz_lat: [zedt fel mizan, smant, zad lpoids]
+
+gorge_dlr:
+  label: sore throat
+  en: [sore throat, throat pain, painful throat]
+  fr: [mal à la gorge, mal de gorge, gorge douloureuse, angine]
+  ar: [ألم في الحلق, التهاب الحلق]
+  dz_ar: [قرجومتي توجعني, حلقي يوجعني, وجع في الحلق]
+  dz_lat: [gerjoumti toja3ni, 7al9i yoja3ni, wja3 fel 7al9]
+
+hyponos:
+  label: loss of smell
+  en: [lost my sense of smell, can't smell, loss of smell]
+  fr: [perte de l'odorat, je ne sens plus les odeurs, anosmie]
+  ar: [فقدان حاسة الشم]
+  dz_ar: [ما نشمش, راحتلي الريحة, ما رانيش نشم]
+  dz_lat: [ma nchemch, ra7etli ri7a, ma ranich nchem]
+
+impression_mort:
+  label: feeling of impending death
+  en: [feel like I'm dying, afraid I'm going to die, fear of dying]
+  fr: [impression de mourir, peur de mourir, je vais mourir]
+  ar: [أشعر أنني سأموت, خوف من الموت]
+  dz_ar: [حسيت روحي رايح نموت, خفت نموت, قلت راني نموت]
+  dz_lat: [7assit rou7i ray7 nmout, khoft nmout, 9olt rani nmout]
+
+insp_siffla:
+  label: whooping or noisy inspiration after coughing
+  en: [whooping sound when breathing in, noisy breathing after coughing, wheeze when inhaling]
+  fr: [sifflement à l'inspiration, chant du coq, bruit en respirant après la toux]
+  ar: [صفير عند الشهيق]
+  dz_ar: [يصفر كي نجبد النفس, صوت كي نتنفس من بعد الكحة]
+  dz_lat: [ysaffar ki njbed nnefs, sout ki ntnaffes men ba3d lk7a]
+
+irritable:
+  label: irritability or unstable mood
+  en: [irritable, moody, short-tempered, mood swings]
+  fr: [irritable, irritabilité, sautes d'humeur, énervé]
+  ar: [سريع الغضب, تقلب المزاج]
+  dz_ar: [نتنرفز بزاف, النرفزة, مزاجي يتبدل, راني نيرفي]
+  dz_lat: [netnarvez bezzaf, nerfza, mzaji ytbeddel, rani nervi]
+
+larmes:
+  label: excessive tearing
+  en: [watery eyes, teary eyes, eyes watering, excessive tears]
+  fr: [yeux qui coulent, larmoiement, yeux larmoyants]
+  ar: [دموع كثيرة, تدميع العين]
+  dz_ar: [عينيا يدمعو, عيني تدمع, الدموع ديما]
+  dz_lat: [3inaya ydam3ou, 3ini tdma3, dmou3 dima]
+
+laryngospasme:
+  label: brief suffocation with inability to breathe or speak
+  en: [throat closes suddenly, throat spasm, sudden choking can't breathe or speak]
+  fr: [spasme de la gorge, gorge qui se ferme, impossible de parler ni respirer]
+  ar: [تشنج الحنجرة, انغلاق الحلق فجأة]
+  dz_ar: [قرجومتي تتسكر فجأة, ما نقدر لا نهدر لا نتنفس]
+  dz_lat: [gerjoumti tetsakker fej2a, ma n9der la nahder la ntnaffes]
+
+lesions_peau:
+  label: skin lesion or rash
+  en: [rash, skin lesion, spots on my skin, skin problem, pimples, redness on my skin]
+  fr: [éruption, boutons, plaques sur la peau, lésions, rougeurs sur la peau]
+  ar: [طفح جلدي, بقع على الجلد, حبوب]
+  dz_ar: [حبوب في جلدي, حبيبات, بقع في جلدي]
+  dz_lat: [7boub f jeldi, 7bibat, bou93at f jeldi, des boutons]
+
+lesions_peau_couleur:
+  label: rash colour
+  en: [colour of the rash, color of the rash]
+  fr: [couleur des boutons, couleur de l'éruption]
+  ar: [لون الطفح]
+  dz_ar: [لون الحبوب]
+  dz_lat: [loun l7boub]
+
+lesions_peau_desquame:
+  label: peeling lesions
+  en: [peeling, flaking]
+  fr: [desquamation, ça pèle]
+  ar: [تقشر الجلد]
+  dz_ar: [يتقشر]
+  dz_lat: [yet9achar]
+
+lesions_peau_elevee:
+  label: raised lesions
+  en: [raised rash, bumps]
+  fr: [boutons en relief]
+  ar: [طفح مرتفع]
+  dz_ar: [حبوب طالعين]
+  dz_lat: [7boub tal3in]
+
+lesions_peau_endroitducorps:
+  label: lesion location
+  en: [rash on, spots on]
+  fr: [boutons sur, plaques sur]
+  ar: [طفح على]
+  dz_ar: [حبوب في]
+  dz_lat: [7boub f]
+
+lesions_peau_intens:
+  label: pain caused by the lesions
+  en: [the rash hurts, painful rash]
+  fr: [les boutons font mal, éruption douloureuse]
+  ar: [الطفح مؤلم]
+  dz_ar: [الحبوب يوجعوني]
+  dz_lat: [l7boub yoj3ouni]
+
+lesions_peau_plusqu1cm:
+  label: lesions larger than 1 cm
+  en: [size of the spots]
+  fr: [taille des boutons]
+  ar: [حجم الحبوب]
+  dz_ar: [قد الحبوب]
+  dz_lat: [9ad l7boub]
+
+lesions_peau_prurit:
+  label: itching
+  en: [itching, itchy, itch]
+  fr: [démangeaisons, ça gratte, prurit, ça me démange]
+  ar: [حكة]
+  dz_ar: [حكة, الحكة, ياكلني, نحك]
+  dz_lat: [7akka, l7akka, yakoulni, n7okk]
+
+melena:
+  label: black stools
+  en: [black stools, tarry stools, stool black like tar]
+  fr: [selles noires, méléna]
+  ar: [براز أسود]
+  dz_ar: [البراز كحل, نخرج كحل]
+  dz_lat: [lbraz k7al, nkhrej k7al]
+
+msk_dlr:
+  label: diffuse muscle pain
+  en: [muscle aches, body aches, aching all over, muscle pain all over]
+  fr: [courbatures, douleurs musculaires, mal partout]
+  ar: [آلام العضلات, ألم في كل الجسم]
+  dz_ar: [جسمي كامل يوجعني, عضلاتي يوجعوني, مكسر]
+  dz_lat: [jesmi kamel yoja3ni, 3adalati yoj3ouni, mkasser, mkesser]
+
+ménorr:
+  label: heavy or long menstrual periods
+  en: [heavy periods, long periods, heavy menstrual bleeding]
+  fr: [règles abondantes, règles longues, ménorragie]
+  ar: [حيض غزير, دورة شهرية طويلة]
+  dz_ar: [العادة بزاف, العادة طويلة, الريغل بزاف]
+  dz_lat: [la3ada bezzaf, la3ada twila, les règles bezzaf]
+
+nausee:
+  label: nausea
+  en: [nausea, nauseous, feel sick, want to vomit, queasy]
+  fr: [nausée, nausées, envie de vomir, mal au cœur, mal au coeur]
+  ar: [غثيان, رغبة في التقيؤ]
+  dz_ar: [قلبي مقلوب, حاب نرجع, قلبي يقلب]
+  dz_lat: [9albi m9loub, 7ab nrejja3, 9albi y9alleb]
+
+obstipation:
+  label: no passage of stool or gas
+  en: [can't pass stool or gas, no bowel movement, no gas, bowels blocked]
+  fr: [pas de selles ni de gaz, je n'arrive pas à aller à la selle, arrêt des matières et des gaz]
+  ar: [عدم خروج البراز والغازات, انسداد الأمعاء]
+  dz_ar: [ما نخرجش, ما يخرجلي لا ريح لا والو, كرشي محبوسة]
+  dz_lat: [ma nkhrejch, ma ykhrejli la ri7 la walou, kerchi m7bousa]
+
+oedeme:
+  label: swelling
+  en: [swelling, swollen, edema, oedema, puffy]
+  fr: [gonflement, gonflé, œdème, oedème, enflé]
+  ar: [تورم, وذمة, انتفاخ]
+  dz_ar: [منفوخ, منفوخة, متنفخ, النفخة]
+  dz_lat: [mnefkh, menfou5, menfoukh, mtenfekh, nefkha]
+
+oedeme_endroitducorps:
+  label: swelling location
+  en: [swelling in, swollen]
+  fr: [gonflement au, gonflement de la]
+  ar: [تورم في]
+  dz_ar: [منفوخ في]
+  dz_lat: [mnefkh f]
+
+pale:
+  label: pale skin
+  en: [pale, pale skin, pallor, looks pale]
+  fr: [pâle, pâleur, teint pâle]
+  ar: [شحوب, شاحب]
+  dz_ar: [مصفر, وجهي صفر, الصفورية]
+  dz_lat: [msaffar, wejhi sfer, sfouriya]
+
+palpit:
+  label: palpitations
+  en: [palpitations, heart racing, heart pounding, heart skipping beats]
+  fr: [palpitations, cœur qui bat vite, coeur qui bat vite, cœur qui s'emballe]
+  ar: [خفقان, تسارع دقات القلب]
+  dz_ar: [قلبي يخبط, قلبي يضرب بزاف, قلبي يجري]
+  dz_lat: [9albi ykhabbat, 9albi yedrab bezzaf, 9albi yejri]
+
+paralysie_visage:
+  label: one-sided facial weakness or paralysis
+  en: [face drooping, facial paralysis, one side of my face is weak, crooked face]
+  fr: [paralysie faciale, visage paralysé, bouche de travers]
+  ar: [شلل الوجه, ميلان الوجه]
+  dz_ar: [وجهي مايل, فمي مايل, اللقوة]
+  dz_lat: [wejhi mayel, fommi mayel, l9ouwa]
+
+paresthesies_bilat:
+  label: tingling in both arms and legs and around the mouth
+  en: [tingling around my mouth, numbness in hands and feet, pins and needles everywhere]
+  fr: [fourmillements autour de la bouche, engourdissement des mains et des pieds]
+  ar: [تنميل حول الفم والأطراف]
+  dz_ar: [يتنمل فمي ويديا ورجليا, التنمال في يديا ورجليا]
+  dz_lat: [ytnemmel fommi w ydiya w rjliya, tanmal f ydiya w rjliya]
+
+pdc:
+  label: loss of consciousness
+  en: [passed out, fainted, lost consciousness, blacked out]
+  fr: [perte de connaissance, je me suis évanoui, évanouissement]
+  ar: [فقدان الوعي, إغماء]
+  dz_ar: [غمى عليا, طحت مغمى عليا, تغاشيت]
+  dz_lat: [ghma 3liya, t7t ghma 3liya, tghachit]
+
+perte_appet:
+  label: loss of appetite or early satiety
+  en: [loss of appetite, no appetite, get full quickly, don't feel like eating]
+  fr: [perte d'appétit, pas d'appétit, je n'ai pas faim]
+  ar: [فقدان الشهية]
+  dz_ar: [ما نشتيش ناكل, ما عنديش الشهية, نفسي مسدودة]
+  dz_lat: [ma nechtich nakol, ma 3andich chahiya, nefsi masdouda]
+
+perte_poids:
+  label: unintentional weight loss
+  en: [weight loss, lost weight, losing weight]
+  fr: [perte de poids, j'ai maigri, amaigrissement]
+  ar: [فقدان الوزن, نقص الوزن]
+  dz_ar: [نقصت في الميزان, ضعفت, ذبلت]
+  dz_lat: [n9ast fel mizan, d3aft, dbelt]
+
+pertes_vag:
+  label: vaginal discharge
+  en: [vaginal discharge, discharge]
+  fr: [pertes vaginales, pertes blanches, écoulement vaginal]
+  ar: [إفرازات مهبلية]
+  dz_ar: [الإفرازات, السيلان]
+  dz_lat: [les pertes, ifrazat, siyalan]
+
+pls_irreg:
+  label: irregular heartbeat
+  en: [irregular heartbeat, heart beats irregularly, irregular pulse]
+  fr: [cœur irrégulier, battements irréguliers, arythmie]
+  ar: [عدم انتظام ضربات القلب]
+  dz_ar: [قلبي يضرب مخلط, قلبي ما يضربش مليح]
+  dz_lat: [9albi yedrab mkhalet, 9albi ma yedrabch mli7]
+
+posttus_emesis:
+  label: vomiting after coughing
+  en: [vomit after coughing, cough until I vomit, coughing makes me vomit]
+  fr: [vomir après la toux, tousser jusqu'à vomir]
+  ar: [تقيؤ بعد السعال]
+  dz_ar: [نكحكح حتى نرجع, الكحة ترجعني]
+  dz_lat: [nko7 7ata nrejja3, lk7a trajja3ni]
+
+protu_langue:
+  label: difficulty keeping the tongue in the mouth
+  en: [tongue sticks out, can't keep my tongue in]
+  fr: [langue qui sort, je n'arrive pas à garder la langue dans la bouche]
+  ar: [بروز اللسان]
+  dz_ar: [لساني يخرج وحدو]
+  dz_lat: [lsani ykhrej wa7dou]
+
+prurit_nasal:
+  label: itchy nose or throat
+  en: [itchy nose, nose itching, itchy throat]
+  fr: [nez qui gratte, démangeaison du nez, gorge qui gratte]
+  ar: [حكة في الأنف]
+  dz_ar: [نيفي ياكلني, منخاري ياكلني, حلقي ياكلني]
+  dz_lat: [nifi yakoulni, mankhari yakoulni, 7al9i yakoulni]
+
+prurit_occ:
+  label: itchy eyes
+  en: [itchy eyes, eyes itching]
+  fr: [yeux qui grattent, démangeaison des yeux]
+  ar: [حكة في العين]
+  dz_ar: [عينيا ياكلوني, عيني تاكلني]
+  dz_lat: [3inaya yakoulouni, 3ini takoulni]
+
+psy_depers:
+  label: depersonalization
+  en: [detached from my body, feel unreal, outside my body]
+  fr: [dépersonnalisation, détaché de mon corps, impression d'irréalité]
+  ar: [الشعور بالانفصال عن الجسد]
+  dz_ar: [نحس روحي ماشي فيا, كأني برا جسمي]
+  dz_lat: [n7ess rou7i machi fiya, kima ana barra jesmi]
+
+ptose:
+  label: drooping eyelid
+  en: [drooping eyelid, droopy eyelid, can't open my eye]
+  fr: [paupière tombante, ptosis, je n'arrive pas à ouvrir l'œil]
+  ar: [تدلي الجفن]
+  dz_ar: [جفني طايح, ما نقدرش نحل عيني]
+  dz_lat: [jefni ta7, ma n9derch n7ell 3ini]
+
+pyrosis:
+  label: heartburn
+  en: [heartburn, acid reflux, burning rising from the stomach, bitter taste in my mouth]
+  fr: [brûlures d'estomac, remontées acides, pyrosis, aigreurs]
+  ar: [حرقة المعدة, حموضة]
+  dz_ar: [الحموضة, حرقة في المعدة, فمي مر]
+  dz_lat: [l7moda, 7moda, 7ar9a f lma3da, fommi morr]
+
+rds_anorexie:
+  label: unintentional weight loss or loss of appetite
+  en: [losing weight and no appetite, weight and appetite loss]
+  fr: [perte de poids et d'appétit]
+  ar: [فقدان الوزن والشهية]
+  dz_ar: [ضعفت وما نشتيش ناكل]
+  dz_lat: [d3aft w ma nechtich nakol]
+
+rds_deg:
+  label: general malaise
+  en: [general malaise, feel unwell, not feeling well, general discomfort]
+  fr: [malaise général, je ne me sens pas bien, mal fichu]
+  ar: [توعك عام, لست على ما يرام]
+  dz_ar: [ما رانيش مليح, راني مريض, ماشي مليح]
+  dz_lat: [ma ranich mli7, rani mrid, machi mli7]
+
+rds_paralys_gen:
+  label: weakness or paralysis of a limb or the face
+  en: [paralysis, paralyzed, can't move my arm, can't move my leg]
+  fr: [paralysie, paralysé, je ne peux pas bouger le bras, je ne peux pas bouger la jambe]
+  ar: [شلل, ضعف في أحد الأطراف]
+  dz_ar: [ما نقدرش نحرك يدي, ما نقدرش نحرك رجلي, مشلول]
+  dz_lat: [ma n9derch n7errek yeddi, ma n9derch n7errek rejli, mechloul]
+
+rds_paresthesie_gen:
+  label: numbness or tingling
+  en: [numbness, tingling, pins and needles, loss of sensation]
+  fr: [engourdissement, fourmillements, picotements, perte de sensibilité]
+  ar: [تنميل, خدر, فقدان الإحساس]
+  dz_ar: [التنمال, يتنمل, ما نحسش]
+  dz_lat: [tanmal, ytnemmel, ma n7essch]
+
+rds_sg:
+  label: unusual bleeding or bruising
+  en: [unusual bleeding, bruising, bruises easily, bruises]
+  fr: [saignement inhabituel, bleus, ecchymoses, hématomes]
+  ar: [نزيف غير عادي, كدمات]
+  dz_ar: [الدم يسيل, زرقة, بقع زرقا]
+  dz_lat: [dem ysil, zor9a, bou93at zor9]
+
+rectorragie:
+  label: blood in stool
+  en: [blood in stool, rectal bleeding, bright red blood in stool]
+  fr: [sang dans les selles, rectorragie, saignement anal]
+  ar: [دم في البراز, نزيف شرجي]
+  dz_ar: [الدم مع البراز, يخرج الدم كي ندخل للتواليت]
+  dz_lat: [dem m3a lbraz, ykhrej dem ki nodkhol l toilette]
+
+regard_dévié:
+  label: uncontrolled eye deviation
+  en: [can't control my eyes, eyes turn on their own, eyes deviate]
+  fr: [regard dévié, yeux qui partent, je ne contrôle pas mes yeux]
+  ar: [انحراف النظر]
+  dz_ar: [عينيا يدورو وحدهم, ما نتحكمش في عينيا]
+  dz_lat: [3inaya ydourou wa7dhom, ma net7akkemch f 3inaya]
+
+rhino_clair:
+  label: nasal congestion or clear runny nose
+  en: [runny nose, stuffy nose, blocked nose, nasal congestion]
+  fr: [nez qui coule, nez bouché, congestion nasale, rhume]
+  ar: [سيلان الأنف, انسداد الأنف, زكام]
+  dz_ar: [نيفي يسيل, نيفي مسدود, الزكام, مزكم]
+  dz_lat: [nifi ysil, nifi msdoud, zkam, mzakkam]
+
+rhino_pur:
+  label: green or yellow nasal discharge
+  en: [green nasal discharge, yellow snot, green snot, coloured mucus from my nose]
+  fr: [morve verte, écoulement nasal jaune, mucus vert]
+  ar: [إفرازات أنفية خضراء, مخاط أصفر]
+  dz_ar: [المخاط خضر, نيفي يسيل صفر]
+  dz_lat: [lmkhat khder, nifi ysil sfer]
+
+selles_pale:
+  label: pale stools and dark urine
+  en: [pale stools, light coloured stool, dark urine]
+  fr: [selles décolorées, selles pâles, urines foncées]
+  ar: [براز فاتح اللون, بول داكن]
+  dz_ar: [البراز أبيض, البول غامق]
+  dz_lat: [lbraz byed, lboul ghame9]
+
+sialorhee:
+  label: excessive saliva
+  en: [drooling, too much saliva]
+  fr: [salivation excessive, je bave, hypersalivation]
+  ar: [سيلان اللعاب, كثرة اللعاب]
+  dz_ar: [ريقي يسيل, الريق بزاف, نريل]
+  dz_lat: [ri9i ysil, ri9 bezzaf, nriyyel]
+
+spasme_trapeze:
+  label: neck muscle spasm preventing head rotation
+  en: [neck spasm, can't turn my head, neck muscle spasm]
+  fr: [torticolis, spasme du cou, je ne peux pas tourner la tête]
+  ar: [تشنج عضلات الرقبة]
+  dz_ar: [رقبتي مشدودة, ما نقدرش ندور راسي, شدتني رقبتي]
+  dz_lat: [r9obti mchdouda, ma n9derch ndawwer rassi, chddatni r9obti]
+
+spasmes_msk:
+  label: muscle spasms
+  en: [muscle spasms, twitching, muscle cramps]
+  fr: [spasmes musculaires, contractures, crampes musculaires]
+  ar: [تشنجات عضلية]
+  dz_ar: [عضلاتي يتشنجو, الكرومب]
+  dz_lat: [3adalati yetchennjou, crampes]
+
+stridor:
+  label: high-pitched sound on inspiration
+  en: [high pitched sound when breathing in, stridor]
+  fr: [stridor, bruit aigu à l'inspiration]
+  ar: [صرير تنفسي]
+  dz_ar: [صوت رقيق كي نجبد النفس]
+  dz_lat: [sout r9i9 ki njbed nnefs]
+
+toux:
+  label: cough
+  en: [cough, coughing]
+  fr: [toux, je tousse, tousser]
+  ar: [سعال, كحة]
+  dz_ar: [الكحة, القحة, نكحكح]
+  dz_lat: [k7a, ka77a, l9a77a, nko7, nkoh]
+
+toux_Aboy:
+  label: barking cough
+  en: [barking cough, croup cough, cough like a dog]
+  fr: [toux aboyante, toux de chien, toux rauque]
+  ar: [سعال نباحي]
+  dz_ar: [كحة كيما الكلب, كحة خشينة]
+  dz_lat: [k7a kima lkelb, k7a khchina]
+
+toux_sev:
+  label: intense coughing fits
+  en: [coughing fits, intense cough, violent coughing, bad cough]
+  fr: [quintes de toux, toux violente, toux forte]
+  ar: [نوبات سعال شديدة]
+  dz_ar: [كحة قوية, الكحة تشدني, كحة ما تحبسش]
+  dz_lat: [k7a 9wiya, lk7a tchedni, k7a ma te7bessch]
+
+trismus:
+  label: difficulty opening the mouth
+  en: [can't open my mouth, jaw locked, pain opening my mouth]
+  fr: [je n'arrive pas à ouvrir la bouche, mâchoire bloquée, trismus]
+  ar: [صعوبة فتح الفم, تشنج الفك]
+  dz_ar: [ما نقدرش نحل فمي, حنكي مبلوكي]
+  dz_lat: [ma n9derch n7ell fommi, 7anki mbloki]
+
+ulcères_bouche:
+  label: painful mouth ulcers
+  en: [mouth ulcers, mouth sores, canker sores]
+  fr: [aphtes, ulcères dans la bouche, plaies dans la bouche]
+  ar: [قرح الفم, تقرحات الفم]
+  dz_ar: [جروح في فمي, الأفت, حبوب في فمي]
+  dz_lat: [jrou7 f fommi, les aphtes, 7boub f fommi]
+
+vo_sg:
+  label: vomiting blood
+  en: [vomiting blood, threw up blood, coffee ground vomit]
+  fr: [vomir du sang, vomissements de sang, hématémèse]
+  ar: [تقيؤ الدم]
+  dz_ar: [نرجع الدم, رجعت الدم]
+  dz_lat: [nrejja3 dem, rejja3t dem]
+
+vo_violent:
+  label: repeated vomiting or retching
+  en: [vomiting, throwing up, vomited several times, retching]
+  fr: [vomissements, vomir, j'ai vomi plusieurs fois]
+  ar: [تقيؤ, قيء متكرر]
+  dz_ar: [نرجع, رجعت بزاف, التقيا]
+  dz_lat: [nrejja3, rejja3t bezzaf, tqiya]
+
+volume_parole:
+  label: hoarse or changed voice
+  en: [hoarse voice, voice changed, lost my voice, raspy voice]
+  fr: [voix rauque, voix enrouée, extinction de voix]
+  ar: [بحة الصوت, تغير الصوت]
+  dz_ar: [صوتي مبحوح, صوتي تبدل, راح صوتي]
+  dz_lat: [souti mab7ou7, souti tbeddel, ra7 souti]
+
+wheez:
+  label: wheezing on expiration
+  en: [wheezing, wheeze, whistling breath]
+  fr: [sifflement, respiration sifflante]
+  ar: [صفير في الصدر, أزيز]
+  dz_ar: [صدري يصفر, الصفير في صدري]
+  dz_lat: [sdri ysaffar, tsfir f sdri]
+
+ww_bouffe:
+  label: worse after eating
+  en: [worse after eating, worse after meals]
+  fr: [pire après manger, pire après les repas]
+  ar: [يزداد بعد الأكل]
+  dz_ar: [تزيد كي ناكل, من بعد الماكلة تزيد]
+  dz_lat: [tzid ki nakol, men ba3d lmakla tzid]
+
+ww_bouger:
+  label: pain increased by movement
+  en: [hurts more when I move, pain with movement]
+  fr: [douleur au mouvement, plus mal quand je bouge]
+  ar: [يزداد الألم مع الحركة]
+  dz_ar: [يوجعني كثر كي نتحرك, كي نتحرك يزيد]
+  dz_lat: [yoja3ni ktar ki net7arrek, ki net7arrek yzid]
+
+ww_dd:
+  label: worse lying down and better sitting up
+  en: [worse lying down, better sitting up, can't lie flat]
+  fr: [pire allongé, mieux assis, je ne peux pas m'allonger]
+  ar: [يزداد عند الاستلقاء, يخف عند الجلوس]
+  dz_ar: [كي نرقد يزيد, كي نقعد يخف, ما نقدرش نرقد على ظهري]
+  dz_lat: [ki nor9od yzid, ki nag3ed ykhaf, ma n9derch nor9od 3la dahri]
+
+ww_effort:
+  label: worse with exertion and better with rest
+  en: [worse with exertion, better with rest, worse when I walk]
+  fr: [pire à l'effort, mieux au repos]
+  ar: [يزداد مع المجهود, يخف مع الراحة]
+  dz_ar: [كي ندير مجهود تزيد, كي نريح تخف]
+  dz_lat: [ki ndir jhad tzid, ki nrayya7 tkhaf]
+
+ww_nuit:
+  label: worse at night
+  en: [worse at night]
+  fr: [pire la nuit]
+  ar: [يزداد في الليل]
+  dz_ar: [في الليل تزيد]
+  dz_lat: [fel lil tzid]
+
+ww_respi:
+  label: pain increased by deep breathing
+  en: [hurts when I breathe in, pain on deep breath]
+  fr: [douleur en respirant, mal quand j'inspire]
+  ar: [ألم عند التنفس العميق]
+  dz_ar: [يوجعني كي نجبد النفس, كي نتنفس يوجعني]
+  dz_lat: [yoja3ni ki njbed nnefs, ki ntnaffes yoja3ni]
+
+ww_valsalva:
+  label: worse with coughing or straining
+  en: [worse when coughing, worse when straining, hurts when lifting]
+  fr: [pire en toussant, pire en poussant]
+  ar: [يزداد مع السعال أو الحزق]
+  dz_ar: [كي نكحكح يزيد, كي نهز حاجة ثقيلة يزيد]
+  dz_lat: [ki nko7 yzid, ki nhezz 7aja t9ila yzid]

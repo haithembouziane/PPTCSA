@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Symptom extraction</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#f7f7f8; --card:#fff; --ink:#1d1d1f; --muted:#6b6b76; --line:#e3e3e8;
+          --accent:#2f5fd0; --hit:#fff1b8; --neg:#ffd9d9; --fuzzy:#dcebff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 900px; margin: 32px auto; padding: 0 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: var(--muted); margin: 0 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  textarea { width: 100%; min-height: 110px; font: inherit; padding: 10px; border: 1px solid var(--line);
+             border-radius: 8px; resize: vertical; unicode-bidi: plaintext; }
+  .methods { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+  .methods label { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; cursor: pointer;
+                   display: flex; gap: 6px; align-items: baseline; }
+  .methods label.off { opacity: .45; cursor: not-allowed; }
+  .methods small { color: var(--muted); }
+  .methods input:checked + span { font-weight: 600; color: var(--accent); }
+  button { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 9px 18px;
+           font: inherit; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: wait; }
+  .examples { margin-top: 10px; color: var(--muted); font-size: 13px; }
+  .examples a { color: var(--accent); cursor: pointer; margin-right: 10px; }
+  #marked { white-space: pre-wrap; unicode-bidi: plaintext; font-size: 16px; line-height: 1.9; }
+  mark { background: var(--hit); border-radius: 4px; padding: 1px 3px; }
+  mark.fuzzy { background: var(--fuzzy); }
+  mark.neg { background: var(--neg); text-decoration: line-through; }
+  mark sup { font-size: 10px; color: var(--muted); margin-left: 2px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; }
+  td.k { font-family: ui-monospace, monospace; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 8px; }
+  .err { color: #b00020; white-space: pre-wrap; }
+  .legend span { display:inline-block; padding:0 6px; border-radius:4px; margin-right:8px; font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Symptom extraction</h1>
+  <p class="sub">Write a patient message in any language or mix of languages. The result contains only symptoms from the project lexicon.</p>
+
+  <div class="card">
+    <textarea id="text" placeholder="Example: Salam doctor, 3andi k7a w skhana depuis hier, et j'ai mal à la gorge"></textarea>
+    <div class="methods">
+      <label><input type="radio" name="method" value="direct" checked><span>Direct</span><small>exact forms</small></label>
+      <label><input type="radio" name="method" value="fuzzy"><span>Fuzzy</span><small>spelling errors, Arabizi</small></label>
+      <label><input type="radio" name="method" value="claude"><span>Claude</span><small>LLM + lexicon (billed)</small></label>
+      <label><input type="radio" name="method" value="groq"><span>Groq</span><small>LLM + lexicon</small></label>
+    </div>
+    <button id="go">Extract symptoms</button>
+    <div class="examples">Examples:
+      <a data-t="Salam doctor, 3andi k7a w السخانة depuis hier, et j'ai mal à la gorge">mixed</a>
+      <a data-t="I have a feverr and difficulty breating, 3andi kha bezzaf">typos</a>
+      <a data-t="my throat is killing me and I keep throwing up, but no fever">paraphrase + negation</a>
+      <a data-t="راسي يدور و ما نقدرش نتنفس مليح">Darija (Arabic script)</a>
+      <a data-t="bonjour docteur, wach rak? I went to the market yesterday and the weather is nice">no symptom</a>
+    </div>
+  </div>
+
+  <div class="card" id="out" hidden>
+    <div class="legend"><span style="background:var(--hit)">found</span><span style="background:var(--fuzzy)">fuzzy</span><span style="background:var(--neg)">negated</span></div>
+    <div id="marked"></div>
+    <div class="meta" id="meta"></div>
+  </div>
+
+  <div class="card" id="tablecard" hidden>
+    <table>
+      <thead><tr><th>Key</th><th>Symptom</th><th>Text</th><th>Language</th><th>Match</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+document.querySelectorAll(".examples a").forEach((a) =>
+  a.addEventListener("click", () => { $("text").value = a.dataset.t; $("text").focus(); }));
+
+$("text").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run(); });
+$("go").addEventListener("click", run);
+
+function cls(m) {
+  if (m.negated) return "neg";
+  if (m.fuzzy || m.score !== undefined) return "fuzzy";
+  return "";
+}
+
+function highlight(text, matches) {
+  // One mark per character span; spans of several keys share one mark.
+  const spans = new Map();
+  for (const m of matches) {
+    if (m.start < 0) continue;
+    const id = m.start + ":" + m.end;
+    if (!spans.has(id)) spans.set(id, {start: m.start, end: m.end, keys: [], cls: cls(m)});
+    spans.get(id).keys.push(m.key);
+  }
+  const list = [...spans.values()].sort((a, b) => a.start - b.start);
+  let html = "", pos = 0;
+  for (const s of list) {
+    if (s.start < pos) continue;  // overlapping spans (rare, Claude only): keep the first
+    html += esc(text.slice(pos, s.start));
+    html += `<mark class="${s.cls}" title="${esc(s.keys.join(", "))}">${esc(text.slice(s.start, s.end))}<sup>${esc(s.keys.join(", "))}</sup></mark>`;
+    pos = s.end;
+  }
+  return html + esc(text.slice(pos));
+}
+
+async function run() {
+  const text = $("text").value;
+  const method = document.querySelector("input[name=method]:checked").value;
+  if (!text.trim()) return;
+  $("go").disabled = true;
+  $("go").textContent = {claude: "Asking Claude…", groq: "Asking Groq…"}[method] || "Extracting…";
+  $("out").hidden = false;
+  $("tablecard").hidden = true;
+  $("marked").innerHTML = "";
+  $("meta").textContent = "";
+  try {
+    const r = await fetch("/api/extract", {method: "POST",
+      headers: {"Content-Type": "application/json"}, body: JSON.stringify({text, method})});
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || r.statusText);
+    $("marked").innerHTML = highlight(data.text, data.matches);
+    const keys = new Set(data.matches.filter((m) => !m.negated).map((m) => m.key));
+    $("meta").textContent = `${method} · ${keys.size} symptom(s) · ${data.ms} ms`;
+    $("rows").innerHTML = data.matches.map((m) => `<tr>
+        <td class="k">${esc(m.key)}</td><td>${esc(m.label_en)}</td>
+        <td dir="auto">${esc(m.text)}${m.start < 0 ? " <small>(not found in the text)</small>" : ""}</td>
+        <td>${esc(m.lang)}</td><td dir="auto">${esc(m.how)}</td></tr>`).join("")
+      || `<tr><td colspan="5">No symptom found.</td></tr>`;
+    $("tablecard").hidden = false;
+  } catch (e) {
+    $("marked").innerHTML = `<span class="err">${esc(e.message)}</span>`;
+  } finally {
+    $("go").disabled = false;
+    $("go").textContent = "Extract symptoms";
+  }
+}
+</script>
+</body>
+</html>

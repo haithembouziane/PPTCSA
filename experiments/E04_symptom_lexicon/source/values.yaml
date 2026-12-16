@@ -1,0 +1,311 @@
+# Surface forms for symptom values (everything except body locations).
+# Body locations are in body_parts.yaml.
+# Status: DRAFT. A native speaker must review dz_ar and dz_lat.
+
+# ---------------------------------------------------------------------------
+# Numeric scales (type C, 0-10).
+# All six scales in DDXPlus use 0-10. 0 is the default value (not present).
+# The bucket ids are the same for all scales. The meaning changes with the
+# scale family:
+#   intensity  light = mild         severe = very strong
+#   elevation  light = barely raised severe = very raised
+#   precision  light = diffuse      severe = one precise point
+#   onset      light = gradual      severe = sudden
+# ---------------------------------------------------------------------------
+buckets:
+  light:  [1, 3]
+  medium: [4, 6]
+  severe: [7, 10]
+
+scale_families:
+  intensity:
+    symptoms: [douleurxx_intens, lesions_peau_intens, lesions_peau_prurit]
+    light:
+      en: [mild, slight, a little, light]
+      fr: [léger, légère, un peu, faible]
+      ar: [خفيف, بسيط]
+      dz_ar: [شوية, خفيف, ماشي بزاف]
+      dz_lat: [chwiya, chwia, khfif, machi bezzaf]
+    medium:
+      en: [moderate, medium, average]
+      fr: [modéré, modérée, moyen, moyenne]
+      ar: [متوسط, معتدل]
+      dz_ar: [متوسط, نص نص]
+      dz_lat: [mtwasset, nos nos]
+    severe:
+      en: [severe, very bad, strong, intense, unbearable, terrible]
+      fr: [fort, forte, sévère, intense, insupportable, très mal]
+      ar: [شديد, قوي, لا يطاق]
+      dz_ar: [قوي, قوية, بزاف, ما نقدرش نصبر, يقتل]
+      dz_lat: [9wi, 9wiya, bezzaf, ma n9derch nsber, y9atel]
+  elevation:
+    symptoms: [lesions_peau_elevee]
+    light:
+      en: [slightly raised, a bit raised]
+      fr: [légèrement en relief, un peu surélevé]
+      ar: [مرتفع قليلا]
+      dz_ar: [طالعين شوية]
+      dz_lat: [tal3in chwiya]
+    medium:
+      en: [raised, bumpy]
+      fr: [en relief, surélevé]
+      ar: [مرتفع, بارز]
+      dz_ar: [طالعين]
+      dz_lat: [tal3in]
+    severe:
+      en: [very raised, very swollen, big bumps]
+      fr: [très en relief, très gonflé]
+      ar: [مرتفع جدا, متورم جدا]
+      dz_ar: [طالعين بزاف, منفوخين بزاف]
+      dz_lat: [tal3in bezzaf, mnefkhin bezzaf]
+  precision:
+    symptoms: [douleurxx_precis]
+    light:
+      en: [everywhere, all over, diffuse, can't tell where]
+      fr: [partout, diffuse, je ne sais pas où exactement]
+      ar: [منتشر, في كل مكان]
+      dz_ar: [في كل بلاصة, ما نعرفش وين بالضبط]
+      dz_lat: [f kol blassa, ma na3refch win bedabt]
+    medium:
+      en: [around this area, roughly here]
+      fr: [à peu près ici, dans cette zone]
+      ar: [تقريبا هنا]
+      dz_ar: [تقريبا هنا, في هاد الجيهة]
+      dz_lat: [ta9riban hna, f had jiha]
+    severe:
+      en: [exactly here, one precise spot, I can point to it]
+      fr: [exactement ici, un point précis, bien localisée]
+      ar: [في نقطة محددة, هنا بالضبط]
+      dz_ar: [في بلاصة وحدة, هنا بالضبط]
+      dz_lat: [f blassa wa7da, hna bedabt]
+  onset:
+    symptoms: [douleurxx_soudain]
+    light:
+      en: [gradually, slowly, little by little, over days]
+      fr: [progressivement, petit à petit, lentement]
+      ar: [تدريجيا, ببطء]
+      dz_ar: [شوية بشوية, بالشوية]
+      dz_lat: [chwiya b chwiya, bechwiya]
+    medium:
+      en: [over a few hours, fairly quickly]
+      fr: [en quelques heures, assez vite]
+      ar: [خلال ساعات]
+      dz_ar: [في ساعات]
+      dz_lat: [f sa3at]
+    severe:
+      en: [suddenly, all of a sudden, out of nowhere, instantly]
+      fr: [soudainement, tout d'un coup, brutalement, d'un coup]
+      ar: [فجأة, بشكل مفاجئ]
+      dz_ar: [فجأة, ضربة وحدة, في رمشة عين]
+      dz_lat: [fej2a, fajaa, darba wa7da, f remchet 3in]
+
+# ---------------------------------------------------------------------------
+# Yes/No attributes (type C with V_10 = N, V_12 = Y).
+# The forms depend on the symptom, so they are given per symptom.
+# ---------------------------------------------------------------------------
+symptom_values:
+  lesions_peau_desquame:
+    V_12:
+      en: [peeling, flaking, skin peels]
+      fr: [ça pèle, desquamation, la peau pèle]
+      ar: [تقشر الجلد, يتقشر]
+      dz_ar: [جلدي يتقشر, يتقشر]
+      dz_lat: [jeldi yet9achar, yet9achar]
+    V_10:
+      en: [not peeling]
+      fr: [ne pèle pas]
+      ar: [لا يتقشر]
+      dz_ar: [ما يتقشرش]
+      dz_lat: [ma yet9acharch]
+  lesions_peau_plusqu1cm:
+    V_12:
+      en: [larger than 1 cm, bigger than a centimetre, large patches, big spots]
+      fr: [plus d'un centimètre, grosses plaques, grandes plaques]
+      ar: [أكبر من سنتيمتر]
+      dz_ar: [حبوب كبار, كبار]
+      dz_lat: [7boub kbar, kbar]
+    V_10:
+      en: [small spots, tiny spots, smaller than 1 cm]
+      fr: [petits boutons, moins d'un centimètre]
+      ar: [حبوب صغيرة, أصغر من سنتيمتر]
+      dz_ar: [حبيبات صغار, صغار]
+      dz_lat: [7bibat sghar, sghar]
+
+# ---------------------------------------------------------------------------
+# Value labels (pain character, rash colour).
+# "label" corrects the English label from release_evidences.json when the
+# dataset translation is wrong. "dataset_en" keeps the original text.
+# ---------------------------------------------------------------------------
+values:
+  # Pain character (douleurxx_carac)
+  V_182:
+    dataset_en: a cramp
+    label: cramp
+    en: [cramp, cramping, like a cramp]
+    fr: [crampe, comme une crampe]
+    ar: [تشنج, تقلص]
+    dz_ar: [كرومب, كيما الكرومب]
+    dz_lat: [crampe, kima crampe]
+  V_179:
+    dataset_en: a knife stroke
+    label: stabbing
+    en: [stabbing, like a knife, knife-like]
+    fr: [coup de couteau, comme un couteau, coup de poignard]
+    ar: [طعن, مثل السكين]
+    dz_ar: [كيما الموس, كيما الخنجر]
+    dz_lat: [kima lmous, kima lkhanjar]
+  V_184:
+    dataset_en: a pulse
+    label: throbbing
+    en: [throbbing, pulsating, pounding]
+    fr: [pulsatile, ça pulse, ça bat]
+    ar: [نابض]
+    dz_ar: [تدق, تخبط]
+    dz_lat: [tdo9, tkhabbat]
+  V_181:
+    dataset_en: burning
+    label: burning
+    en: [burning, burns, like a burn]
+    fr: [brûlure, ça brûle, brûlante]
+    ar: [حرقان, حارق]
+    dz_ar: [تحرق, حرقة, تشعل]
+    dz_lat: [te7ra9, 7ar9a, tech3el]
+  V_198:
+    dataset_en: exhausting
+    label: exhausting
+    en: [exhausting, draining, wears me out]
+    fr: [épuisante, épuisant]
+    ar: [منهك, مرهق]
+    dz_ar: [تهلك, تعيي]
+    dz_lat: [thallek, t3ayyi]
+  V_112:
+    dataset_en: haunting
+    label: shooting
+    en: [shooting, lancinating, shooting in waves]
+    fr: [lancinante, lancinant, élancement, élancements]
+    ar: [واخز متكرر]
+    dz_ar: [تنغز, تنغزني]
+    dz_lat: [tenghez, tenghezni]
+  V_71:
+    dataset_en: heartbreaking
+    label: tearing
+    en: [tearing, ripping, like something tearing]
+    fr: [déchirante, déchirement, comme une déchirure]
+    ar: [ممزق, كالتمزق]
+    dz_ar: [كيما تتقطع, تقطع فيا]
+    dz_lat: [kima tet9atta3, t9atta3 fiya]
+  V_183:
+    dataset_en: heavy
+    label: heaviness
+    en: [heaviness, heavy, pressure, weight on my chest]
+    fr: [lourdeur, lourd, pesanteur, oppression]
+    ar: [ثقل, ضغط]
+    dz_ar: [ثقل, كيما حاجة ثقيلة فوقي, مزيرة]
+    dz_lat: [t9al, kima 7aja t9ila fou9i, mziyra]
+  V_196:
+    dataset_en: scary
+    label: frightening
+    en: [scary, frightening]
+    fr: [épeurante, effrayante, qui fait peur]
+    ar: [مخيف]
+    dz_ar: [تخلع, تخوف]
+    dz_lat: [tkhalla3, tkhawwef]
+  V_161:
+    dataset_en: sensitive
+    label: tender
+    en: [tender, sensitive, sore to the touch]
+    fr: [sensible, douloureux au toucher]
+    ar: [حساس, مؤلم عند اللمس]
+    dz_ar: [حساسة, كي نمسها توجعني]
+    dz_lat: [7assassa, ki nmesha toja3ni]
+  V_192:
+    dataset_en: sharp
+    label: sharp
+    en: [sharp, acute]
+    fr: [vive, aiguë, douleur vive]
+    ar: [حاد]
+    dz_ar: [حادة, تشوك]
+    dz_lat: [7adda, tchouk]
+  V_193:
+    dataset_en: sickening
+    label: nauseating
+    en: [sickening, nauseating, makes me feel sick]
+    fr: [écœurante, écoeurante, nauséeuse]
+    ar: [مقرف, يسبب الغثيان]
+    dz_ar: [تقلبلي قلبي]
+    dz_lat: [t9allebli 9albi]
+  V_154:
+    dataset_en: tedious
+    label: bothersome
+    en: [bothersome, annoying, unpleasant, nagging]
+    fr: [pénible, embêtante, désagréable]
+    ar: [مزعج, مضايق]
+    dz_ar: [ماسطة, تقلقني]
+    dz_lat: [massta, t9al9ni]
+  V_180:
+    dataset_en: tugging
+    label: pulling
+    en: [pulling, tugging, pulling sensation, tightness]
+    fr: [tiraillement, ça tire, ça tiraille]
+    ar: [شد, سحب]
+    dz_ar: [تجبد, تشد, تجبدني]
+    dz_lat: [tejbed, tched, tjebdni]
+  V_191:
+    dataset_en: violent
+    label: violent
+    en: [violent, excruciating, agonizing]
+    fr: [violente, atroce]
+    ar: [عنيف, مبرح]
+    dz_ar: [ما تنصبرش, تقتل]
+    dz_lat: [ma tensbarch, t9atel]
+
+  # Rash colour (lesions_peau_couleur)
+  V_138:
+    dataset_en: pale
+    label: pale
+    en: [pale, whitish, white]
+    fr: [pâle, blanchâtre, blanc]
+    ar: [شاحب, باهت, أبيض]
+    dz_ar: [بيضا, باهتة]
+    dz_lat: [bayda, byed, bahta]
+  V_156:
+    dataset_en: pink
+    label: pink
+    en: [pink, pinkish]
+    fr: [rose, rosée]
+    ar: [وردي]
+    dz_ar: [روز, وردي]
+    dz_lat: [rose, wardi]
+  V_157:
+    dataset_en: red
+    label: red
+    en: [red, reddish]
+    fr: [rouge, rougeâtre]
+    ar: [أحمر, حمراء]
+    dz_ar: [حمرا, حمر]
+    dz_lat: [7amra, 7mar, 7omr]
+  V_107:
+    dataset_en: yellow
+    label: yellow
+    en: [yellow, yellowish]
+    fr: [jaune, jaunâtre]
+    ar: [أصفر, صفراء]
+    dz_ar: [صفرا, صفر]
+    dz_lat: [safra, sfer, sfar]
+
+# ---------------------------------------------------------------------------
+# Side words. The matcher joins a side word with a body part.
+# ---------------------------------------------------------------------------
+sides:
+  L:
+    en: [left]
+    fr: [gauche]
+    ar: [الأيسر, اليسرى, اليسار]
+    dz_ar: [ليسر, ليسرى, الجيهة ليسرى]
+    dz_lat: [lisser, lisra, lissra]
+  R:
+    en: [right]
+    fr: [droit, droite]
+    ar: [الأيمن, اليمنى, اليمين]
+    dz_ar: [ليمن, ليمنى, الجيهة ليمنى]
+    dz_lat: [limen, limna, limnia]

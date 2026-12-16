@@ -1,0 +1,536 @@
+# Surface forms for the 76 WHO triage symptom keys.
+# Same languages and rules as keys_ddxplus.yaml.
+# The key is already an English label, so "label" is not given.
+# Status: DRAFT. A native speaker must review dz_ar and dz_lat.
+
+ECG ischaemia:
+  en: [ECG ischemia, ischaemia on ECG, abnormal ECG, ST changes]
+  fr: [ischémie à l'ECG, ECG anormal, sus-décalage ST]
+  ar: [نقص التروية في تخطيط القلب, تخطيط قلب غير طبيعي]
+  dz_ar: [الإلكترو ماشي مليح, تخطيط القلب فيه مشكل]
+  dz_lat: [l'électro machi mli7, l'ECG fih mochkil]
+
+accessory muscle use:
+  en: [using neck muscles to breathe, accessory muscle use, straining to breathe]
+  fr: [tirage, muscles respiratoires accessoires, respire avec le cou]
+  ar: [استخدام العضلات المساعدة للتنفس]
+  dz_ar: [يتنفس برقبتو, يجبد النفس بالسيف]
+  dz_lat: [ytnaffes b r9ebtou, yejbed nnefs bessif]
+
+active labour:
+  en: [in labour, in labor, contractions, waters broke, giving birth]
+  fr: [en travail, contractions, perte des eaux, accouchement]
+  ar: [مخاض, طلق الولادة, نزول ماء الرأس]
+  dz_ar: [جاها الطلق, راهي تولد, تكسر الما]
+  dz_lat: [jaha tal9, rahi twelled, tkasser lma]
+
+aggressive behaviour:
+  en: [aggressive, aggressive behaviour, threatening people]
+  fr: [agressif, agressive, comportement agressif, menaçant]
+  ar: [عدواني, سلوك عدواني]
+  dz_ar: [عدواني, راه يتهجم, يتعدى على الناس]
+  dz_lat: [3odwani, rah yethajjem, yet3adda 3la nas]
+
+animal bite:
+  en: [animal bite, dog bite, bitten by a dog, cat bite]
+  fr: [morsure d'animal, morsure de chien, mordu par un chien]
+  ar: [عضة حيوان, عضة كلب]
+  dz_ar: [عضني كلب, عضني قط, عضة كلب]
+  dz_lat: [3addni kelb, 3addni 9att, 3addat kelb]
+
+anticoagulant use:
+  en: [blood thinners, on anticoagulants, warfarin, taking a blood thinner]
+  fr: [anticoagulant, anticoagulants, sintrom, previscan]
+  ar: [مضادات التخثر, مميعات الدم]
+  dz_ar: [ناخذ دوا يرطب الدم, دوا تاع ترطيب الدم]
+  dz_lat: [nakhod dwa yratteb dem, sintrom]
+
+bleeding disorder:
+  en: [bleeding disorder, hemophilia, haemophilia, I bleed easily]
+  fr: [trouble de la coagulation, hémophilie]
+  ar: [اضطراب النزيف, الناعور]
+  dz_ar: [الدم ما يحبسش, عندي الهيموفيلي]
+  dz_lat: [dem ma ye7bessch, hémophilie]
+
+burn injury:
+  en: [burn injury, burned myself, scalded, burnt skin]
+  fr: [brûlure, brûlé, ébouillanté]
+  ar: [حرق, حروق]
+  dz_ar: [تحرقت, حرقت روحي, طاح عليا الما السخون]
+  dz_lat: [t7ra9t, 7ra9t rou7i, ta7 3liya lma s5oun]
+
+capillary refill delay:
+  en: [slow capillary refill, delayed capillary refill]
+  fr: [temps de recoloration allongé, TRC allongé]
+  ar: [تأخر امتلاء الشعيرات الدموية]
+  dz_ar: [اللون يرجع بالشوية كي نضغط]
+  dz_lat: [lloun yarja3 bechwiya ki nedghat]
+
+central cyanosis:
+  en: [blue lips, bluish skin, cyanosis, lips turning blue]
+  fr: [lèvres bleues, cyanose, teint bleuâtre]
+  ar: [ازرقاق, شفاه زرقاء]
+  dz_ar: [شفايفو زرقو, راه زرق]
+  dz_lat: [chfayfou zar9ou, rah zre9]
+
+chemical exposure:
+  en: [chemical exposure, exposed to chemicals, chemical splash, bleach]
+  fr: [exposition chimique, produit chimique, eau de javel]
+  ar: [تعرض لمواد كيميائية]
+  dz_ar: [ماء جافيل, بروديي شيميك]
+  dz_lat: [produit chimique, ma jafel, javel]
+
+chest indrawing:
+  en: [chest indrawing, chest sucking in, ribs pulling in]
+  fr: [tirage sous-costal, creusement du thorax]
+  ar: [انسحاب الصدر للداخل]
+  dz_ar: [صدرو يدخل كي يتنفس]
+  dz_lat: [sdrou yedkhol ki ytnaffes]
+
+clinical concern:
+  en: [clinician concerned, looks very unwell, doctor worried]
+  fr: [inquiétude clinique, état préoccupant, a l'air très malade]
+  ar: [قلق سريري, يبدو مريضا جدا]
+  dz_ar: [حالتو ماشي مليحة, باين مريض بزاف]
+  dz_lat: [7altou machi mli7a, bayen mrid bezzaf]
+
+cold extremities:
+  en: [cold hands and feet, cold extremities, cold hands]
+  fr: [extrémités froides, mains froides, pieds froids]
+  ar: [برودة الأطراف]
+  dz_ar: [يديا ورجليا باردين, يديه باردين]
+  dz_lat: [ydiya w rjliya bardin, ydih bardin]
+
+crush injury:
+  en: [crush injury, crushed, trapped under something heavy]
+  fr: [écrasement, écrasé, coincé sous]
+  ar: [إصابة سحق, انسحق]
+  dz_ar: [تهرس, طاحت عليه حاجة ثقيلة]
+  dz_lat: [thras, ta7et 3lih 7aja t9ila]
+
+cyclist injury:
+  en: [bike accident, fell off my bike, cyclist hit]
+  fr: [accident de vélo, tombé de vélo, cycliste renversé]
+  ar: [حادث دراجة]
+  dz_ar: [طاح من البيسكليت, طاح من الفيلو]
+  dz_lat: [ta7 mel bicyclette, ta7 mel vélo]
+
+dehydration:
+  en: [dehydrated, dehydration, very thirsty, dry mouth]
+  fr: [déshydratation, déshydraté, bouche sèche, très soif]
+  ar: [جفاف, عطش شديد]
+  dz_ar: [ناشف, العطش بزاف, فمي ناشف]
+  dz_lat: [nachef, l3tech bezzaf, fommi nachef]
+
+difficulty passing urine:
+  en: [can't pee, difficulty urinating, trouble passing urine, urine retention]
+  fr: [difficulté à uriner, je n'arrive pas à uriner, rétention urinaire]
+  ar: [صعوبة في التبول, احتباس البول]
+  dz_ar: [ما نقدرش نبول, البول محبوس, نبول بالسيف]
+  dz_lat: [ma n9derch nboul, lboul m7bous, nboul bessif]
+
+dislocation:
+  en: [dislocated, dislocation, out of joint, popped out]
+  fr: [luxation, luxé, déboîté]
+  ar: [خلع, انخلاع المفصل]
+  dz_ar: [تفكت, خرجت من بلاصتها]
+  dz_lat: [tfakket, khorjet men blasstha]
+
+fast pulse:
+  en: [fast pulse, rapid pulse]
+  fr: [pouls rapide]
+  ar: [نبض سريع]
+  dz_ar: [النبض سريع, النبض يجري]
+  dz_lat: [nnabd sri3, pouls rapide]
+
+grunting:
+  en: [grunting, grunting when breathing]
+  fr: [geignement expiratoire, geint en respirant]
+  ar: [أنين تنفسي]
+  dz_ar: [يون كي يتنفس]
+  dz_lat: [ywenn ki ytnaffes]
+
+head nodding:
+  en: [head bobbing, head nodding with breathing]
+  fr: [balancement de la tête, hochement de tête respiratoire]
+  ar: [هز الرأس مع التنفس]
+  dz_ar: [راسو يتحرك مع النفس]
+  dz_lat: [rassou yet7arrek m3a nnefs]
+
+heart rate abnormality:
+  en: [abnormal heart rate, heart rate abnormality]
+  fr: [fréquence cardiaque anormale]
+  ar: [معدل ضربات القلب غير طبيعي]
+  dz_ar: [ضربات القلب ماشي نورمال]
+  dz_lat: [darbat l9alb machi normal]
+
+high blood pressure:
+  en: [high blood pressure, hypertension, blood pressure is high]
+  fr: [tension élevée, hypertension, tension haute]
+  ar: [ارتفاع ضغط الدم]
+  dz_ar: [الطونسيو طالعة, الضغط طالع, عندي الطونسيو]
+  dz_lat: [tension tal3a, ddaght tale3, 3andi tension]
+
+high fall:
+  en: [fell from a height, fell from the roof, fall from height]
+  fr: [chute de hauteur, tombé d'un toit, tombé de haut]
+  ar: [سقوط من علو]
+  dz_ar: [طاح من الفوق, طاح من السطح]
+  dz_lat: [ta7 mel fou9, ta7 mel sta7]
+
+high heart rate:
+  en: [high heart rate, tachycardia]
+  fr: [tachycardie, fréquence cardiaque élevée]
+  ar: [تسرع القلب]
+  dz_ar: [التاكيكاردي]
+  dz_lat: [tachycardie]
+
+high respiratory rate:
+  en: [high respiratory rate, tachypnea, tachypnoea]
+  fr: [polypnée, tachypnée, fréquence respiratoire élevée]
+  ar: [معدل تنفس مرتفع]
+  dz_ar: [النفس سريع بزاف]
+  dz_lat: [nnefs sri3 bezzaf]
+
+high temperature:
+  en: [high temperature, very high fever, temperature of 39, temperature of 40]
+  fr: [forte fièvre, température élevée, 40 de fièvre, 39 de fièvre]
+  ar: [حرارة مرتفعة, حمى شديدة]
+  dz_ar: [السخانة طالعة بزاف, سخانة قوية]
+  dz_lat: [s5ana tal3a bezzaf, s5ana 9wiya]
+
+high-speed crash:
+  en: [high speed crash, crashed at high speed, serious car crash]
+  fr: [accident à grande vitesse, accident de voiture grave]
+  ar: [حادث بسرعة عالية]
+  dz_ar: [أكسيدون بالزربة, دار أكسيدون كبير]
+  dz_lat: [accident bezzerba, dar accident kbir]
+
+hypothermia:
+  en: [hypothermia, body very cold, frozen]
+  fr: [hypothermie, corps glacé]
+  ar: [انخفاض حرارة الجسم]
+  dz_ar: [جسمو بارد بزاف, بردان بزاف]
+  dz_lat: [jesmou bared bezzaf, berdan bezzaf]
+
+ingestion:
+  en: [swallowed something, swallowed a coin, swallowed a battery]
+  fr: [a avalé, avalé une pièce, avalé une pile]
+  ar: [ابتلع جسما غريبا]
+  dz_ar: [بلع حاجة, بلع بيلة, بلع صولدي]
+  dz_lat: [bla3 7aja, bla3 pile, bla3 sourdi]
+
+inhalation injury:
+  en: [smoke inhalation, inhaled smoke, inhaled gas]
+  fr: [inhalation de fumée, intoxication à la fumée]
+  ar: [استنشاق الدخان]
+  dz_ar: [شم الدخان, دخل الدخان في صدرو]
+  dz_lat: [chamm dokhan, dkhal dokhan f sdrou]
+
+limb deformity:
+  en: [deformed limb, arm looks bent, leg looks bent]
+  fr: [membre déformé, bras déformé, jambe déformée]
+  ar: [تشوه الطرف]
+  dz_ar: [يدو معوجة, رجلو معوجة]
+  dz_lat: [yeddou m3awja, rejlou m3awja]
+
+limb pulselessness:
+  en: [no pulse in the arm, no pulse in the leg, pulseless limb]
+  fr: [pas de pouls au bras, membre sans pouls]
+  ar: [غياب النبض في الطرف]
+  dz_ar: [ما كانش النبض في يدو]
+  dz_lat: [makanch nnabd f yeddou]
+
+low blood sugar:
+  en: [low blood sugar, hypoglycemia, hypoglycaemia, sugar dropped]
+  fr: [hypoglycémie, sucre bas, hypo]
+  ar: [نقص السكر في الدم, هبوط السكر]
+  dz_ar: [هبط السكر, السكر هابط]
+  dz_lat: [hbat sokkar, sokkar habet, hypo]
+
+low heart rate:
+  en: [slow heart rate, bradycardia, slow pulse]
+  fr: [bradycardie, pouls lent]
+  ar: [بطء القلب, نبض بطيء]
+  dz_ar: [القلب يضرب بالشوية, النبض بطيء]
+  dz_lat: [l9alb yedrab bechwiya, bradycardie]
+
+low oxygen saturation:
+  en: [low oxygen, low oxygen saturation, low sats]
+  fr: [saturation basse, désaturation, manque d'oxygène]
+  ar: [انخفاض تشبع الأكسجين]
+  dz_ar: [الأكسجين هابط, الساتوراسيون هابطة]
+  dz_lat: [l'oxygène habet, saturation habta]
+
+low respiratory rate:
+  en: [low respiratory rate, bradypnea, bradypnoea]
+  fr: [bradypnée, fréquence respiratoire basse]
+  ar: [معدل تنفس منخفض]
+  dz_ar: [النفس قليل بزاف]
+  dz_lat: [nnefs 9lil bezzaf]
+
+low temperature:
+  en: [low temperature, temperature below 35]
+  fr: [température basse]
+  ar: [حرارة منخفضة]
+  dz_ar: [الحرارة هابطة]
+  dz_lat: [l7rara habta, température basse]
+
+mouth mass:
+  en: [lump in my mouth, mass in the mouth, growth in my mouth]
+  fr: [masse dans la bouche, boule dans la bouche]
+  ar: [كتلة في الفم]
+  dz_ar: [كورة في فمي, حبة كبيرة في فمي]
+  dz_lat: [koura f fommi, 7abba kbira f fommi]
+
+mouth swelling:
+  en: [swollen mouth, swollen lips, swelling of the mouth]
+  fr: [bouche gonflée, lèvres gonflées, gonflement de la bouche]
+  ar: [تورم الفم, تورم الشفاه]
+  dz_ar: [فمي منفوخ, شفايفي منفوخين]
+  dz_lat: [fommi menfou5, chfayfi mnefkhin]
+
+multiple injuries:
+  en: [multiple injuries, injured all over, many wounds]
+  fr: [polytraumatisé, blessures multiples]
+  ar: [إصابات متعددة]
+  dz_ar: [مجروح في بزاف البلايص]
+  dz_lat: [mejrou7 f bezzaf blayes]
+
+nasal flaring:
+  en: [nostrils flaring, nasal flaring]
+  fr: [battement des ailes du nez]
+  ar: [رفرفة الأنف]
+  dz_ar: [منخارو يتحل ويتسكر]
+  dz_lat: [mankharou yet7al w yetsakker]
+
+neck swelling:
+  en: [swollen neck, lump in my neck, neck swelling]
+  fr: [cou gonflé, gonflement du cou, boule au cou]
+  ar: [تورم الرقبة]
+  dz_ar: [رقبتي منفوخة, كورة في رقبتي]
+  dz_lat: [r9obti mnefkha, koura f r9obti]
+
+needlestick exposure:
+  en: [needlestick, pricked by a needle, needle injury]
+  fr: [piqûre d'aiguille, accident d'exposition au sang]
+  ar: [وخز إبرة]
+  dz_ar: [تشوكت بإبرة, غرزتني إبرة]
+  dz_lat: [tchewket b ibra, ghorzetni ibra]
+
+newborn:
+  en: [newborn, new baby, baby born a few days ago]
+  fr: [nouveau-né, bébé de quelques jours]
+  ar: [مولود جديد, حديث الولادة]
+  dz_ar: [مازال زاد, زيان جديد]
+  dz_lat: [mazal zad, bébé jdid]
+
+open fracture:
+  en: [open fracture, bone sticking out, compound fracture]
+  fr: [fracture ouverte, os qui sort]
+  ar: [كسر مفتوح, العظم خارج]
+  dz_ar: [العظم خارج, تكسر والعظم بان]
+  dz_lat: [l3dem kharej, tkasser w l3dem ban]
+
+pedestrian injury:
+  en: [hit by a car, pedestrian struck, run over]
+  fr: [renversé par une voiture, piéton renversé]
+  ar: [صدمته سيارة]
+  dz_ar: [ضربتو طونوبيل, داستو طونوبيل]
+  dz_lat: [darbatou tomobil, dastou tomobil]
+
+penetrating injury:
+  en: [stab wound, gunshot wound, stabbed, shot]
+  fr: [plaie par arme blanche, poignardé, blessure par balle]
+  ar: [طعنة, إصابة بطلق ناري]
+  dz_ar: [ضربوه بالموس, تطعن, ضربوه بالكرطوش]
+  dz_lat: [darbouh b lmous, tta3an, darbouh b kartouch]
+
+poisoning:
+  en: [poisoning, poisoned, overdose, took too many pills]
+  fr: [intoxication, empoisonnement, surdose]
+  ar: [تسمم, جرعة زائدة]
+  dz_ar: [تسمم, كلا الدوا بزاف, شرب السم]
+  dz_lat: [tsammem, kla dwa bezzaf, chreb sem]
+
+pregnancy:
+  en: [pregnant, pregnancy]
+  fr: [enceinte, grossesse]
+  ar: [حامل, حمل]
+  dz_ar: [بالحمل, راني حاملة]
+  dz_lat: [bel7mel, rani 7amla]
+
+pregnancy complications:
+  en: [bleeding while pregnant, pregnancy complications]
+  fr: [complication de grossesse, saignement pendant la grossesse]
+  ar: [مضاعفات الحمل, نزيف أثناء الحمل]
+  dz_ar: [راني حاملة ونشوف الدم]
+  dz_lat: [rani 7amla w nchouf dem]
+
+pregnancy trauma:
+  en: [pregnant and fell, trauma during pregnancy]
+  fr: [traumatisme pendant la grossesse, enceinte et tombée]
+  ar: [إصابة أثناء الحمل]
+  dz_ar: [حاملة وطاحت, حاملة وضربوها]
+  dz_lat: [7amla w ta7et, 7amla w darbouha]
+
+priapism:
+  en: [priapism, erection that won't go away, painful erection]
+  fr: [priapisme, érection prolongée]
+  ar: [القساح, انتصاب مستمر]
+  dz_ar: [انتصاب ما يطيحش]
+  dz_lat: [intissab ma yti7ch]
+
+rapid breathing:
+  en: [rapid breathing, breathing fast, panting]
+  fr: [respiration rapide, respire vite]
+  ar: [تنفس سريع]
+  dz_ar: [يتنفس بالزربة]
+  dz_lat: [ytnaffes bezzerba]
+
+reduced alertness:
+  en: [not alert, responds only to voice, hard to wake]
+  fr: [vigilance réduite, difficile à réveiller]
+  ar: [نقص الوعي, صعوبة الاستيقاظ]
+  dz_ar: [ما يفيقش مليح, ما يجاوبش مليح]
+  dz_lat: [ma yfi9ch mli7, ma yjawebch mli7]
+
+sexual assault:
+  en: [sexual assault, raped, sexually assaulted]
+  fr: [agression sexuelle, viol, violée]
+  ar: [اعتداء جنسي, اغتصاب]
+  dz_ar: [اعتداء جنسي, تغتصبت]
+  dz_lat: [i3tida2 jinsi, tghtasbet]
+
+sleepiness:
+  en: [sleepy, very sleepy, lethargic, drowsy]
+  fr: [somnolence, somnolent, endormi]
+  ar: [نعاس, خمول]
+  dz_ar: [ناعس, النعاس]
+  dz_lat: [na3es, n3as]
+
+slow breathing:
+  en: [slow breathing, breathing slowly]
+  fr: [respiration lente, respire lentement]
+  ar: [تنفس بطيء]
+  dz_ar: [يتنفس بالشوية]
+  dz_lat: [ytnaffes bechwiya]
+
+slow skin pinch:
+  en: [skin pinch goes back slowly, skin tenting, poor skin turgor]
+  fr: [pli cutané persistant]
+  ar: [بطء عودة ثنية الجلد]
+  dz_ar: [الجلد ما يرجعش بالزربة كي نقرصو]
+  dz_lat: [jeld ma yarja3ch bezzerba ki n9arsou]
+
+snake bite:
+  en: [snake bite, bitten by a snake]
+  fr: [morsure de serpent]
+  ar: [لدغة ثعبان, لدغة أفعى]
+  dz_ar: [قرصتو حنشة, عضتو لفعى]
+  dz_lat: [9arsatou 7ancha, 3addatou lef3a]
+
+stiff neck:
+  en: [stiff neck, neck stiffness, can't bend my neck]
+  fr: [raideur de la nuque, nuque raide, cou raide]
+  ar: [تيبس الرقبة]
+  dz_ar: [رقبتي يابسة, القفا يابس]
+  dz_lat: [r9obti yabsa, l9fa yabes]
+
+sunken eyes:
+  en: [sunken eyes]
+  fr: [yeux creusés, yeux enfoncés]
+  ar: [عيون غائرة]
+  dz_ar: [عينيه داخلين]
+  dz_lat: [3inih dakhlin]
+
+throat mass:
+  en: [lump in my throat, mass in the throat]
+  fr: [masse dans la gorge, boule dans la gorge]
+  ar: [كتلة في الحلق]
+  dz_ar: [كورة في حلقي]
+  dz_lat: [koura f 7al9i]
+
+throat swelling:
+  en: [swollen throat, throat swelling]
+  fr: [gorge gonflée, gonflement de la gorge]
+  ar: [تورم الحلق]
+  dz_ar: [حلقي منفوخ, قرجومتي منفوخة]
+  dz_lat: [7al9i menfou5, gerjoumti mnefkha]
+
+trauma:
+  en: [injury, injured, trauma, had an accident]
+  fr: [traumatisme, blessure, blessé, accident]
+  ar: [إصابة, رضة]
+  dz_ar: [تضربت, تجرحت, أكسيدون]
+  dz_lat: [tdrabt, tjra7t, accident]
+
+unresponsiveness:
+  en: [unresponsive, not responding, won't wake up, unconscious]
+  fr: [inconscient, ne répond pas, aréactif]
+  ar: [فاقد للوعي, لا يستجيب]
+  dz_ar: [ما يجاوبش, ما يفيقش]
+  dz_lat: [ma yjawebch, ma yfi9ch]
+
+unrestrained crash:
+  en: [no seatbelt, not wearing a seatbelt]
+  fr: [sans ceinture, pas de ceinture de sécurité]
+  ar: [بدون حزام الأمان]
+  dz_ar: [بلا سانتير, ما كانش لابس السانتير]
+  dz_lat: [bla ceinture, makanch labes ceinture]
+
+urgent surgery:
+  en: [needs urgent surgery, emergency operation]
+  fr: [chirurgie urgente, opération en urgence]
+  ar: [جراحة عاجلة]
+  dz_ar: [لازمو عملية دركا, عملية مستعجلة]
+  dz_lat: [lazmou 3amaliya drok, opération urgente]
+
+vehicle crash death:
+  en: [someone died in the crash, fatal accident]
+  fr: [décès dans l'accident, un mort dans l'accident]
+  ar: [وفاة في الحادث]
+  dz_ar: [واحد مات في الأكسيدون]
+  dz_lat: [wa7ed mat f l'accident]
+
+vehicle ejection:
+  en: [thrown from the car, ejected from the vehicle]
+  fr: [éjecté du véhicule, projeté hors de la voiture]
+  ar: [قذف من السيارة]
+  dz_ar: [طاح برا الطونوبيل, تلاح من الطونوبيل]
+  dz_lat: [ta7 barra tomobil, tlaa7 mel tomobil]
+
+vehicle entrapment:
+  en: [trapped in the car, stuck in the vehicle]
+  fr: [incarcéré, coincé dans la voiture]
+  ar: [محاصر داخل السيارة]
+  dz_ar: [بقا محبوس في الطونوبيل]
+  dz_lat: [b9a m7bous f tomobil]
+
+violent behaviour:
+  en: [violent behaviour, violent behavior, hitting people]
+  fr: [comportement violent, il frappe les gens]
+  ar: [سلوك عنيف]
+  dz_ar: [يضرب في الناس, راه يكسر]
+  dz_lat: [yedrab f nas, rah ykesser]
+
+walking difficulty:
+  en: [can't walk, difficulty walking, trouble walking, limping]
+  fr: [difficulté à marcher, je n'arrive pas à marcher, je boite]
+  ar: [صعوبة في المشي]
+  dz_ar: [ما نقدرش نمشي, نعرج]
+  dz_lat: [ma n9derch nemchi, na3rej]
+
+weak pulse:
+  en: [weak pulse, thready pulse]
+  fr: [pouls faible, pouls filant]
+  ar: [نبض ضعيف]
+  dz_ar: [النبض ضعيف]
+  dz_lat: [nnabd da3if]
+
+young infant:
+  en: [young infant, baby under 2 months]
+  fr: [nourrisson, bébé de moins de 2 mois]
+  ar: [رضيع صغير]
+  dz_ar: [بيبي عندو شهر, بيبي صغير بزاف]
+  dz_lat: [bébé 3andou chhar, bébé sghir bezzaf]

@@ -1,0 +1,172 @@
+# Registry of the experiments of this project.
+#
+# Each entry gives:
+#   title        short name of the experiment
+#   status       draft | reviewed | final
+#   description  what the experiment does (ASD-STE100 text)
+#   script       the script that runs the experiment
+#   command      the command to run from the project root
+#   readme       the technical procedure
+#   inputs       the files that the script reads, with their role
+#   outputs      the files that the script writes
+#   publish      where the outputs go on Hugging Face
+#   review       the human review that is necessary before use
+
+experiments:
+  E01_symptom_questions:
+    title: Multilingual patient questions for each symptom
+    status: draft
+    description: >-
+      This experiment gives one question for each of the 187 symptom keys.
+      Each question is in 5 languages: English, French, Modern Standard Arabic,
+      Algerian Darija in Arabic script, and Algerian Darija in Latin script (Arabizi).
+      For the 111 DDXPlus keys, the English and French questions come from DDXPlus.
+      For the 76 WHO keys, there is no source question. A new question is written
+      from the WHO triage criterion. The translations are in a curated YAML file.
+      The script validates this file and builds the output. The same inputs
+      always give the same output.
+    script: experiments/E01_symptom_questions/build_questions.py
+    command: python3 experiments/E01_symptom_questions/build_questions.py
+    readme: experiments/E01_symptom_questions/README.md
+    inputs:
+      - path: results/symptoms/symptoms.json
+        role: Symptom keys, types, evidence codes, English and French DDXPlus questions.
+      - path: data/release_evidences.json
+        role: DDXPlus evidence file. The script compares question_fr with this file.
+      - path: results/WHO/WHO_data.json
+        role: WHO triage criteria. The script copies them to the WHO keys.
+      - path: experiments/E01_symptom_questions/questions_source.yaml
+        role: Curated questions (ar, dz_ar, dz_lat for all keys; en and fr for WHO keys).
+    outputs:
+      - path: results/questions/symptom_questions.json
+        role: One entry for each key, with the 5 questions and their status.
+      - path: results/questions/symptom_questions_report.md
+        role: Counts, errors, warnings and the SHA-256 of each input.
+    languages: [en, fr, ar, dz_ar, dz_lat]
+    parameters:
+      address_form: masculine "you" (feminine for pregnancy and menstruation)
+      asked_to_values: [patient, companion, clinician]
+      deterministic: true
+      external_calls: none
+    publish:
+      hf_repo: haibou1/clinical_triage
+      repo_type: dataset
+      path: results/questions
+      command: python3 scripts/upload_dataset_to_hf.py --path results/questions --upload
+    review:
+      - languages: [dz_ar, dz_lat]
+        by: native speaker of Algerian Darija
+      - languages: [ar]
+        by: Arabic speaker with medical vocabulary
+      - scope: the 76 generated WHO questions
+        by: clinician
+
+  E02_who_unique_symptoms:
+    title: List of the unique WHO triage symptoms
+    status: final
+    description: >-
+      This experiment finds all symptom names that the WHO triage criteria use.
+      It keeps each name one time and sorts the names alphabetically.
+      The same input always gives the same output.
+    script: experiments/E02_who_unique_symptoms/extract_who_unique_symptoms.py
+    command: python3 experiments/E02_who_unique_symptoms/extract_who_unique_symptoms.py
+    readme: experiments/E02_who_unique_symptoms/README.md
+    inputs:
+      - path: results/WHO/WHO_data.json
+        role: WHO Interagency Integrated Triage criteria, adult and child.
+    outputs:
+      - path: results/WHO/WHO_unique_symptoms.txt
+        role: 101 WHO symptom names, one name on each line.
+    parameters:
+      order: alphabetical, case-insensitive
+      deterministic: true
+      external_calls: none
+    publish:
+      hf_repo: haibou1/clinical_triage
+      repo_type: dataset
+      path: results/WHO
+      command: python3 scripts/upload_dataset_to_hf.py --path results/WHO --upload
+    review: []
+
+  E03_ddxplus_symptom_summary:
+    title: Symptom frequencies for each DDXPlus pathology
+    status: final
+    description: >-
+      This experiment reads the 1,292,579 DDXPlus patients. For each of the
+      49 pathologies, it counts how many patients have each symptom, and how
+      many patients have each value of a categorical or multi-choice symptom.
+      It gives the counts and the percentages. The same inputs always give
+      the same output.
+    script: experiments/E03_ddxplus_symptom_summary/build_ddxplus_symptom_summary.py
+    command: python3 experiments/E03_ddxplus_symptom_summary/build_ddxplus_symptom_summary.py --include-defaults
+    readme: experiments/E03_ddxplus_symptom_summary/README.md
+    inputs:
+      - path: data/release_train_patients/release_train_patients
+        role: Patients (CSV).
+      - path: data/release_validate_patients/release_validate_patients
+        role: Patients (CSV).
+      - path: data/release_test_patients/release_test_patients
+        role: Patients (CSV).
+      - path: data/release_conditions.json
+        role: The 49 pathologies and their symptoms.
+      - path: data/release_evidences.json
+        role: Evidence codes, types and English value names.
+      - path: results/symptoms/symptoms.json
+        role: Evidence code of each DDXPlus symptom key.
+    outputs:
+      - path: results/DDXPlus/DDXPlus_Final_Symptoms.json
+        role: Symptom and value frequencies for each pathology.
+    parameters:
+      include_defaults: true
+      percent_decimals: 2
+      deterministic: true
+      external_calls: none
+    publish:
+      hf_repo: haibou1/clinical_triage
+      repo_type: dataset
+      path: results/DDXPlus
+      command: python3 scripts/upload_dataset_to_hf.py --path results/DDXPlus --upload
+    review: []
+
+  E04_symptom_lexicon:
+    title: Multilingual symptom lexicon
+    status: draft
+    description: >-
+      This experiment makes the lexicon of the words that a patient can write
+      for each symptom, value and body part, in 5 languages. The forms are in
+      curated YAML files. The script validates the files against symptoms.json,
+      finds the forms that point to two entries, and writes the lexicon.
+      The symptom matchers in scripts/ use this lexicon.
+    script: experiments/E04_symptom_lexicon/build_lexicon.py
+    command: python3 experiments/E04_symptom_lexicon/build_lexicon.py
+    readme: experiments/E04_symptom_lexicon/README.md
+    inputs:
+      - path: results/symptoms/symptoms.json
+        role: Schema (keys, types, allowed values).
+      - path: experiments/E04_symptom_lexicon/source/keys_ddxplus.yaml
+        role: Forms for the 111 DDXPlus keys.
+      - path: experiments/E04_symptom_lexicon/source/keys_who.yaml
+        role: Forms for the 76 WHO keys.
+      - path: experiments/E04_symptom_lexicon/source/values.yaml
+        role: Forms for scales, yes/no values, pain types, colours and sides.
+      - path: experiments/E04_symptom_lexicon/source/body_parts.yaml
+        role: Forms for body locations.
+    outputs:
+      - path: results/lexicon/lexicon.json
+        role: The lexicon for the matchers.
+      - path: results/lexicon/lexicon_report.md
+        role: Errors, warnings and form collisions.
+    languages: [en, fr, ar, dz_ar, dz_lat]
+    parameters:
+      default_codes: [V_11, V_123]
+      deterministic: true
+      external_calls: none
+    publish:
+      hf_repo: haibou1/clinical_triage
+      repo_type: dataset
+      path: results/lexicon
+      command: python3 scripts/upload_dataset_to_hf.py --path results/lexicon --upload
+    review:
+      - languages: [dz_ar, dz_lat]
+        by: native speaker of Algerian Darija
+        tool: python3 scripts/review_lexicon.py

@@ -1,0 +1,6 @@
+# Experiments E01-E04, the lexicon review page and the Hugging Face scripts
+pyyaml>=6.0
+huggingface_hub>=0.30
+
+# Optional: scripts/llm_match.py with the Claude provider
+# anthropic
