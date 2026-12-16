@@ -10,6 +10,8 @@
 # Rules:
 #   - A form is a word or a short phrase that a patient can write.
 #   - Do not write negated forms here. The matcher handles negation.
+#     Exception: the block "negated" has phrases that mean the answer "no" to the
+#     question of the key. The matcher finds them and marks the key as negated.
 #   - "label" is the corrected English name of the key.
 #   - Status: DRAFT. A native speaker must review dz_ar and dz_lat.
 #
@@ -512,12 +514,20 @@ nausee:
   dz_lat: [9albi m9loub, 7ab nrejja3, 9albi y9alleb]
 
 obstipation:
-  label: no passage of stool or gas
-  en: [can't pass stool or gas, no bowel movement, no gas, bowels blocked]
-  fr: [pas de selles ni de gaz, je n'arrive pas à aller à la selle, arrêt des matières et des gaz]
-  ar: [عدم خروج البراز والغازات, انسداد الأمعاء]
-  dz_ar: [ما نخرجش, ما يخرجلي لا ريح لا والو, كرشي محبوسة]
-  dz_lat: [ma nkhrejch, ma ykhrejli la ri7 la walou, kerchi m7bousa]
+  # The question is "Have you been ABLE to pass stools or gas?" Thus "yes" is
+  # normal, and a blocked patient is a "no". The key name means the opposite.
+  label: able to pass stool or gas
+  en: [I can pass stool, I can pass gas, I can still pass gas, still passing gas]
+  fr: [j'arrive à aller à la selle, je vais à la selle normalement, je passe des gaz, je passe encore des gaz]
+  ar: [ما زلت أخرج الغازات, ما زلت أتبرز]
+  dz_ar: [مازلت نخرج الريح, مازلت نروح للطواليط]
+  dz_lat: [mazelt nkherrej rri7, mazelt nrou7 l toilette]
+  negated:
+    en: [can't pass stool or gas, can't pass stool, can't pass gas, cannot pass gas, unable to pass gas, not passing gas, no bowel movement, no gas, bowels blocked]
+    fr: [pas de selles ni de gaz, je n'arrive pas à aller à la selle, je ne vais plus à la selle, je ne passe pas de gaz, je ne passe plus de gaz, arrêt des matières et des gaz]
+    ar: [عدم خروج البراز والغازات, لا أستطيع التبرز, لا أستطيع إخراج الغازات, انسداد الأمعاء]
+    dz_ar: [ما نخرجش, ما يخرجلي لا ريح لا والو, كرشي محبوسة]
+    dz_lat: [ma nkhrejch, ma ykhrejli la ri7 la walou, kerchi m7bousa]
 
 oedeme:
   label: swelling

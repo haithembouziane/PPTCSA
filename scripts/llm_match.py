@@ -54,6 +54,9 @@ Rules:
   character for character, with no change of spelling, case or accents.
 - Set `negated` to true if the patient says the symptom is absent
   ("pas de fievre", "no cough", "ma 3andich l7ma").
+- The words after "means NO:" in the list are phrases for the opposite of the key.
+  If the message says one of them, report the key with `negated` true. For example,
+  "can't pass gas" is `obstipation` (able to pass stool or gas) with `negated` true.
 - If a specific key fits (for example a sore throat), report the specific key, not
   also the general key (pain), unless the message also states the general one.
 - Do not report a symptom that is only a possibility, a question or a symptom of
@@ -101,6 +104,9 @@ def symptom_list(lexicon: dict, with_forms: bool = True) -> str:
         line = f"{key} | {entry.get('label_en') or key}"
         if with_forms:
             line += " | " + "; ".join(f for items in entry["forms"].values() for f in items)
+            opposite = [f for items in entry.get("negated_forms", {}).values() for f in items]
+            if opposite:
+                line += " | means NO: " + "; ".join(opposite)
         lines.append(line)
     return "\n".join(lines)
 

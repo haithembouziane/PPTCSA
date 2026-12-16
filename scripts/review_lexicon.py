@@ -88,6 +88,8 @@ class Store:
         if isinstance(node, dict):
             if any(lang in node for lang in LANGS):
                 yield path, node
+                if isinstance(node.get("negated"), dict):
+                    yield path + ["negated"], node["negated"]
                 return
             for key, value in node.items():
                 yield from Store._walk(value, path + [str(key)])
@@ -118,7 +120,7 @@ class Store:
 
     def _title(self, file: str, path: list[str], entry: dict) -> str:
         label = entry.get("label")
-        name = " / ".join(path[1:]) if file == "values.yaml" else path[0]
+        name = " / ".join(path[1:]) if file == "values.yaml" else " / ".join(path)
         if file == "values.yaml" and path[0] == "values":
             label = label or self.meanings.get(path[1], {}).get("en")
         return f"{name} — {label}" if label and label != name else name

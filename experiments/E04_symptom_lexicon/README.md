@@ -27,6 +27,8 @@ The 4 YAML files are the only inputs that a person writes. Use
 
 1. The script reads the schema and the 4 YAML files.
 2. For each entry, it removes duplicate forms. It keeps the language order `en`, `fr`, `ar`, `dz_ar`, `dz_lat`.
+   A key can also have a `negated` block: phrases that mean the answer "no" to the question of the key.
+   For example, `obstipation` asks "Have you been able to pass stools or gas?", thus "can't pass gas" is a `negated` phrase.
 3. It finds these errors. An error stops the script with exit code 1, and the script does not write `lexicon.json`:
    - A schema key has no entry, or an entry has no schema key.
    - A key is in two YAML files.

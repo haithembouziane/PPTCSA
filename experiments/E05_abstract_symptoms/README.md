@@ -76,7 +76,7 @@ In Python, `Codec(entries).encode(code)` and `.decode(form)` do the two conversi
 1. The conversion test shows that no information is lost. It does not show that the concepts are medically correct.
 2. One code gives one form. DDXPlus does not link the details: if a patient has two pain locations and one intensity, the location of that intensity is not known. Do not join the forms.
 3. The values `nowhere` (`V_123`) and `NA` (`V_11`) mean "no information" or "not present". Thus `pain {location: nowhere}` is not a pain, and it does not make its general key `douleurxx` true.
-4. The DDXPlus question of `obstipation` (`E_150`) has the opposite meaning of the key name. Examine it before use.
+4. `obstipation` (`E_150`) means that the patient CAN pass stools or gas, because this is the DDXPlus question. The key name means the opposite. A blocked patient is a "no": `stool_or_gas_passage {polarity: unable}`. This form has no code, so do not give `E_150` to this patient. The lexicon (E04) marks these phrases as `negated`.
 5. If a key and its parent have different WHO levels, use the most urgent level. For example, a snake bite is red and an animal bite is yellow: a snake bite stays red.
 6. The parents come from the meaning of the questions. The DDXPlus patients do not always obey them: a patient can have `toux_sev` without `toux`.
 7. `heart rate abnormality` (below 50 or above 150) is not the parent of `high heart rate` and `low heart rate`, because WHO uses different limits for them (60 and 130 for adults).

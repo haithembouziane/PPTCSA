@@ -72,7 +72,9 @@ The matcher reads `results/lexicon/lexicon.json` and searches the forms of all
 languages at the same time, so a text can mix languages. It compares words
 after `normalize` from `experiments/E04_symptom_lexicon/build_lexicon.py`, matches only full words, accepts
 Arabic words with the prefixes و ف ب ل ال, and keeps the longest match when
-two matches overlap. It does not detect negation.
+two matches overlap. It does not detect
+negation in general. Only the phrases in a `negated` block of the lexicon give
+`negated: true` (for example "can't pass gas"). Do not count these as present.
 
 Add `--fuzzy` to also accept spelling errors and Arabizi variants (`kha` for
 `k7a`, `skhana` for `s5ana`, `feverr` for `fever`). Words of 4 letters or

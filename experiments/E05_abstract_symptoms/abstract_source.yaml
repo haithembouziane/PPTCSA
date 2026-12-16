@@ -38,7 +38,6 @@ apnee:
   type: symptom
   concept: breathing_pause
   attributes: {context: asleep}
-  note: "The question is about sleep only."
 
 ballon_abdo:
   type: symptom
@@ -318,7 +317,7 @@ obstipation:
   type: symptom
   concept: stool_or_gas_passage
   attributes: {polarity: able}
-  note: "The DDXPlus question asks if the patient IS ABLE to pass stools or gas. The key name means the opposite. Check the meaning of a \"yes\" before use."
+  note: "Yes means that the patient CAN pass stools or gas. A blocked patient is a no: {polarity: unable}, and does not get E_150. The key name means the opposite. A clinician must decide if a no is urgent."
 
 oedeme:
   type: symptom

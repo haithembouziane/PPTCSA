@@ -93,7 +93,7 @@ def clean_forms(entry: dict, where: str, report: "Report") -> dict[str, list[str
                 out.append(form)
         forms[lang] = out
     extra = set(entry) - set(LANGS) - {"label", "dataset_en", "L", "R", "any",
-                                       "generic", "symptoms"}
+                                       "generic", "symptoms", "negated"}
     if extra:
         report.error(f"{where}: unknown fields {sorted(extra)}")
     return forms
@@ -153,6 +153,9 @@ def build(report: Report) -> dict:
             "question_en": spec.get("question_en"),
             "forms": clean_forms(entry, f"{name}:{key}", report),
         }
+        if "negated" in entry:  # phrases that mean the answer "no"
+            keys[key]["negated_forms"] = clean_forms(
+                entry["negated"], f"{name}:{key}:negated", report)
 
     values_src = load_yaml("values.yaml")
 
@@ -264,6 +267,7 @@ def collisions(lex: dict) -> dict[str, list[tuple[str, list[str]]]]:
 
     for key, e in lex["keys"].items():
         add("keys", key, e["forms"])
+        add("keys", f"{key} (negated)", e.get("negated_forms", {}))
     for code, e in lex["values"].items():
         add("values", code, e["forms"])
     for part, e in lex["body_parts"].items():

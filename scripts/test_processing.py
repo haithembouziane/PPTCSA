@@ -245,6 +245,15 @@ class DirectMatchTests(unittest.TestCase):
         m = direct_match.Matcher(self.LEXICON).match(text)[0]
         self.assertEqual(text[m.start:m.end], "MAL À LA GORGE")
 
+    def test_blocked_patient_is_a_no_for_obstipation(self):
+        matcher = direct_match.Matcher.from_file()
+        for text, negated in (("I can't pass gas since yesterday", True), ("ما نخرجش", True),
+                              ("لا أستطيع التبرز", True), ("je ne passe plus de gaz", True),
+                              ("kerchi m7bousa", True), ("I can still pass gas", False),
+                              ("je passe encore des gaz", False)):
+            found = [(m.key, m.negated) for m in matcher.match(text)]
+            self.assertEqual(found, [("obstipation", negated)], text)
+
     def test_real_lexicon_loads_and_matches(self):
         matcher = direct_match.Matcher.from_file()
         self.assertIn("fievre", [m.key for m in matcher.match("rani s5oun")])

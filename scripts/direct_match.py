@@ -15,6 +15,10 @@ Steps:
   3. If two matches overlap, keep the longer match. Thus "j'ai mal a la
      gorge" gives gorge_dlr only, not also douleurxx.
 
+A form in the `negated_forms` of a key means the answer "no" to its question,
+for example "can't pass gas" for obstipation. The match then has negated = True:
+the patient does NOT have this key. Do not count it as a symptom that is present.
+
 Fuzzy match (--fuzzy) also accepts spelling errors and Arabizi variants:
   - Arabizi folding first: 7->h, 5->kh, 9->q, 3->a, 2->a, 8->gh, sh->ch,
     ou->u, ee->i, double letters to one letter. Thus kha = k7a, skhana = s5ana.
@@ -70,6 +74,7 @@ class Match:
     end: int
     fuzzy: bool = False  # True if one or more words are not an exact match
     edits: int = 0       # character edits after folding (0 for an exact match)
+    negated: bool = False  # True if the form means the answer "no"
 
 
 def words(text: str) -> list[Word]:
@@ -147,7 +152,9 @@ class Matcher:
         self.folded: dict[str, str] = {}
         for key, entry in lexicon["keys"].items():
             self.labels[key] = entry.get("label_en") or key
-            for lang, forms in entry["forms"].items():
+            blocks = [(False, entry["forms"]), (True, entry.get("negated_forms", {}))]
+            for negated, lang, forms in [(n, lang, forms) for n, block in blocks
+                                         for lang, forms in block.items()]:
                 for form in forms:
                     parts = [w.norm for w in words(form)]
                     if not parts:
@@ -157,8 +164,8 @@ class Matcher:
                         node = node.setdefault(part, {})
                         self.folded.setdefault(part, fold(part))
                     owners = node.setdefault("$", [])
-                    if (key, lang, form) not in owners:
-                        owners.append((key, lang, form))
+                    if (key, lang, form, negated) not in owners:
+                        owners.append((key, lang, form, negated))
 
     @classmethod
     def from_file(cls, path: Path = LEXICON, fuzzy: bool = False) -> "Matcher":
@@ -237,13 +244,13 @@ class Matcher:
         for i, end, edits, exact, owners in kept:
             start_c, end_c = ws[i].start, ws[end - 1].end
             seen = set()
-            for key, lang, form in owners:
+            for key, lang, form, negated in owners:
                 if key in seen:  # one flag per key for one span
                     continue
                 seen.add(key)
                 out.append(Match(key, self.labels[key], lang, form,
                                  text[start_c:end_c], start_c, end_c,
-                                 fuzzy=not exact, edits=edits))
+                                 fuzzy=not exact, edits=edits, negated=negated))
         return out
 
 
@@ -268,7 +275,7 @@ def main() -> int:
         if not found:
             print("  (no symptom found)")
         for m in found:
-            how = f"fuzzy ~{m.form!r}" if m.fuzzy else "exact"
+            how = ("NO, " if m.negated else "") + (f"fuzzy ~{m.form!r}" if m.fuzzy else "exact")
             print(f"  {m.key:28} {m.text!r:30} {m.lang:7} {how:28} {m.label_en}")
     return 0
 

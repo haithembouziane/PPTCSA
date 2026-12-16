@@ -31,6 +31,10 @@ HTML_FILE = Path(__file__).with_name("symptom_app.html")
 MAX_CHARS = 5000
 
 
+def no(match) -> str:
+    return "negated · " if match.negated else ""
+
+
 class Methods:
     def __init__(self, lexicon: Path) -> None:
         with open(lexicon, encoding="utf-8") as fh:
@@ -49,9 +53,9 @@ class Methods:
 
     def run(self, method: str, text: str) -> list[dict]:
         if method == "direct":
-            found = [asdict(m) | {"how": "exact"} for m in self.direct.match(text)]
+            found = [asdict(m) | {"how": no(m) + "exact"} for m in self.direct.match(text)]
         elif method == "fuzzy":
-            found = [asdict(m) | {"how": f"fuzzy ~ {m.form}" if m.fuzzy else "exact"}
+            found = [asdict(m) | {"how": no(m) + (f"fuzzy ~ {m.form}" if m.fuzzy else "exact")}
                      for m in self.fuzzy.match(text)]
         elif method in ("claude", "groq"):
             matcher = self.llm(method)
