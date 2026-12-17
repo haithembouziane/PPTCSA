@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhasbhaSTT test</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; }
+  .row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin: 1rem 0; }
+  button, select { font: inherit; padding: .5rem 1rem; }
+  #record.on { background: #c62828; color: #fff; }
+  audio { width: 100%; }
+  #text { min-height: 6rem; padding: 1rem; border: 1px solid #8888; border-radius: 8px; font-size: 1.25rem; white-space: pre-wrap; }
+  #status.error { color: #d33; }
+  pre { overflow-x: auto; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>KhasbhaSTT test</h1>
+<div class="row">
+  <label>Language
+    <select id="language"><option value="ar">Arabic</option><option value="fr">French</option><option value="en">English</option></select>
+  </label>
+  <label id="dialectLabel">Dialect
+    <select id="dialect"><option value="algerian">Algerian</option><option value="tunisian">Tunisian</option><option value="libyan">Libyan</option></select>
+  </label>
+</div>
+<div class="row">
+  <button id="record">Record</button>
+  <label>or a file: <input type="file" id="file" accept="audio/*,video/*"></label>
+</div>
+<audio id="player" controls hidden></audio>
+<p id="status" role="status">Press Record, speak, then press Stop.</p>
+<div id="text" dir="auto"></div>
+<details><summary>Raw API response</summary><pre id="raw"></pre></details>
+
+<script>
+const $ = id => document.getElementById(id);
+let recorder, timer;
+
+function status(message, error = false) {
+  $("status").textContent = message;
+  $("status").className = error ? "error" : "";
+}
+
+async function send(blob, ext) {
+  $("player").src = URL.createObjectURL(blob);
+  $("player").hidden = false;
+  $("text").textContent = $("raw").textContent = "";
+  $("record").disabled = $("file").disabled = true;
+  status("Transcribing…");
+  try {
+    const query = new URLSearchParams({ ext, language: $("language").value, dialect: $("dialect").value });
+    const response = await fetch("/transcribe?" + query, { method: "POST", body: blob });
+    const data = await response.json();
+    $("raw").textContent = `HTTP ${response.status}\n` + JSON.stringify(data, null, 2);
+    if (response.ok && typeof data.text === "string") {
+      $("text").textContent = data.text;
+      status(data.text ? `Working. ${data.durationSeconds}s of audio, cost ${data.cost} ${data.currency}, credit left ${data.remainingCredit}.`
+                       : "The API answered, but found no speech in the audio.");
+    } else {
+      status(`Failed (HTTP ${response.status}): ${[data.error, data.message].filter(Boolean).join(" – ")}`, true);
+    }
+  } catch (e) {
+    status("Request failed: " + e.message, true);
+  } finally {
+    $("record").disabled = $("file").disabled = false;
+  }
+}
+
+$("record").onclick = async () => {
+  if (recorder?.state === "recording") return recorder.stop();
+  let stream;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (e) {
+    return status("Microphone unavailable: " + e.message, true);
+  }
+  const chunks = [];
+  recorder = new MediaRecorder(stream);
+  recorder.ondataavailable = e => chunks.push(e.data);
+  recorder.onstop = () => {
+    clearInterval(timer);
+    stream.getTracks().forEach(t => t.stop());
+    $("record").textContent = "Record";
+    $("record").classList.remove("on");
+    const type = recorder.mimeType;
+    send(new Blob(chunks, { type }), type.includes("mp4") ? "m4a" : type.includes("ogg") ? "ogg" : "webm");
+  };
+  recorder.start();
+  const start = Date.now();
+  const tick = () => status(`Recording… ${Math.floor((Date.now() - start) / 1000)}s`);
+  tick();
+  timer = setInterval(tick, 500);
+  $("record").textContent = "Stop";
+  $("record").classList.add("on");
+};
+
+$("file").onchange = () => {
+  const file = $("file").files[0];
+  if (file) send(file, file.name.includes(".") ? file.name.split(".").pop().toLowerCase() : "wav");
+  $("file").value = "";
+};
+
+$("language").onchange = () => { $("dialectLabel").hidden = $("language").value !== "ar"; };
+</script>
+</body>
+</html>
