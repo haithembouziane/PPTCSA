@@ -1,0 +1,27 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+**/.venv/
+**/.venv-linux/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+*.db
+*.db-shm
+*.db-wal/
+
+# Node
+**/node_modules/
+**/dist/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
