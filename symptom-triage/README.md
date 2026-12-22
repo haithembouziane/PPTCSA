@@ -3,9 +3,9 @@
 This project takes what is known about a patient (symptoms, medical history, age, sex) and returns:
 
 - the most likely **pathology**,
-- its **severity** (1 = most severe, 5 = least severe),
+- its **severity**: 1 = severe, 2 = moderate, 3 = mild,
 - the **probability**,
-- the **next symptom to ask about**.
+- the **key of the next symptom to ask about**.
 
 It is trained on [DDXPlus](https://github.com/mila-iqia/ddxplus), a dataset of about 1.3 million synthetic patients with 49 pathologies.
 
@@ -43,7 +43,13 @@ result = model.predict({"AGE": 34, "SEX": "F", "fievre": 1})
 
 1. **Input.** The app gives the model a map of features. Turning the user's words into these features is the app's job and is not part of this repository.
 2. **Prediction.** Naive Bayes starts from how common each pathology is in the training data. Each known feature then raises or lowers each pathology, based on how often patients with that pathology have the feature.
-3. **Severity.** The model does not predict severity. DDXPlus gives each pathology a fixed severity, and the model returns the one that belongs to the top pathology.
+3. **Severity.** The model does not predict severity. DDXPlus gives each pathology a fixed severity from 1 to 5, and the model returns the level of the top pathology:
+
+   | Output | Meaning | DDXPlus severity | Pathologies |
+   |---:|---|---|---:|
+   | `1` | severe | 1 or 2 | 17 |
+   | `2` | moderate | 3 or 4 | 29 |
+   | `3` | mild | 5 | 3 |
 4. **Next question.** The model takes the 5 most likely pathologies and picks the question whose answer is expected to separate them best. This measure is called information gain.
 5. **Repeat.** Add the answer to the map and call the model again.
 
@@ -90,24 +96,18 @@ This is fever, cough, shortness of breath, and lower chest pain of 6 out of 10, 
 ```json
 {
   "pathology": "Pneumonia",
-  "severity": 3,
+  "severity": 2,
   "probability": 0.9996,
-  "next_symptom": {
-    "key": "douleurxx_carac",
-    "tree": "pain {quality: ?}",
-    "question": "Characterize your pain:",
-    "data_type": "multi_choice",
-    "information_gain": 0.0031,
-    "values": ["heartbreaking", "haunting", "..."]
-  },
+  "next_symptom": "douleurxx_carac",
   "alternatives": [
-    {"pathology": "Bronchitis", "severity": 4, "probability": 0.0003},
+    {"pathology": "Bronchitis", "severity": 2, "probability": 0.0003},
     "..."
   ]
 }
 ```
 
 - `alternatives` has the next 4 pathologies. Check it for severe ones that are not first.
+- `next_symptom` is only the key. Look up its question, type and values in [`feature_map.json`](naive_bayes_model/data/feature_map.json). `model.predict_detailed()` returns them with the key.
 - `next_symptom` is `null` when there is nothing left to ask.
 - If the user answers "I don't know", leave the feature `null` and pass its key in `asked`, so that the question is not repeated: `model.predict(features, asked=["toux"])`.
 
@@ -118,16 +118,16 @@ Tested on 3,000 patients from the DDXPlus test set. The model asks its own quest
 | Questions asked | 0 | 1 | 3 | 5 | 10 |
 |---|---:|---:|---:|---:|---:|
 | **Start from 1 symptom:** right pathology | 33.6% | 51.6% | 80.3% | 90.2% | 98.3% |
-| **Start from 1 symptom:** right severity | 44.9% | 63.5% | 86.7% | 93.7% | 98.7% |
+| **Start from 1 symptom:** right severity | 56.4% | 70.7% | 90.2% | 95.5% | 99.0% |
 | **Start from 5 symptoms:** right pathology | 93.0% | 97.8% | 99.4% | 99.4% | 99.6% |
-| **Start from 5 symptoms:** right severity | 94.9% | 98.7% | 99.5% | 99.5% | 99.6% |
+| **Start from 5 symptoms:** right severity | 96.9% | 98.9% | 99.5% | 99.6% | 99.6% |
 
-All numbers are in [`triage_metrics.json`](naive_bayes_model/model/triage_metrics.json).
+Severity is right when the level (severe, moderate or mild) is right. All numbers are in [`triage_metrics.json`](naive_bayes_model/model/triage_metrics.json).
 
 ## Limits
 
 - **Real patients will be harder.** The data comes from a rule-based simulator, and the test assumes that every answer is correct.
-- **Severe cases can be missed early.** Starting from 1 symptom, the right pathology was missing from the top 3 for 10.5% of severe patients (severity 1 or 2) after 3 questions, and for 0.4% after 10.
+- **Severe cases can be missed early.** Starting from 1 symptom, the right pathology was missing from the top 3 for 10.5% of severe patients after 3 questions, and for 0.4% after 10.
 - **Probabilities are too confident.** With a fever and four "no" answers, the example patient above reaches 97.7% for tuberculosis.
 - **Some antecedents weigh too much.** If DDXPlus never gives an antecedent to a pathology, the model almost rules that pathology out. For example, diabetes nearly rules out a common cold.
 - **The antecedent names in the symptom tree are a draft.** A clinician needs to review them.

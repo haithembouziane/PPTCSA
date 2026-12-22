@@ -18,7 +18,7 @@ from bisect import bisect_right
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from triage import AGE_EDGES, ROOT, TriageModel  # noqa: E402
+from triage import AGE_EDGES, ROOT, SEVERITY_LEVEL, TriageModel  # noqa: E402
 
 DATA, MODEL = ROOT / "data", ROOT / "model"
 
@@ -76,9 +76,10 @@ def train(fmap, severity):
 
 
 def score(rows):
-    """rows: (true pathology, true severity, output)."""
+    """rows: (true pathology, true DDXPlus severity 1-5, output with the 3-level severity)."""
+    rows = [(c, SEVERITY_LEVEL[s], o) for c, s, o in rows]
     n = len(rows)
-    severe = [(c, o) for c, s, o in rows if s <= 2]
+    severe = [(c, o) for c, s, o in rows if s == 1]
     return {"patients": n,
             "pathology": round(sum(o["pathology"] == c for c, _, o in rows) / n, 4),
             "severity": round(sum(o["severity"] == s for _, s, o in rows) / n, 4),
@@ -137,7 +138,7 @@ def main():
                 res[name][f"after_{q}_questions"] = score([(c[2], sev[c[2]], o) for c, o in zip(cases, outs)])
             for x, o, c in zip(xs, outs, cases):
                 if o["next_symptom"]:
-                    k = o["next_symptom"]["key"]
+                    k = o["next_symptom"]
                     x[k] = answer(fmap[k], c[3], k, rng)
         print(name, {q: (v["pathology"], v["severity"]) for q, v in res[name].items()}, file=sys.stderr)
     print("all known", res["all_features_known"], file=sys.stderr)

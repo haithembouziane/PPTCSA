@@ -170,8 +170,9 @@ python3 -m venv /tmp/videnv && /tmp/videnv/bin/pip install pillow imageio-ffmpeg
 A null feature is not used. It does not count as 0.
 `data/feature_map.json` gives the type, the values, the question and the tree name of each key. Keys can be the standardized names or the tree names.
 
-**Output.** `pathology`, `severity` (1 = most severe), `probability`, `next_symptom`, and four `alternatives`.
-`next_symptom` is null when no question is left. See `model/example_input.json` and `model/example_output.json`.
+**Output.** `pathology`, `severity`, `probability`, `next_symptom`, and four `alternatives`.
+`severity` has 3 levels: 1 = severe (DDXPlus 1 or 2), 2 = moderate (3 or 4), 3 = mild (5). Sections 3 to 10 use the DDXPlus scale from 1 to 5.
+`next_symptom` is only the key; `data/feature_map.json` gives its question and values, and `predict_detailed()` returns them too. It is null when no question is left. See `model/example_input.json` and `model/example_output.json`.
 
 ```python
 from triage import TriageModel
@@ -191,8 +192,8 @@ python3 code/triage.py --interactive
 
 | Questions asked | 0 | 3 | 5 | 10 |
 |---|---:|---:|---:|---:|
-| Start: 1 symptom | 33.6% / 44.9% | 80.3% / 86.7% | 90.2% / 93.7% | 98.3% / 98.7% |
-| Start: 5 symptoms | 93.0% / 94.9% | 99.4% / 99.5% | 99.4% / 99.5% | 99.6% / 99.6% |
+| Start: 1 symptom | 33.6% / 56.4% | 80.3% / 90.2% | 90.2% / 95.5% | 98.3% / 99.0% |
+| Start: 5 symptoms | 93.0% / 96.9% | 99.4% / 99.5% | 99.4% / 99.6% | 99.6% / 99.6% |
 
 One question now asks for the whole answer (for example, all pain locations). The first model asked about one value at a time.
 

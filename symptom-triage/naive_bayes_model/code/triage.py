@@ -11,8 +11,9 @@ Input   a map with one entry per feature (data/feature_map.json lists all 225):
         names ("dyspnea {intensity: significant}"). Values can also be V_ codes.
 
 Output  {"pathology", "severity", "probability", "next_symptom", "alternatives"}
-        severity: 1 = most severe ... 5. next_symptom is the feature with the
-        highest information gain over the 5 most likely pathologies.
+        severity: 1 = severe, 2 = moderate, 3 = mild (DDXPlus 1-2, 3-4 and 5).
+        next_symptom: the key with the highest information gain over the 5 most
+        likely pathologies, or null. feature_map.json gives its question and values.
 
 A null feature is not used in the calculation. It does not count as 0.
 
@@ -35,6 +36,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 AGE_EDGES = [1, 5, 15, 30, 45, 60, 75]
 TOP_K = 5
+# DDXPlus severity (1 = most severe ... 5) -> output level: 1 = severe, 2 = moderate, 3 = mild
+SEVERITY_LEVEL = {1: 1, 2: 1, 3: 2, 4: 2, 5: 3}
 
 
 def entropy(ps):
@@ -215,11 +218,19 @@ class TriageModel:
         return out
 
     def predict(self, features, asked=(), alternatives=4):
-        """features: the input map. asked: keys the user answered "I don't know" to (do not ask again)."""
+        """features: the input map. asked: keys the user answered "I don't know" to (do not ask again).
+
+        Returns pathology, severity (1 = severe, 2 = moderate, 3 = mild), probability,
+        next_symptom (a key, or None) and the next pathologies in alternatives."""
+        r = self.predict_detailed(features, asked, alternatives)
+        return {**r, "next_symptom": r["next_symptom"] and r["next_symptom"]["key"]}
+
+    def predict_detailed(self, features, asked=(), alternatives=4):
+        """As predict(), but next_symptom also has its question, type, values and information gain."""
         x = self.clean(features)
         asked = {k if k in self.features else self.by_tree.get(k) for k in asked}
         post = self.posterior(x)
-        rows = [{"pathology": self.classes[i], "severity": self.severity[i], "probability": round(post[i], 4)}
+        rows = [{"pathology": self.classes[i], "severity": SEVERITY_LEVEL[self.severity[i]], "probability": round(post[i], 4)}
                 for i in sorted(self.C, key=lambda i: -post[i])[:alternatives + 1]]
         return {**rows[0], "next_symptom": self.next_symptom(x, post, asked), "alternatives": rows[1:]}
 
@@ -234,7 +245,7 @@ def interactive(m):
     for k in input("> ").split():
         x[k] = 1
     while True:
-        r = m.predict(x, asked)
+        r = m.predict_detailed(x, asked)
         print(f"\n  {r['pathology']}  severity {r['severity']}  probability {r['probability']:.1%}")
         for a in r["alternatives"]:
             print(f"    {a['pathology']}  severity {a['severity']}  {a['probability']:.1%}")
