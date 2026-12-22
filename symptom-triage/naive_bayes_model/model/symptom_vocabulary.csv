@@ -1,0 +1,958 @@
+feature,evidence_code,type,is_antecedent,parent_feature,question_en,value,value_label,train_patients_with_feature
+fievre,E_91,B,False,,Do you have a fever (either felt or measured with a thermometer)?,,,216215
+douleurxx_endroitducorps_@_V_14,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_14,iliac wing(R),0
+douleurxx_endroitducorps_@_V_15,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_15,iliac wing(L),0
+douleurxx_endroitducorps_@_V_16,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_16,groin(R),0
+douleurxx_endroitducorps_@_V_17,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_17,groin(L),0
+douleurxx_endroitducorps_@_V_18,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_18,axilla(R),1
+douleurxx_endroitducorps_@_V_19,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_19,axilla(L),0
+douleurxx_endroitducorps_@_V_20,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_20,tonsil(R),78697
+douleurxx_endroitducorps_@_V_21,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_21,tonsil(L),78654
+douleurxx_endroitducorps_@_V_22,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_22,anus,0
+douleurxx_endroitducorps_@_V_23,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_23,posterior aspect of the ankle(R),19
+douleurxx_endroitducorps_@_V_24,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_24,posterior aspect of the ankle(L),8
+douleurxx_endroitducorps_@_V_25,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_25,back of head,75287
+douleurxx_endroitducorps_@_V_26,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_26,back of the neck,52502
+douleurxx_endroitducorps_@_V_27,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_27,forearm(R),0
+douleurxx_endroitducorps_@_V_28,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_28,forearm(L),0
+douleurxx_endroitducorps_@_V_29,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_29,lower chest,133708
+douleurxx_endroitducorps_@_V_30,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_30,biceps(R),8725
+douleurxx_endroitducorps_@_V_31,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_31,biceps(L),6978
+douleurxx_endroitducorps_@_V_32,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_32,mouth,25274
+douleurxx_endroitducorps_@_V_33,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_33,thyroid cartilage,66927
+douleurxx_endroitducorps_@_V_34,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_34,ankle(R),30918
+douleurxx_endroitducorps_@_V_35,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_35,ankle(L),29167
+douleurxx_endroitducorps_@_V_36,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_36,clitoris,0
+douleurxx_endroitducorps_@_V_37,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_37,coccyx,0
+douleurxx_endroitducorps_@_V_38,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_38,cervical spine,13033
+douleurxx_endroitducorps_@_V_39,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_39,thoracic spine,4247
+douleurxx_endroitducorps_@_V_40,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_40,lumbar spine,0
+douleurxx_endroitducorps_@_V_41,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_41,commissure(R),0
+douleurxx_endroitducorps_@_V_42,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_42,commissure(L),0
+douleurxx_endroitducorps_@_V_43,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_43,lateral side of the foot(R),6684
+douleurxx_endroitducorps_@_V_44,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_44,lateral side of the foot(L),4478
+douleurxx_endroitducorps_@_V_45,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_45,elbow(R),6
+douleurxx_endroitducorps_@_V_46,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_46,elbow(L),1
+douleurxx_endroitducorps_@_V_47,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_47,popliteal fossa(R),617
+douleurxx_endroitducorps_@_V_48,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_48,popliteal fossa(L),285
+douleurxx_endroitducorps_@_V_49,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_49,iliac crest(R),0
+douleurxx_endroitducorps_@_V_50,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_50,iliac crest(L),0
+douleurxx_endroitducorps_@_V_51,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_51,thigh(R),16783
+douleurxx_endroitducorps_@_V_52,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_52,thigh(L),16804
+douleurxx_endroitducorps_@_V_53,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_53,side of the neck(R),27449
+douleurxx_endroitducorps_@_V_54,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_54,side of the neck(L),21148
+douleurxx_endroitducorps_@_V_55,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_55,side of the chest(R),116448
+douleurxx_endroitducorps_@_V_56,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_56,side of the chest(L),105969
+douleurxx_endroitducorps_@_V_57,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_57,lower teeth(R),0
+douleurxx_endroitducorps_@_V_58,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_58,lower teeth(L),0
+douleurxx_endroitducorps_@_V_59,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_59,upper teeth(R),0
+douleurxx_endroitducorps_@_V_60,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_60,upper teeth(L),0
+douleurxx_endroitducorps_@_V_61,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_61,above the tongue,0
+douleurxx_endroitducorps_@_V_62,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_62,top of the head,110212
+douleurxx_endroitducorps_@_V_63,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_63,finger (ring finger)(R),12335
+douleurxx_endroitducorps_@_V_64,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_64,finger (ring finger)(L),11336
+douleurxx_endroitducorps_@_V_65,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_65,finger (little finger)(R),9935
+douleurxx_endroitducorps_@_V_66,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_66,finger (little finger)(L),7782
+douleurxx_endroitducorps_@_V_67,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_67,finger (index)(R),12056
+douleurxx_endroitducorps_@_V_68,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_68,finger (index)(L),12173
+douleurxx_endroitducorps_@_V_69,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_69,finger (middle)(R),12115
+douleurxx_endroitducorps_@_V_70,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_70,finger (middle)(L),12067
+douleurxx_endroitducorps_@_V_72,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_72,dorsal aspect of the foot(R),16843
+douleurxx_endroitducorps_@_V_73,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_73,dorsal aspect of the foot(L),15316
+douleurxx_endroitducorps_@_V_74,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_74,dorsal aspect of the wrist(R),9432
+douleurxx_endroitducorps_@_V_75,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_75,dorsal aspect of the wrist(L),7105
+douleurxx_endroitducorps_@_V_76,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_76,dorsal aspect of the hand(R),0
+douleurxx_endroitducorps_@_V_77,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_77,dorsal aspect of the hand(L),0
+douleurxx_endroitducorps_@_V_78,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_78,palmar side of the forearm(R),0
+douleurxx_endroitducorps_@_V_79,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_79,palmar side of the forearm(L),0
+douleurxx_endroitducorps_@_V_80,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_80,palmar face of the wrist(R),4769
+douleurxx_endroitducorps_@_V_81,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_81,palmar face of the wrist(L),3070
+douleurxx_endroitducorps_@_V_82,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_82,buttock(R),0
+douleurxx_endroitducorps_@_V_83,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_83,buttock(L),0
+douleurxx_endroitducorps_@_V_84,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_84,flank(R),35520
+douleurxx_endroitducorps_@_V_85,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_85,flank(L),43244
+douleurxx_endroitducorps_@_V_87,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_87,iliac fossa(R),40142
+douleurxx_endroitducorps_@_V_88,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_88,iliac fossa(L),39785
+douleurxx_endroitducorps_@_V_89,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_89,forehead,151880
+douleurxx_endroitducorps_@_V_90,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_90,lower gum,0
+douleurxx_endroitducorps_@_V_91,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_91,upper gum,0
+douleurxx_endroitducorps_@_V_92,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_92,knee(R),1831
+douleurxx_endroitducorps_@_V_93,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_93,knee(L),1031
+douleurxx_endroitducorps_@_V_94,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_94,glans,0
+douleurxx_endroitducorps_@_V_95,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_95,labia majora(R),0
+douleurxx_endroitducorps_@_V_96,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_96,labia majora(L),0
+douleurxx_endroitducorps_@_V_97,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_97,big toe(R),0
+douleurxx_endroitducorps_@_V_98,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_98,big toe(L),0
+douleurxx_endroitducorps_@_V_99,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_99,hip(R),14037
+douleurxx_endroitducorps_@_V_100,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_100,hip(L),13932
+douleurxx_endroitducorps_@_V_101,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_101,upper chest,117902
+douleurxx_endroitducorps_@_V_102,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_102,hymen,0
+douleurxx_endroitducorps_@_V_103,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_103,hypochondrium(R),42706
+douleurxx_endroitducorps_@_V_104,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_104,hypochondrium(L),54113
+douleurxx_endroitducorps_@_V_105,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_105,ischio jambier(R),12
+douleurxx_endroitducorps_@_V_106,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_106,ischio jambier(L),21
+douleurxx_endroitducorps_@_V_108,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_108,cheek(R),76534
+douleurxx_endroitducorps_@_V_109,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_109,cheek(L),76584
+douleurxx_endroitducorps_@_V_110,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_110,internal cheek(R),0
+douleurxx_endroitducorps_@_V_111,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_111,internal cheek(L),0
+douleurxx_endroitducorps_@_V_113,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_113,renal fossa(R),0
+douleurxx_endroitducorps_@_V_114,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_114,renal fossa(L),0
+douleurxx_endroitducorps_@_V_115,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_115,uvula,0
+douleurxx_endroitducorps_@_V_116,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_116,bottom lip(R),0
+douleurxx_endroitducorps_@_V_117,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_117,upper lip(R),0
+douleurxx_endroitducorps_@_V_118,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_118,chin,0
+douleurxx_endroitducorps_@_V_119,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_119,calf(R),6292
+douleurxx_endroitducorps_@_V_120,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_120,calf(L),3924
+douleurxx_endroitducorps_@_V_121,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_121,jaw,0
+douleurxx_endroitducorps_@_V_122,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_122,nose,25364
+douleurxx_endroitducorps_@_V_124,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_124,occiput,58249
+douleurxx_endroitducorps_@_V_125,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_125,eye(R),35403
+douleurxx_endroitducorps_@_V_126,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_126,eye(L),27795
+douleurxx_endroitducorps_@_V_127,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_127,scapula(R),21980
+douleurxx_endroitducorps_@_V_128,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_128,scapula(L),21375
+douleurxx_endroitducorps_@_V_129,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_129,ear(R),20689
+douleurxx_endroitducorps_@_V_130,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_130,ear(L),20684
+douleurxx_endroitducorps_@_V_131,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_131,toe (1)(R),961
+douleurxx_endroitducorps_@_V_132,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_132,toe (1)(L),549
+douleurxx_endroitducorps_@_V_133,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_133,toe (2)(R),309
+douleurxx_endroitducorps_@_V_134,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_134,toe (2)(L),175
+douleurxx_endroitducorps_@_V_135,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_135,toe (3)(R),90
+douleurxx_endroitducorps_@_V_136,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_136,toe (3)(L),52
+douleurxx_endroitducorps_@_V_137,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_137,palace,78378
+douleurxx_endroitducorps_@_V_139,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_139,vaginal wall,0
+douleurxx_endroitducorps_@_V_140,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_140,vaginal wall(R),0
+douleurxx_endroitducorps_@_V_141,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_141,vaginal wall(L),0
+douleurxx_endroitducorps_@_V_142,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_142,palm(R),0
+douleurxx_endroitducorps_@_V_143,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_143,palm(L),0
+douleurxx_endroitducorps_@_V_144,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_144,little toe (4)(R),17
+douleurxx_endroitducorps_@_V_145,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_145,little toe (4)(L),15
+douleurxx_endroitducorps_@_V_146,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_146,labia minora(R),0
+douleurxx_endroitducorps_@_V_147,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_147,labia minora(L),0
+douleurxx_endroitducorps_@_V_148,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_148,pharynx,96836
+douleurxx_endroitducorps_@_V_149,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_149,sole(R),12685
+douleurxx_endroitducorps_@_V_150,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_150,sole(L),9654
+douleurxx_endroitducorps_@_V_151,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_151,thumb(R),10
+douleurxx_endroitducorps_@_V_152,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_152,thumb(L),5
+douleurxx_endroitducorps_@_V_153,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_153,pubis,17189
+douleurxx_endroitducorps_@_V_155,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_155,penis,0
+douleurxx_endroitducorps_@_V_158,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_158,scrotum,0
+douleurxx_endroitducorps_@_V_159,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_159,breast(R),116852
+douleurxx_endroitducorps_@_V_160,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_160,breast(L),107048
+douleurxx_endroitducorps_@_V_162,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_162,under the tongue,0
+douleurxx_endroitducorps_@_V_163,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_163,under the jaw,53062
+douleurxx_endroitducorps_@_V_164,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_164,heel(R),1
+douleurxx_endroitducorps_@_V_165,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_165,heel(L),0
+douleurxx_endroitducorps_@_V_166,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_166,temple(R),108869
+douleurxx_endroitducorps_@_V_167,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_167,temple(L),95252
+douleurxx_endroitducorps_@_V_168,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_168,testicle(R),11619
+douleurxx_endroitducorps_@_V_169,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_169,testicle(L),10097
+douleurxx_endroitducorps_@_V_170,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_170,posterior chest wall(R),68841
+douleurxx_endroitducorps_@_V_171,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_171,posterior chest wall(L),64882
+douleurxx_endroitducorps_@_V_172,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_172,tibia(R),1295
+douleurxx_endroitducorps_@_V_173,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_173,tibia(L),793
+douleurxx_endroitducorps_@_V_174,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_174,trachea,11440
+douleurxx_endroitducorps_@_V_175,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_175,trapezius(R),0
+douleurxx_endroitducorps_@_V_176,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_176,trapezius(L),0
+douleurxx_endroitducorps_@_V_177,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_177,triceps(R),397
+douleurxx_endroitducorps_@_V_178,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_178,triceps(L),290
+douleurxx_endroitducorps_@_V_185,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_185,urethra,0
+douleurxx_endroitducorps_@_V_186,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_186,vagina,0
+douleurxx_endroitducorps_@_V_187,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_187,belly,52610
+douleurxx_endroitducorps_@_V_188,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_188,vermilion(R),0
+douleurxx_endroitducorps_@_V_189,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_189,vermilion(L),0
+douleurxx_endroitducorps_@_V_190,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_190,vulval vestibule,0
+douleurxx_endroitducorps_@_V_194,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_194,shoulder(R),16462
+douleurxx_endroitducorps_@_V_195,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_195,shoulder(L),14229
+douleurxx_endroitducorps_@_V_197,E_55,M,False,douleurxx,Do you feel pain somewhere?,V_197,epigastric,113056
+douleurxx,E_53,B,False,,"Do you have pain somewhere, related to your reason for consulting?",,,788079
+douleurxx_irrad_@_V_14,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_14,iliac wing(R),0
+douleurxx_irrad_@_V_15,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_15,iliac wing(L),0
+douleurxx_irrad_@_V_16,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_16,groin(R),0
+douleurxx_irrad_@_V_17,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_17,groin(L),0
+douleurxx_irrad_@_V_18,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_18,axilla(R),0
+douleurxx_irrad_@_V_19,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_19,axilla(L),0
+douleurxx_irrad_@_V_20,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_20,tonsil(R),0
+douleurxx_irrad_@_V_21,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_21,tonsil(L),0
+douleurxx_irrad_@_V_22,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_22,anus,0
+douleurxx_irrad_@_V_23,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_23,posterior aspect of the ankle(R),0
+douleurxx_irrad_@_V_24,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_24,posterior aspect of the ankle(L),0
+douleurxx_irrad_@_V_25,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_25,back of head,23226
+douleurxx_irrad_@_V_26,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_26,back of the neck,0
+douleurxx_irrad_@_V_27,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_27,forearm(R),0
+douleurxx_irrad_@_V_28,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_28,forearm(L),0
+douleurxx_irrad_@_V_29,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_29,lower chest,19233
+douleurxx_irrad_@_V_30,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_30,biceps(R),52786
+douleurxx_irrad_@_V_31,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_31,biceps(L),52669
+douleurxx_irrad_@_V_32,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_32,mouth,0
+douleurxx_irrad_@_V_33,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_33,thyroid cartilage,42875
+douleurxx_irrad_@_V_34,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_34,ankle(R),0
+douleurxx_irrad_@_V_35,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_35,ankle(L),0
+douleurxx_irrad_@_V_36,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_36,clitoris,0
+douleurxx_irrad_@_V_37,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_37,coccyx,0
+douleurxx_irrad_@_V_38,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_38,cervical spine,0
+douleurxx_irrad_@_V_39,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_39,thoracic spine,81983
+douleurxx_irrad_@_V_40,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_40,lumbar spine,0
+douleurxx_irrad_@_V_41,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_41,commissure(R),0
+douleurxx_irrad_@_V_42,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_42,commissure(L),0
+douleurxx_irrad_@_V_43,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_43,lateral side of the foot(R),0
+douleurxx_irrad_@_V_44,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_44,lateral side of the foot(L),0
+douleurxx_irrad_@_V_45,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_45,elbow(R),0
+douleurxx_irrad_@_V_46,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_46,elbow(L),0
+douleurxx_irrad_@_V_47,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_47,popliteal fossa(R),0
+douleurxx_irrad_@_V_48,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_48,popliteal fossa(L),0
+douleurxx_irrad_@_V_49,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_49,iliac crest(R),0
+douleurxx_irrad_@_V_50,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_50,iliac crest(L),0
+douleurxx_irrad_@_V_51,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_51,thigh(R),0
+douleurxx_irrad_@_V_52,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_52,thigh(L),0
+douleurxx_irrad_@_V_53,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_53,side of the neck(R),0
+douleurxx_irrad_@_V_54,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_54,side of the neck(L),0
+douleurxx_irrad_@_V_55,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_55,side of the chest(R),19987
+douleurxx_irrad_@_V_56,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_56,side of the chest(L),20059
+douleurxx_irrad_@_V_57,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_57,lower teeth(R),0
+douleurxx_irrad_@_V_58,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_58,lower teeth(L),0
+douleurxx_irrad_@_V_59,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_59,upper teeth(R),0
+douleurxx_irrad_@_V_60,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_60,upper teeth(L),0
+douleurxx_irrad_@_V_61,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_61,above the tongue,0
+douleurxx_irrad_@_V_62,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_62,top of the head,0
+douleurxx_irrad_@_V_63,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_63,finger (ring finger)(R),0
+douleurxx_irrad_@_V_64,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_64,finger (ring finger)(L),0
+douleurxx_irrad_@_V_65,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_65,finger (little finger)(R),0
+douleurxx_irrad_@_V_66,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_66,finger (little finger)(L),0
+douleurxx_irrad_@_V_67,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_67,finger (index)(R),0
+douleurxx_irrad_@_V_68,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_68,finger (index)(L),0
+douleurxx_irrad_@_V_69,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_69,finger (middle)(R),0
+douleurxx_irrad_@_V_70,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_70,finger (middle)(L),0
+douleurxx_irrad_@_V_72,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_72,dorsal aspect of the foot(R),0
+douleurxx_irrad_@_V_73,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_73,dorsal aspect of the foot(L),0
+douleurxx_irrad_@_V_74,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_74,dorsal aspect of the wrist(R),0
+douleurxx_irrad_@_V_75,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_75,dorsal aspect of the wrist(L),0
+douleurxx_irrad_@_V_76,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_76,dorsal aspect of the hand(R),0
+douleurxx_irrad_@_V_77,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_77,dorsal aspect of the hand(L),0
+douleurxx_irrad_@_V_78,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_78,palmar side of the forearm(R),0
+douleurxx_irrad_@_V_79,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_79,palmar side of the forearm(L),0
+douleurxx_irrad_@_V_80,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_80,palmar face of the wrist(R),0
+douleurxx_irrad_@_V_81,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_81,palmar face of the wrist(L),0
+douleurxx_irrad_@_V_82,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_82,buttock(R),0
+douleurxx_irrad_@_V_83,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_83,buttock(L),0
+douleurxx_irrad_@_V_84,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_84,flank(R),0
+douleurxx_irrad_@_V_85,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_85,flank(L),0
+douleurxx_irrad_@_V_87,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_87,iliac fossa(R),0
+douleurxx_irrad_@_V_88,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_88,iliac fossa(L),0
+douleurxx_irrad_@_V_89,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_89,forehead,23203
+douleurxx_irrad_@_V_90,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_90,lower gum,0
+douleurxx_irrad_@_V_91,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_91,upper gum,0
+douleurxx_irrad_@_V_92,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_92,knee(R),0
+douleurxx_irrad_@_V_93,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_93,knee(L),0
+douleurxx_irrad_@_V_94,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_94,glans,0
+douleurxx_irrad_@_V_95,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_95,labia majora(R),0
+douleurxx_irrad_@_V_96,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_96,labia majora(L),0
+douleurxx_irrad_@_V_97,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_97,big toe(R),0
+douleurxx_irrad_@_V_98,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_98,big toe(L),0
+douleurxx_irrad_@_V_99,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_99,hip(R),0
+douleurxx_irrad_@_V_100,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_100,hip(L),0
+douleurxx_irrad_@_V_101,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_101,upper chest,22238
+douleurxx_irrad_@_V_102,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_102,hymen,0
+douleurxx_irrad_@_V_103,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_103,hypochondrium(R),0
+douleurxx_irrad_@_V_104,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_104,hypochondrium(L),0
+douleurxx_irrad_@_V_105,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_105,ischio jambier(R),0
+douleurxx_irrad_@_V_106,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_106,ischio jambier(L),0
+douleurxx_irrad_@_V_108,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_108,cheek(R),0
+douleurxx_irrad_@_V_109,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_109,cheek(L),0
+douleurxx_irrad_@_V_110,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_110,internal cheek(R),0
+douleurxx_irrad_@_V_111,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_111,internal cheek(L),0
+douleurxx_irrad_@_V_113,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_113,renal fossa(R),0
+douleurxx_irrad_@_V_114,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_114,renal fossa(L),0
+douleurxx_irrad_@_V_115,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_115,uvula,0
+douleurxx_irrad_@_V_116,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_116,bottom lip(R),0
+douleurxx_irrad_@_V_117,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_117,upper lip(R),0
+douleurxx_irrad_@_V_118,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_118,chin,9637
+douleurxx_irrad_@_V_119,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_119,calf(R),0
+douleurxx_irrad_@_V_120,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_120,calf(L),0
+douleurxx_irrad_@_V_121,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_121,jaw,9825
+douleurxx_irrad_@_V_122,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_122,nose,23262
+douleurxx_irrad_@_V_124,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_124,occiput,0
+douleurxx_irrad_@_V_125,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_125,eye(R),0
+douleurxx_irrad_@_V_126,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_126,eye(L),0
+douleurxx_irrad_@_V_127,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_127,scapula(R),39945
+douleurxx_irrad_@_V_128,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_128,scapula(L),38619
+douleurxx_irrad_@_V_129,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_129,ear(R),0
+douleurxx_irrad_@_V_130,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_130,ear(L),0
+douleurxx_irrad_@_V_131,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_131,toe (1)(R),0
+douleurxx_irrad_@_V_132,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_132,toe (1)(L),0
+douleurxx_irrad_@_V_133,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_133,toe (2)(R),0
+douleurxx_irrad_@_V_134,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_134,toe (2)(L),0
+douleurxx_irrad_@_V_135,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_135,toe (3)(R),0
+douleurxx_irrad_@_V_136,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_136,toe (3)(L),0
+douleurxx_irrad_@_V_137,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_137,palace,0
+douleurxx_irrad_@_V_139,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_139,vaginal wall,0
+douleurxx_irrad_@_V_140,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_140,vaginal wall(R),0
+douleurxx_irrad_@_V_141,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_141,vaginal wall(L),0
+douleurxx_irrad_@_V_142,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_142,palm(R),0
+douleurxx_irrad_@_V_143,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_143,palm(L),0
+douleurxx_irrad_@_V_144,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_144,little toe (4)(R),0
+douleurxx_irrad_@_V_145,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_145,little toe (4)(L),0
+douleurxx_irrad_@_V_146,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_146,labia minora(R),0
+douleurxx_irrad_@_V_147,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_147,labia minora(L),0
+douleurxx_irrad_@_V_148,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_148,pharynx,0
+douleurxx_irrad_@_V_149,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_149,sole(R),0
+douleurxx_irrad_@_V_150,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_150,sole(L),0
+douleurxx_irrad_@_V_151,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_151,thumb(R),0
+douleurxx_irrad_@_V_152,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_152,thumb(L),0
+douleurxx_irrad_@_V_153,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_153,pubis,0
+douleurxx_irrad_@_V_155,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_155,penis,0
+douleurxx_irrad_@_V_158,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_158,scrotum,0
+douleurxx_irrad_@_V_159,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_159,breast(R),10251
+douleurxx_irrad_@_V_160,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_160,breast(L),5756
+douleurxx_irrad_@_V_162,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_162,under the tongue,0
+douleurxx_irrad_@_V_163,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_163,under the jaw,22970
+douleurxx_irrad_@_V_164,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_164,heel(R),0
+douleurxx_irrad_@_V_165,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_165,heel(L),0
+douleurxx_irrad_@_V_166,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_166,temple(R),23207
+douleurxx_irrad_@_V_167,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_167,temple(L),23266
+douleurxx_irrad_@_V_168,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_168,testicle(R),0
+douleurxx_irrad_@_V_169,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_169,testicle(L),0
+douleurxx_irrad_@_V_170,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_170,posterior chest wall(R),41134
+douleurxx_irrad_@_V_171,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_171,posterior chest wall(L),37117
+douleurxx_irrad_@_V_172,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_172,tibia(R),0
+douleurxx_irrad_@_V_173,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_173,tibia(L),0
+douleurxx_irrad_@_V_174,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_174,trachea,13319
+douleurxx_irrad_@_V_175,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_175,trapezius(R),0
+douleurxx_irrad_@_V_176,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_176,trapezius(L),0
+douleurxx_irrad_@_V_177,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_177,triceps(R),12856
+douleurxx_irrad_@_V_178,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_178,triceps(L),7853
+douleurxx_irrad_@_V_185,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_185,urethra,0
+douleurxx_irrad_@_V_186,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_186,vagina,0
+douleurxx_irrad_@_V_187,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_187,belly,0
+douleurxx_irrad_@_V_188,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_188,vermilion(R),0
+douleurxx_irrad_@_V_189,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_189,vermilion(L),0
+douleurxx_irrad_@_V_190,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_190,vulval vestibule,0
+douleurxx_irrad_@_V_194,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_194,shoulder(R),52608
+douleurxx_irrad_@_V_195,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_195,shoulder(L),44219
+douleurxx_irrad_@_V_197,E_57,M,False,douleurxx,Does the pain radiate to another location?,V_197,epigastric,0
+douleurxx_carac_@_V_71,E_54,M,False,douleurxx,Characterize your pain:,V_71,heartbreaking,23026
+douleurxx_carac_@_V_112,E_54,M,False,douleurxx,Characterize your pain:,V_112,haunting,49281
+douleurxx_carac_@_V_154,E_54,M,False,douleurxx,Characterize your pain:,V_154,tedious,137494
+douleurxx_carac_@_V_161,E_54,M,False,douleurxx,Characterize your pain:,V_161,sensitive,308543
+douleurxx_carac_@_V_179,E_54,M,False,douleurxx,Characterize your pain:,V_179,a knife stroke,164220
+douleurxx_carac_@_V_180,E_54,M,False,douleurxx,Characterize your pain:,V_180,tugging,98328
+douleurxx_carac_@_V_181,E_54,M,False,douleurxx,Characterize your pain:,V_181,burning,155087
+douleurxx_carac_@_V_182,E_54,M,False,douleurxx,Characterize your pain:,V_182,a cramp,86774
+douleurxx_carac_@_V_183,E_54,M,False,douleurxx,Characterize your pain:,V_183,heavy,147293
+douleurxx_carac_@_V_184,E_54,M,False,douleurxx,Characterize your pain:,V_184,a pulse,25292
+douleurxx_carac_@_V_191,E_54,M,False,douleurxx,Characterize your pain:,V_191,violent,38775
+douleurxx_carac_@_V_192,E_54,M,False,douleurxx,Characterize your pain:,V_192,sharp,222016
+douleurxx_carac_@_V_193,E_54,M,False,douleurxx,Characterize your pain:,V_193,sickening,45396
+douleurxx_carac_@_V_196,E_54,M,False,douleurxx,Characterize your pain:,V_196,scary,25472
+douleurxx_carac_@_V_198,E_54,M,False,douleurxx,Characterize your pain:,V_198,exhausting,109565
+douleurxx_soudain_@_1,E_59,C,False,douleurxx,How fast did the pain appear?,1,1 out of 10,83837
+douleurxx_soudain_@_2,E_59,C,False,douleurxx,How fast did the pain appear?,2,2 out of 10,93641
+douleurxx_soudain_@_3,E_59,C,False,douleurxx,How fast did the pain appear?,3,3 out of 10,104675
+douleurxx_soudain_@_4,E_59,C,False,douleurxx,How fast did the pain appear?,4,4 out of 10,104817
+douleurxx_soudain_@_5,E_59,C,False,douleurxx,How fast did the pain appear?,5,5 out of 10,109446
+douleurxx_soudain_@_6,E_59,C,False,douleurxx,How fast did the pain appear?,6,6 out of 10,64523
+douleurxx_soudain_@_7,E_59,C,False,douleurxx,How fast did the pain appear?,7,7 out of 10,51275
+douleurxx_soudain_@_8,E_59,C,False,douleurxx,How fast did the pain appear?,8,8 out of 10,44579
+douleurxx_soudain_@_9,E_59,C,False,douleurxx,How fast did the pain appear?,9,9 out of 10,32808
+douleurxx_soudain_@_10,E_59,C,False,douleurxx,How fast did the pain appear?,10,10 out of 10,21597
+douleurxx_intens_@_1,E_56,C,False,douleurxx,How intense is the pain?,1,1 out of 10,39300
+douleurxx_intens_@_2,E_56,C,False,douleurxx,How intense is the pain?,2,2 out of 10,74590
+douleurxx_intens_@_3,E_56,C,False,douleurxx,How intense is the pain?,3,3 out of 10,96955
+douleurxx_intens_@_4,E_56,C,False,douleurxx,How intense is the pain?,4,4 out of 10,103260
+douleurxx_intens_@_5,E_56,C,False,douleurxx,How intense is the pain?,5,5 out of 10,109679
+douleurxx_intens_@_6,E_56,C,False,douleurxx,How intense is the pain?,6,6 out of 10,100594
+douleurxx_intens_@_7,E_56,C,False,douleurxx,How intense is the pain?,7,7 out of 10,97599
+douleurxx_intens_@_8,E_56,C,False,douleurxx,How intense is the pain?,8,8 out of 10,87448
+douleurxx_intens_@_9,E_56,C,False,douleurxx,How intense is the pain?,9,9 out of 10,51899
+douleurxx_intens_@_10,E_56,C,False,douleurxx,How intense is the pain?,10,10 out of 10,26755
+douleurxx_precis_@_1,E_58,C,False,douleurxx,How precisely is the pain located?,1,1 out of 10,36660
+douleurxx_precis_@_2,E_58,C,False,douleurxx,How precisely is the pain located?,2,2 out of 10,85243
+douleurxx_precis_@_3,E_58,C,False,douleurxx,How precisely is the pain located?,3,3 out of 10,85167
+douleurxx_precis_@_4,E_58,C,False,douleurxx,How precisely is the pain located?,4,4 out of 10,94178
+douleurxx_precis_@_5,E_58,C,False,douleurxx,How precisely is the pain located?,5,5 out of 10,103427
+douleurxx_precis_@_6,E_58,C,False,douleurxx,How precisely is the pain located?,6,6 out of 10,109805
+douleurxx_precis_@_7,E_58,C,False,douleurxx,How precisely is the pain located?,7,7 out of 10,102411
+douleurxx_precis_@_8,E_58,C,False,douleurxx,How precisely is the pain located?,8,8 out of 10,84208
+douleurxx_precis_@_9,E_58,C,False,douleurxx,How precisely is the pain located?,9,9 out of 10,37366
+douleurxx_precis_@_10,E_58,C,False,douleurxx,How precisely is the pain located?,10,10 out of 10,32952
+pdc,E_159,B,False,,Did you lose consciousness?,,,34996
+lesions_peau_endroitducorps_@_V_14,E_133,M,False,lesions_peau,Where is the affected region located?,V_14,iliac wing(R),0
+lesions_peau_endroitducorps_@_V_15,E_133,M,False,lesions_peau,Where is the affected region located?,V_15,iliac wing(L),0
+lesions_peau_endroitducorps_@_V_16,E_133,M,False,lesions_peau,Where is the affected region located?,V_16,groin(R),0
+lesions_peau_endroitducorps_@_V_17,E_133,M,False,lesions_peau,Where is the affected region located?,V_17,groin(L),0
+lesions_peau_endroitducorps_@_V_18,E_133,M,False,lesions_peau,Where is the affected region located?,V_18,axilla(R),0
+lesions_peau_endroitducorps_@_V_19,E_133,M,False,lesions_peau,Where is the affected region located?,V_19,axilla(L),0
+lesions_peau_endroitducorps_@_V_20,E_133,M,False,lesions_peau,Where is the affected region located?,V_20,tonsil(R),0
+lesions_peau_endroitducorps_@_V_21,E_133,M,False,lesions_peau,Where is the affected region located?,V_21,tonsil(L),0
+lesions_peau_endroitducorps_@_V_22,E_133,M,False,lesions_peau,Where is the affected region located?,V_22,anus,0
+lesions_peau_endroitducorps_@_V_23,E_133,M,False,lesions_peau,Where is the affected region located?,V_23,posterior aspect of the ankle(R),0
+lesions_peau_endroitducorps_@_V_24,E_133,M,False,lesions_peau,Where is the affected region located?,V_24,posterior aspect of the ankle(L),0
+lesions_peau_endroitducorps_@_V_25,E_133,M,False,lesions_peau,Where is the affected region located?,V_25,back of head,0
+lesions_peau_endroitducorps_@_V_26,E_133,M,False,lesions_peau,Where is the affected region located?,V_26,back of the neck,50567
+lesions_peau_endroitducorps_@_V_27,E_133,M,False,lesions_peau,Where is the affected region located?,V_27,forearm(R),28
+lesions_peau_endroitducorps_@_V_28,E_133,M,False,lesions_peau,Where is the affected region located?,V_28,forearm(L),16
+lesions_peau_endroitducorps_@_V_29,E_133,M,False,lesions_peau,Where is the affected region located?,V_29,lower chest,0
+lesions_peau_endroitducorps_@_V_30,E_133,M,False,lesions_peau,Where is the affected region located?,V_30,biceps(R),33067
+lesions_peau_endroitducorps_@_V_31,E_133,M,False,lesions_peau,Where is the affected region located?,V_31,biceps(L),33164
+lesions_peau_endroitducorps_@_V_32,E_133,M,False,lesions_peau,Where is the affected region located?,V_32,mouth,33281
+lesions_peau_endroitducorps_@_V_33,E_133,M,False,lesions_peau,Where is the affected region located?,V_33,thyroid cartilage,33167
+lesions_peau_endroitducorps_@_V_34,E_133,M,False,lesions_peau,Where is the affected region located?,V_34,ankle(R),26729
+lesions_peau_endroitducorps_@_V_35,E_133,M,False,lesions_peau,Where is the affected region located?,V_35,ankle(L),17554
+lesions_peau_endroitducorps_@_V_36,E_133,M,False,lesions_peau,Where is the affected region located?,V_36,clitoris,0
+lesions_peau_endroitducorps_@_V_37,E_133,M,False,lesions_peau,Where is the affected region located?,V_37,coccyx,0
+lesions_peau_endroitducorps_@_V_38,E_133,M,False,lesions_peau,Where is the affected region located?,V_38,cervical spine,17145
+lesions_peau_endroitducorps_@_V_39,E_133,M,False,lesions_peau,Where is the affected region located?,V_39,thoracic spine,12134
+lesions_peau_endroitducorps_@_V_40,E_133,M,False,lesions_peau,Where is the affected region located?,V_40,lumbar spine,9292
+lesions_peau_endroitducorps_@_V_41,E_133,M,False,lesions_peau,Where is the affected region located?,V_41,commissure(R),6735
+lesions_peau_endroitducorps_@_V_42,E_133,M,False,lesions_peau,Where is the affected region located?,V_42,commissure(L),6739
+lesions_peau_endroitducorps_@_V_43,E_133,M,False,lesions_peau,Where is the affected region located?,V_43,lateral side of the foot(R),0
+lesions_peau_endroitducorps_@_V_44,E_133,M,False,lesions_peau,Where is the affected region located?,V_44,lateral side of the foot(L),0
+lesions_peau_endroitducorps_@_V_45,E_133,M,False,lesions_peau,Where is the affected region located?,V_45,elbow(R),0
+lesions_peau_endroitducorps_@_V_46,E_133,M,False,lesions_peau,Where is the affected region located?,V_46,elbow(L),0
+lesions_peau_endroitducorps_@_V_47,E_133,M,False,lesions_peau,Where is the affected region located?,V_47,popliteal fossa(R),0
+lesions_peau_endroitducorps_@_V_48,E_133,M,False,lesions_peau,Where is the affected region located?,V_48,popliteal fossa(L),0
+lesions_peau_endroitducorps_@_V_49,E_133,M,False,lesions_peau,Where is the affected region located?,V_49,iliac crest(R),0
+lesions_peau_endroitducorps_@_V_50,E_133,M,False,lesions_peau,Where is the affected region located?,V_50,iliac crest(L),0
+lesions_peau_endroitducorps_@_V_51,E_133,M,False,lesions_peau,Where is the affected region located?,V_51,thigh(R),1346
+lesions_peau_endroitducorps_@_V_52,E_133,M,False,lesions_peau,Where is the affected region located?,V_52,thigh(L),612
+lesions_peau_endroitducorps_@_V_53,E_133,M,False,lesions_peau,Where is the affected region located?,V_53,side of the neck(R),16170
+lesions_peau_endroitducorps_@_V_54,E_133,M,False,lesions_peau,Where is the affected region located?,V_54,side of the neck(L),15734
+lesions_peau_endroitducorps_@_V_55,E_133,M,False,lesions_peau,Where is the affected region located?,V_55,side of the chest(R),0
+lesions_peau_endroitducorps_@_V_56,E_133,M,False,lesions_peau,Where is the affected region located?,V_56,side of the chest(L),0
+lesions_peau_endroitducorps_@_V_57,E_133,M,False,lesions_peau,Where is the affected region located?,V_57,lower teeth(R),0
+lesions_peau_endroitducorps_@_V_58,E_133,M,False,lesions_peau,Where is the affected region located?,V_58,lower teeth(L),0
+lesions_peau_endroitducorps_@_V_59,E_133,M,False,lesions_peau,Where is the affected region located?,V_59,upper teeth(R),0
+lesions_peau_endroitducorps_@_V_60,E_133,M,False,lesions_peau,Where is the affected region located?,V_60,upper teeth(L),0
+lesions_peau_endroitducorps_@_V_61,E_133,M,False,lesions_peau,Where is the affected region located?,V_61,above the tongue,5
+lesions_peau_endroitducorps_@_V_62,E_133,M,False,lesions_peau,Where is the affected region located?,V_62,top of the head,0
+lesions_peau_endroitducorps_@_V_63,E_133,M,False,lesions_peau,Where is the affected region located?,V_63,finger (ring finger)(R),0
+lesions_peau_endroitducorps_@_V_64,E_133,M,False,lesions_peau,Where is the affected region located?,V_64,finger (ring finger)(L),0
+lesions_peau_endroitducorps_@_V_65,E_133,M,False,lesions_peau,Where is the affected region located?,V_65,finger (little finger)(R),0
+lesions_peau_endroitducorps_@_V_66,E_133,M,False,lesions_peau,Where is the affected region located?,V_66,finger (little finger)(L),0
+lesions_peau_endroitducorps_@_V_67,E_133,M,False,lesions_peau,Where is the affected region located?,V_67,finger (index)(R),0
+lesions_peau_endroitducorps_@_V_68,E_133,M,False,lesions_peau,Where is the affected region located?,V_68,finger (index)(L),0
+lesions_peau_endroitducorps_@_V_69,E_133,M,False,lesions_peau,Where is the affected region located?,V_69,finger (middle)(R),0
+lesions_peau_endroitducorps_@_V_70,E_133,M,False,lesions_peau,Where is the affected region located?,V_70,finger (middle)(L),0
+lesions_peau_endroitducorps_@_V_72,E_133,M,False,lesions_peau,Where is the affected region located?,V_72,dorsal aspect of the foot(R),0
+lesions_peau_endroitducorps_@_V_73,E_133,M,False,lesions_peau,Where is the affected region located?,V_73,dorsal aspect of the foot(L),0
+lesions_peau_endroitducorps_@_V_74,E_133,M,False,lesions_peau,Where is the affected region located?,V_74,dorsal aspect of the wrist(R),0
+lesions_peau_endroitducorps_@_V_75,E_133,M,False,lesions_peau,Where is the affected region located?,V_75,dorsal aspect of the wrist(L),0
+lesions_peau_endroitducorps_@_V_76,E_133,M,False,lesions_peau,Where is the affected region located?,V_76,dorsal aspect of the hand(R),1
+lesions_peau_endroitducorps_@_V_77,E_133,M,False,lesions_peau,Where is the affected region located?,V_77,dorsal aspect of the hand(L),2
+lesions_peau_endroitducorps_@_V_78,E_133,M,False,lesions_peau,Where is the affected region located?,V_78,palmar side of the forearm(R),0
+lesions_peau_endroitducorps_@_V_79,E_133,M,False,lesions_peau,Where is the affected region located?,V_79,palmar side of the forearm(L),0
+lesions_peau_endroitducorps_@_V_80,E_133,M,False,lesions_peau,Where is the affected region located?,V_80,palmar face of the wrist(R),0
+lesions_peau_endroitducorps_@_V_81,E_133,M,False,lesions_peau,Where is the affected region located?,V_81,palmar face of the wrist(L),0
+lesions_peau_endroitducorps_@_V_82,E_133,M,False,lesions_peau,Where is the affected region located?,V_82,buttock(R),6403
+lesions_peau_endroitducorps_@_V_83,E_133,M,False,lesions_peau,Where is the affected region located?,V_83,buttock(L),6225
+lesions_peau_endroitducorps_@_V_84,E_133,M,False,lesions_peau,Where is the affected region located?,V_84,flank(R),6113
+lesions_peau_endroitducorps_@_V_85,E_133,M,False,lesions_peau,Where is the affected region located?,V_85,flank(L),5821
+lesions_peau_endroitducorps_@_V_87,E_133,M,False,lesions_peau,Where is the affected region located?,V_87,iliac fossa(R),14310
+lesions_peau_endroitducorps_@_V_88,E_133,M,False,lesions_peau,Where is the affected region located?,V_88,iliac fossa(L),14155
+lesions_peau_endroitducorps_@_V_89,E_133,M,False,lesions_peau,Where is the affected region located?,V_89,forehead,10502
+lesions_peau_endroitducorps_@_V_90,E_133,M,False,lesions_peau,Where is the affected region located?,V_90,lower gum,22075
+lesions_peau_endroitducorps_@_V_91,E_133,M,False,lesions_peau,Where is the affected region located?,V_91,upper gum,22116
+lesions_peau_endroitducorps_@_V_92,E_133,M,False,lesions_peau,Where is the affected region located?,V_92,knee(R),0
+lesions_peau_endroitducorps_@_V_93,E_133,M,False,lesions_peau,Where is the affected region located?,V_93,knee(L),0
+lesions_peau_endroitducorps_@_V_94,E_133,M,False,lesions_peau,Where is the affected region located?,V_94,glans,0
+lesions_peau_endroitducorps_@_V_95,E_133,M,False,lesions_peau,Where is the affected region located?,V_95,labia majora(R),22212
+lesions_peau_endroitducorps_@_V_96,E_133,M,False,lesions_peau,Where is the affected region located?,V_96,labia majora(L),22089
+lesions_peau_endroitducorps_@_V_97,E_133,M,False,lesions_peau,Where is the affected region located?,V_97,big toe(R),0
+lesions_peau_endroitducorps_@_V_98,E_133,M,False,lesions_peau,Where is the affected region located?,V_98,big toe(L),0
+lesions_peau_endroitducorps_@_V_99,E_133,M,False,lesions_peau,Where is the affected region located?,V_99,hip(R),0
+lesions_peau_endroitducorps_@_V_100,E_133,M,False,lesions_peau,Where is the affected region located?,V_100,hip(L),0
+lesions_peau_endroitducorps_@_V_101,E_133,M,False,lesions_peau,Where is the affected region located?,V_101,upper chest,0
+lesions_peau_endroitducorps_@_V_102,E_133,M,False,lesions_peau,Where is the affected region located?,V_102,hymen,0
+lesions_peau_endroitducorps_@_V_103,E_133,M,False,lesions_peau,Where is the affected region located?,V_103,hypochondrium(R),0
+lesions_peau_endroitducorps_@_V_104,E_133,M,False,lesions_peau,Where is the affected region located?,V_104,hypochondrium(L),0
+lesions_peau_endroitducorps_@_V_105,E_133,M,False,lesions_peau,Where is the affected region located?,V_105,ischio jambier(R),0
+lesions_peau_endroitducorps_@_V_106,E_133,M,False,lesions_peau,Where is the affected region located?,V_106,ischio jambier(L),0
+lesions_peau_endroitducorps_@_V_108,E_133,M,False,lesions_peau,Where is the affected region located?,V_108,cheek(R),7921
+lesions_peau_endroitducorps_@_V_109,E_133,M,False,lesions_peau,Where is the affected region located?,V_109,cheek(L),7864
+lesions_peau_endroitducorps_@_V_110,E_133,M,False,lesions_peau,Where is the affected region located?,V_110,internal cheek(R),21989
+lesions_peau_endroitducorps_@_V_111,E_133,M,False,lesions_peau,Where is the affected region located?,V_111,internal cheek(L),16438
+lesions_peau_endroitducorps_@_V_113,E_133,M,False,lesions_peau,Where is the affected region located?,V_113,renal fossa(R),0
+lesions_peau_endroitducorps_@_V_114,E_133,M,False,lesions_peau,Where is the affected region located?,V_114,renal fossa(L),0
+lesions_peau_endroitducorps_@_V_115,E_133,M,False,lesions_peau,Where is the affected region located?,V_115,uvula,0
+lesions_peau_endroitducorps_@_V_116,E_133,M,False,lesions_peau,Where is the affected region located?,V_116,bottom lip(R),9678
+lesions_peau_endroitducorps_@_V_117,E_133,M,False,lesions_peau,Where is the affected region located?,V_117,upper lip(R),4836
+lesions_peau_endroitducorps_@_V_118,E_133,M,False,lesions_peau,Where is the affected region located?,V_118,chin,0
+lesions_peau_endroitducorps_@_V_119,E_133,M,False,lesions_peau,Where is the affected region located?,V_119,calf(R),0
+lesions_peau_endroitducorps_@_V_120,E_133,M,False,lesions_peau,Where is the affected region located?,V_120,calf(L),0
+lesions_peau_endroitducorps_@_V_121,E_133,M,False,lesions_peau,Where is the affected region located?,V_121,jaw,0
+lesions_peau_endroitducorps_@_V_122,E_133,M,False,lesions_peau,Where is the affected region located?,V_122,nose,7908
+lesions_peau_endroitducorps_@_V_124,E_133,M,False,lesions_peau,Where is the affected region located?,V_124,occiput,0
+lesions_peau_endroitducorps_@_V_125,E_133,M,False,lesions_peau,Where is the affected region located?,V_125,eye(R),0
+lesions_peau_endroitducorps_@_V_126,E_133,M,False,lesions_peau,Where is the affected region located?,V_126,eye(L),0
+lesions_peau_endroitducorps_@_V_127,E_133,M,False,lesions_peau,Where is the affected region located?,V_127,scapula(R),0
+lesions_peau_endroitducorps_@_V_128,E_133,M,False,lesions_peau,Where is the affected region located?,V_128,scapula(L),0
+lesions_peau_endroitducorps_@_V_129,E_133,M,False,lesions_peau,Where is the affected region located?,V_129,ear(R),0
+lesions_peau_endroitducorps_@_V_130,E_133,M,False,lesions_peau,Where is the affected region located?,V_130,ear(L),0
+lesions_peau_endroitducorps_@_V_131,E_133,M,False,lesions_peau,Where is the affected region located?,V_131,toe (1)(R),0
+lesions_peau_endroitducorps_@_V_132,E_133,M,False,lesions_peau,Where is the affected region located?,V_132,toe (1)(L),0
+lesions_peau_endroitducorps_@_V_133,E_133,M,False,lesions_peau,Where is the affected region located?,V_133,toe (2)(R),0
+lesions_peau_endroitducorps_@_V_134,E_133,M,False,lesions_peau,Where is the affected region located?,V_134,toe (2)(L),0
+lesions_peau_endroitducorps_@_V_135,E_133,M,False,lesions_peau,Where is the affected region located?,V_135,toe (3)(R),0
+lesions_peau_endroitducorps_@_V_136,E_133,M,False,lesions_peau,Where is the affected region located?,V_136,toe (3)(L),0
+lesions_peau_endroitducorps_@_V_137,E_133,M,False,lesions_peau,Where is the affected region located?,V_137,palace,2207
+lesions_peau_endroitducorps_@_V_139,E_133,M,False,lesions_peau,Where is the affected region located?,V_139,vaginal wall,0
+lesions_peau_endroitducorps_@_V_140,E_133,M,False,lesions_peau,Where is the affected region located?,V_140,vaginal wall(R),0
+lesions_peau_endroitducorps_@_V_141,E_133,M,False,lesions_peau,Where is the affected region located?,V_141,vaginal wall(L),0
+lesions_peau_endroitducorps_@_V_142,E_133,M,False,lesions_peau,Where is the affected region located?,V_142,palm(R),0
+lesions_peau_endroitducorps_@_V_143,E_133,M,False,lesions_peau,Where is the affected region located?,V_143,palm(L),0
+lesions_peau_endroitducorps_@_V_144,E_133,M,False,lesions_peau,Where is the affected region located?,V_144,little toe (4)(R),0
+lesions_peau_endroitducorps_@_V_145,E_133,M,False,lesions_peau,Where is the affected region located?,V_145,little toe (4)(L),0
+lesions_peau_endroitducorps_@_V_146,E_133,M,False,lesions_peau,Where is the affected region located?,V_146,labia minora(R),336
+lesions_peau_endroitducorps_@_V_147,E_133,M,False,lesions_peau,Where is the affected region located?,V_147,labia minora(L),106
+lesions_peau_endroitducorps_@_V_148,E_133,M,False,lesions_peau,Where is the affected region located?,V_148,pharynx,0
+lesions_peau_endroitducorps_@_V_149,E_133,M,False,lesions_peau,Where is the affected region located?,V_149,sole(R),0
+lesions_peau_endroitducorps_@_V_150,E_133,M,False,lesions_peau,Where is the affected region located?,V_150,sole(L),0
+lesions_peau_endroitducorps_@_V_151,E_133,M,False,lesions_peau,Where is the affected region located?,V_151,thumb(R),0
+lesions_peau_endroitducorps_@_V_152,E_133,M,False,lesions_peau,Where is the affected region located?,V_152,thumb(L),0
+lesions_peau_endroitducorps_@_V_153,E_133,M,False,lesions_peau,Where is the affected region located?,V_153,pubis,0
+lesions_peau_endroitducorps_@_V_155,E_133,M,False,lesions_peau,Where is the affected region located?,V_155,penis,918
+lesions_peau_endroitducorps_@_V_158,E_133,M,False,lesions_peau,Where is the affected region located?,V_158,scrotum,43
+lesions_peau_endroitducorps_@_V_159,E_133,M,False,lesions_peau,Where is the affected region located?,V_159,breast(R),0
+lesions_peau_endroitducorps_@_V_160,E_133,M,False,lesions_peau,Where is the affected region located?,V_160,breast(L),0
+lesions_peau_endroitducorps_@_V_162,E_133,M,False,lesions_peau,Where is the affected region located?,V_162,under the tongue,15
+lesions_peau_endroitducorps_@_V_163,E_133,M,False,lesions_peau,Where is the affected region located?,V_163,under the jaw,0
+lesions_peau_endroitducorps_@_V_164,E_133,M,False,lesions_peau,Where is the affected region located?,V_164,heel(R),0
+lesions_peau_endroitducorps_@_V_165,E_133,M,False,lesions_peau,Where is the affected region located?,V_165,heel(L),0
+lesions_peau_endroitducorps_@_V_166,E_133,M,False,lesions_peau,Where is the affected region located?,V_166,temple(R),0
+lesions_peau_endroitducorps_@_V_167,E_133,M,False,lesions_peau,Where is the affected region located?,V_167,temple(L),0
+lesions_peau_endroitducorps_@_V_168,E_133,M,False,lesions_peau,Where is the affected region located?,V_168,testicle(R),1
+lesions_peau_endroitducorps_@_V_169,E_133,M,False,lesions_peau,Where is the affected region located?,V_169,testicle(L),1
+lesions_peau_endroitducorps_@_V_170,E_133,M,False,lesions_peau,Where is the affected region located?,V_170,posterior chest wall(R),4781
+lesions_peau_endroitducorps_@_V_171,E_133,M,False,lesions_peau,Where is the affected region located?,V_171,posterior chest wall(L),4388
+lesions_peau_endroitducorps_@_V_172,E_133,M,False,lesions_peau,Where is the affected region located?,V_172,tibia(R),0
+lesions_peau_endroitducorps_@_V_173,E_133,M,False,lesions_peau,Where is the affected region located?,V_173,tibia(L),0
+lesions_peau_endroitducorps_@_V_174,E_133,M,False,lesions_peau,Where is the affected region located?,V_174,trachea,0
+lesions_peau_endroitducorps_@_V_175,E_133,M,False,lesions_peau,Where is the affected region located?,V_175,trapezius(R),0
+lesions_peau_endroitducorps_@_V_176,E_133,M,False,lesions_peau,Where is the affected region located?,V_176,trapezius(L),0
+lesions_peau_endroitducorps_@_V_177,E_133,M,False,lesions_peau,Where is the affected region located?,V_177,triceps(R),0
+lesions_peau_endroitducorps_@_V_178,E_133,M,False,lesions_peau,Where is the affected region located?,V_178,triceps(L),0
+lesions_peau_endroitducorps_@_V_185,E_133,M,False,lesions_peau,Where is the affected region located?,V_185,urethra,0
+lesions_peau_endroitducorps_@_V_186,E_133,M,False,lesions_peau,Where is the affected region located?,V_186,vagina,0
+lesions_peau_endroitducorps_@_V_187,E_133,M,False,lesions_peau,Where is the affected region located?,V_187,belly,3981
+lesions_peau_endroitducorps_@_V_188,E_133,M,False,lesions_peau,Where is the affected region located?,V_188,vermilion(R),0
+lesions_peau_endroitducorps_@_V_189,E_133,M,False,lesions_peau,Where is the affected region located?,V_189,vermilion(L),0
+lesions_peau_endroitducorps_@_V_190,E_133,M,False,lesions_peau,Where is the affected region located?,V_190,vulval vestibule,0
+lesions_peau_endroitducorps_@_V_194,E_133,M,False,lesions_peau,Where is the affected region located?,V_194,shoulder(R),6836
+lesions_peau_endroitducorps_@_V_195,E_133,M,False,lesions_peau,Where is the affected region located?,V_195,shoulder(L),6690
+lesions_peau_endroitducorps_@_V_197,E_133,M,False,lesions_peau,Where is the affected region located?,V_197,epigastric,13607
+lesions_peau,E_129,B,False,,"Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",,,167463
+lesions_peau_couleur_@_V_86,E_130,C,False,lesions_peau,What color is the rash?,V_86,dark,0
+lesions_peau_couleur_@_V_107,E_130,C,False,lesions_peau,What color is the rash?,V_107,yellow,13551
+lesions_peau_couleur_@_V_138,E_130,C,False,lesions_peau,What color is the rash?,V_138,pale,47335
+lesions_peau_couleur_@_V_156,E_130,C,False,lesions_peau,What color is the rash?,V_156,pink,95039
+lesions_peau_couleur_@_V_157,E_130,C,False,lesions_peau,What color is the rash?,V_157,red,11538
+lesions_peau_intens_@_1,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,1,1 out of 10,24748
+lesions_peau_intens_@_2,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,2,2 out of 10,28701
+lesions_peau_intens_@_3,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,3,3 out of 10,28926
+lesions_peau_intens_@_4,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,4,4 out of 10,14267
+lesions_peau_intens_@_5,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,5,5 out of 10,14824
+lesions_peau_intens_@_6,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,6,6 out of 10,10386
+lesions_peau_intens_@_7,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,7,7 out of 10,7381
+lesions_peau_intens_@_8,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,8,8 out of 10,4064
+lesions_peau_intens_@_9,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,9,9 out of 10,0
+lesions_peau_intens_@_10,E_134,C,False,lesions_peau,How intense is the pain caused by the rash?,10,10 out of 10,0
+lesions_peau_elevee_@_1,E_132,C,False,lesions_peau,Is the rash swollen?,1,1 out of 10,28328
+lesions_peau_elevee_@_2,E_132,C,False,lesions_peau,Is the rash swollen?,2,2 out of 10,28190
+lesions_peau_elevee_@_3,E_132,C,False,lesions_peau,Is the rash swollen?,3,3 out of 10,27959
+lesions_peau_elevee_@_4,E_132,C,False,lesions_peau,Is the rash swollen?,4,4 out of 10,24739
+lesions_peau_elevee_@_5,E_132,C,False,lesions_peau,Is the rash swollen?,5,5 out of 10,16832
+lesions_peau_elevee_@_6,E_132,C,False,lesions_peau,Is the rash swollen?,6,6 out of 10,12941
+lesions_peau_elevee_@_7,E_132,C,False,lesions_peau,Is the rash swollen?,7,7 out of 10,2863
+lesions_peau_elevee_@_8,E_132,C,False,lesions_peau,Is the rash swollen?,8,8 out of 10,0
+lesions_peau_elevee_@_9,E_132,C,False,lesions_peau,Is the rash swollen?,9,9 out of 10,0
+lesions_peau_elevee_@_10,E_132,C,False,lesions_peau,Is the rash swollen?,10,10 out of 10,0
+lesions_peau_prurit_@_1,E_136,C,False,lesions_peau,How severe is the itching?,1,1 out of 10,13788
+lesions_peau_prurit_@_2,E_136,C,False,lesions_peau,How severe is the itching?,2,2 out of 10,13611
+lesions_peau_prurit_@_3,E_136,C,False,lesions_peau,How severe is the itching?,3,3 out of 10,13713
+lesions_peau_prurit_@_4,E_136,C,False,lesions_peau,How severe is the itching?,4,4 out of 10,10823
+lesions_peau_prurit_@_5,E_136,C,False,lesions_peau,How severe is the itching?,5,5 out of 10,8285
+lesions_peau_prurit_@_6,E_136,C,False,lesions_peau,How severe is the itching?,6,6 out of 10,3764
+lesions_peau_prurit_@_7,E_136,C,False,lesions_peau,How severe is the itching?,7,7 out of 10,10445
+lesions_peau_prurit_@_8,E_136,C,False,lesions_peau,How severe is the itching?,8,8 out of 10,10609
+lesions_peau_prurit_@_9,E_136,C,False,lesions_peau,How severe is the itching?,9,9 out of 10,10628
+lesions_peau_prurit_@_10,E_136,C,False,lesions_peau,How severe is the itching?,10,10 out of 10,10807
+lesions_peau_plusqu1cm_@_V_12,E_135,C,False,lesions_peau,Is the lesion (or are the lesions) larger than 1cm?,V_12,Y,141875
+lesions_peau_desquame_@_V_12,E_131,C,False,lesions_peau,Do your lesions peel off?,V_12,Y,25588
+pale,E_154,B,False,,Is your skin much paler than usual?,,,30445
+palpit,E_155,B,False,,"Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",,,80700
+vo_sg,E_210,B,False,,Have you recently thrown up blood or something resembling coffee beans?,,,18865
+melena,E_140,B,False,,Have you recently had stools that were black (like coal)?,,,38305
+diarrhee,E_51,B,False,,Have you had diarrhea or an increase in stool frequency?,,,60055
+etouff,E_75,B,False,,Do you feel like you are (or were) choking or suffocating?,,,14218
+fatig_mod,E_89,B,False,,Do you constantly feel fatigued or do you have non-restful sleep?,,,90409
+irritable,E_114,B,False,,Are you more irritable or has your mood been very unstable recently?,,,14157
+faible,E_82,B,False,,Do you feel lightheaded and dizzy or do you feel like you are about to faint?,,,91388
+nausee,E_148,B,False,,Are you feeling nauseous or do you feel like vomiting?,,,107968
+friss,E_94,B,False,,Have you had chills or shivers?,,,35377
+ww_respi,E_220,B,False,,Do you have pain that is increased when you breathe in deeply?,,,64014
+perte_appet,E_161,B,False,,Have you recently had a loss of appetite or do you get full more quickly then usually?,,,55769
+rectorragie,E_179,B,False,,Have you noticed light red blood or blood clots in your stool?,,,30410
+perte_poids,E_162,B,False,,Have you had an involuntary weight loss over the last 3 months?,,,52110
+pyrosis,E_173,B,False,,"Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",,,19447
+bw_bending,E_33,B,False,,Do you have pain that improves when you lean forward?,,,10463
+ww_effort,E_218,B,False,,Do you have symptoms that are increased with physical exertion but alleviated with rest?,,,68942
+footnumb,E_93,B,False,,"Do you have numbness, loss of sensation or tingling in the feet?",,,13976
+dyspn,E_66,B,False,,Are you experiencing shortness of breath or difficulty breathing in a significant way?,,,399695
+pertes_vag,E_163,B,False,,Have you had any vaginal discharge?,,,9170
+ballon_abdo,E_30,B,False,,Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?,,,12451
+larmes,E_127,B,False,,Do you feel that your eyes produce excessive tears?,,,12596
+rhino_clair,E_181,B,False,,Do you have nasal congestion or a clear runny nose?,,,202756
+fatig_ext,E_88,B,False,,Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?,,,71436
+convulsion,E_43,B,False,,Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?,,,12163
+paralysie_visage,E_156,B,False,,"Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?",,,12969
+msk_dlr,E_144,B,False,,Do you have diffuse (widespread) muscle pain?,,,92984
+ww_bouger,E_216,B,False,,Do you have pain that is increased with movement?,,,5690
+toux,E_201,B,False,,Do you have a cough?,,,319418
+ww_dd,E_217,B,False,,Are your symptoms worse when lying down and alleviated while sitting up?,,,54347
+ww_bouffe,E_215,B,False,,Do you have symptoms that get worse after eating?,,,19346
+dysp_effort,E_64,B,False,,Do you feel out of breath with minimal physical effort?,,,6685
+gain_poids,E_96,B,False,,Have you gained weight recently?,,,16713
+anxiete_s,E_16,B,True,,Do you feel anxious?,,,29530
+diaph,E_50,B,False,,Have you had significantly increased sweating?,,,129081
+gorge_dlr,E_97,B,False,,Do you have a sore throat?,,,94506
+adp_dlr,E_9,B,False,,Do you have swollen or painful lymph nodes?,,,41535
+etourdissement,E_76,B,False,,Do you feel slightly dizzy or lightheaded?,,,58469
+hta,E_102,B,True,,Are you consulting because you have high blood pressure?,,,6917
+dysphagie,E_65,B,False,,"Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",,,26703
+erytheme_occ,E_74,B,False,,Have you noticed a diffuse (widespread) redness in one or both eyes?,,,11760
+trismus,E_205,B,False,,Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?,,,17156
+dysarthrie,E_63,B,False,,Do you have difficulty articulating words/speaking?,,,13850
+laryngospasme,E_128,B,False,,Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?,,,15456
+sialorhee,E_190,B,False,,Have you noticed that you produce more saliva than usual?,,,14350
+confusion,E_39,B,False,,Have you felt confused or disorientated lately?,,,510
+volume_parole,E_212,B,False,,"Have you noticed that the tone of your voice has become deeper, softer or hoarse?",,,33827
+ulcères_bouche,E_206,B,False,,Do you have painful mouth ulcers or sores?,,,7747
+diplopie,E_52,B,False,,Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?,,,13882
+toux_sev,E_203,B,False,,Do you have intense coughing fits?,,,21748
+claud_mâchoire,E_38,B,False,,Do you have pain or weakness in your jaw?,,,12297
+ptose,E_172,B,False,,Do you have a hard time opening/raising one or both eyelids?,,,29210
+faiblesse_msmi,E_84,B,False,,Do you feel weakness in both arms and/or both legs?,,,28948
+fatigabilité_msk,E_90,B,False,,Do your symptoms of muscle weakness increase with fatigue and/or stress?,,,9199
+vo_violent,E_211,B,False,,Have you vomited several times or have you made several efforts to vomit?,,,12120
+posttus_emesis,E_166,B,False,,Did you vomit after coughing?,,,5922
+insp_siffla,E_112,B,False,,Do you wheeze while inhaling or is your breathing noisy after coughing spells?,,,3501
+rds_sg,E_178,B,False,,Have you noticed any unusual bleeding or bruising related to your consultation today?,,,650
+oedeme_endroitducorps_@_V_14,E_152,M,False,oedeme,Where is the swelling located?,V_14,iliac wing(R),0
+oedeme_endroitducorps_@_V_15,E_152,M,False,oedeme,Where is the swelling located?,V_15,iliac wing(L),0
+oedeme_endroitducorps_@_V_16,E_152,M,False,oedeme,Where is the swelling located?,V_16,groin(R),0
+oedeme_endroitducorps_@_V_17,E_152,M,False,oedeme,Where is the swelling located?,V_17,groin(L),0
+oedeme_endroitducorps_@_V_18,E_152,M,False,oedeme,Where is the swelling located?,V_18,axilla(R),0
+oedeme_endroitducorps_@_V_19,E_152,M,False,oedeme,Where is the swelling located?,V_19,axilla(L),0
+oedeme_endroitducorps_@_V_20,E_152,M,False,oedeme,Where is the swelling located?,V_20,tonsil(R),0
+oedeme_endroitducorps_@_V_21,E_152,M,False,oedeme,Where is the swelling located?,V_21,tonsil(L),0
+oedeme_endroitducorps_@_V_22,E_152,M,False,oedeme,Where is the swelling located?,V_22,anus,0
+oedeme_endroitducorps_@_V_23,E_152,M,False,oedeme,Where is the swelling located?,V_23,posterior aspect of the ankle(R),11701
+oedeme_endroitducorps_@_V_24,E_152,M,False,oedeme,Where is the swelling located?,V_24,posterior aspect of the ankle(L),11651
+oedeme_endroitducorps_@_V_25,E_152,M,False,oedeme,Where is the swelling located?,V_25,back of head,0
+oedeme_endroitducorps_@_V_26,E_152,M,False,oedeme,Where is the swelling located?,V_26,back of the neck,0
+oedeme_endroitducorps_@_V_27,E_152,M,False,oedeme,Where is the swelling located?,V_27,forearm(R),0
+oedeme_endroitducorps_@_V_28,E_152,M,False,oedeme,Where is the swelling located?,V_28,forearm(L),0
+oedeme_endroitducorps_@_V_29,E_152,M,False,oedeme,Where is the swelling located?,V_29,lower chest,0
+oedeme_endroitducorps_@_V_30,E_152,M,False,oedeme,Where is the swelling located?,V_30,biceps(R),0
+oedeme_endroitducorps_@_V_31,E_152,M,False,oedeme,Where is the swelling located?,V_31,biceps(L),0
+oedeme_endroitducorps_@_V_32,E_152,M,False,oedeme,Where is the swelling located?,V_32,mouth,0
+oedeme_endroitducorps_@_V_33,E_152,M,False,oedeme,Where is the swelling located?,V_33,thyroid cartilage,0
+oedeme_endroitducorps_@_V_34,E_152,M,False,oedeme,Where is the swelling located?,V_34,ankle(R),34331
+oedeme_endroitducorps_@_V_35,E_152,M,False,oedeme,Where is the swelling located?,V_35,ankle(L),34366
+oedeme_endroitducorps_@_V_36,E_152,M,False,oedeme,Where is the swelling located?,V_36,clitoris,0
+oedeme_endroitducorps_@_V_37,E_152,M,False,oedeme,Where is the swelling located?,V_37,coccyx,0
+oedeme_endroitducorps_@_V_38,E_152,M,False,oedeme,Where is the swelling located?,V_38,cervical spine,0
+oedeme_endroitducorps_@_V_39,E_152,M,False,oedeme,Where is the swelling located?,V_39,thoracic spine,0
+oedeme_endroitducorps_@_V_40,E_152,M,False,oedeme,Where is the swelling located?,V_40,lumbar spine,0
+oedeme_endroitducorps_@_V_41,E_152,M,False,oedeme,Where is the swelling located?,V_41,commissure(R),0
+oedeme_endroitducorps_@_V_42,E_152,M,False,oedeme,Where is the swelling located?,V_42,commissure(L),0
+oedeme_endroitducorps_@_V_43,E_152,M,False,oedeme,Where is the swelling located?,V_43,lateral side of the foot(R),1758
+oedeme_endroitducorps_@_V_44,E_152,M,False,oedeme,Where is the swelling located?,V_44,lateral side of the foot(L),662
+oedeme_endroitducorps_@_V_45,E_152,M,False,oedeme,Where is the swelling located?,V_45,elbow(R),0
+oedeme_endroitducorps_@_V_46,E_152,M,False,oedeme,Where is the swelling located?,V_46,elbow(L),0
+oedeme_endroitducorps_@_V_47,E_152,M,False,oedeme,Where is the swelling located?,V_47,popliteal fossa(R),0
+oedeme_endroitducorps_@_V_48,E_152,M,False,oedeme,Where is the swelling located?,V_48,popliteal fossa(L),0
+oedeme_endroitducorps_@_V_49,E_152,M,False,oedeme,Where is the swelling located?,V_49,iliac crest(R),0
+oedeme_endroitducorps_@_V_50,E_152,M,False,oedeme,Where is the swelling located?,V_50,iliac crest(L),0
+oedeme_endroitducorps_@_V_51,E_152,M,False,oedeme,Where is the swelling located?,V_51,thigh(R),21631
+oedeme_endroitducorps_@_V_52,E_152,M,False,oedeme,Where is the swelling located?,V_52,thigh(L),21679
+oedeme_endroitducorps_@_V_53,E_152,M,False,oedeme,Where is the swelling located?,V_53,side of the neck(R),0
+oedeme_endroitducorps_@_V_54,E_152,M,False,oedeme,Where is the swelling located?,V_54,side of the neck(L),0
+oedeme_endroitducorps_@_V_55,E_152,M,False,oedeme,Where is the swelling located?,V_55,side of the chest(R),0
+oedeme_endroitducorps_@_V_56,E_152,M,False,oedeme,Where is the swelling located?,V_56,side of the chest(L),0
+oedeme_endroitducorps_@_V_57,E_152,M,False,oedeme,Where is the swelling located?,V_57,lower teeth(R),0
+oedeme_endroitducorps_@_V_58,E_152,M,False,oedeme,Where is the swelling located?,V_58,lower teeth(L),0
+oedeme_endroitducorps_@_V_59,E_152,M,False,oedeme,Where is the swelling located?,V_59,upper teeth(R),0
+oedeme_endroitducorps_@_V_60,E_152,M,False,oedeme,Where is the swelling located?,V_60,upper teeth(L),0
+oedeme_endroitducorps_@_V_61,E_152,M,False,oedeme,Where is the swelling located?,V_61,above the tongue,0
+oedeme_endroitducorps_@_V_62,E_152,M,False,oedeme,Where is the swelling located?,V_62,top of the head,0
+oedeme_endroitducorps_@_V_63,E_152,M,False,oedeme,Where is the swelling located?,V_63,finger (ring finger)(R),0
+oedeme_endroitducorps_@_V_64,E_152,M,False,oedeme,Where is the swelling located?,V_64,finger (ring finger)(L),0
+oedeme_endroitducorps_@_V_65,E_152,M,False,oedeme,Where is the swelling located?,V_65,finger (little finger)(R),0
+oedeme_endroitducorps_@_V_66,E_152,M,False,oedeme,Where is the swelling located?,V_66,finger (little finger)(L),0
+oedeme_endroitducorps_@_V_67,E_152,M,False,oedeme,Where is the swelling located?,V_67,finger (index)(R),0
+oedeme_endroitducorps_@_V_68,E_152,M,False,oedeme,Where is the swelling located?,V_68,finger (index)(L),0
+oedeme_endroitducorps_@_V_69,E_152,M,False,oedeme,Where is the swelling located?,V_69,finger (middle)(R),0
+oedeme_endroitducorps_@_V_70,E_152,M,False,oedeme,Where is the swelling located?,V_70,finger (middle)(L),0
+oedeme_endroitducorps_@_V_72,E_152,M,False,oedeme,Where is the swelling located?,V_72,dorsal aspect of the foot(R),21660
+oedeme_endroitducorps_@_V_73,E_152,M,False,oedeme,Where is the swelling located?,V_73,dorsal aspect of the foot(L),15403
+oedeme_endroitducorps_@_V_74,E_152,M,False,oedeme,Where is the swelling located?,V_74,dorsal aspect of the wrist(R),0
+oedeme_endroitducorps_@_V_75,E_152,M,False,oedeme,Where is the swelling located?,V_75,dorsal aspect of the wrist(L),0
+oedeme_endroitducorps_@_V_76,E_152,M,False,oedeme,Where is the swelling located?,V_76,dorsal aspect of the hand(R),0
+oedeme_endroitducorps_@_V_77,E_152,M,False,oedeme,Where is the swelling located?,V_77,dorsal aspect of the hand(L),0
+oedeme_endroitducorps_@_V_78,E_152,M,False,oedeme,Where is the swelling located?,V_78,palmar side of the forearm(R),0
+oedeme_endroitducorps_@_V_79,E_152,M,False,oedeme,Where is the swelling located?,V_79,palmar side of the forearm(L),0
+oedeme_endroitducorps_@_V_80,E_152,M,False,oedeme,Where is the swelling located?,V_80,palmar face of the wrist(R),0
+oedeme_endroitducorps_@_V_81,E_152,M,False,oedeme,Where is the swelling located?,V_81,palmar face of the wrist(L),0
+oedeme_endroitducorps_@_V_82,E_152,M,False,oedeme,Where is the swelling located?,V_82,buttock(R),0
+oedeme_endroitducorps_@_V_83,E_152,M,False,oedeme,Where is the swelling located?,V_83,buttock(L),0
+oedeme_endroitducorps_@_V_84,E_152,M,False,oedeme,Where is the swelling located?,V_84,flank(R),0
+oedeme_endroitducorps_@_V_85,E_152,M,False,oedeme,Where is the swelling located?,V_85,flank(L),0
+oedeme_endroitducorps_@_V_87,E_152,M,False,oedeme,Where is the swelling located?,V_87,iliac fossa(R),0
+oedeme_endroitducorps_@_V_88,E_152,M,False,oedeme,Where is the swelling located?,V_88,iliac fossa(L),0
+oedeme_endroitducorps_@_V_89,E_152,M,False,oedeme,Where is the swelling located?,V_89,forehead,19885
+oedeme_endroitducorps_@_V_90,E_152,M,False,oedeme,Where is the swelling located?,V_90,lower gum,0
+oedeme_endroitducorps_@_V_91,E_152,M,False,oedeme,Where is the swelling located?,V_91,upper gum,0
+oedeme_endroitducorps_@_V_92,E_152,M,False,oedeme,Where is the swelling located?,V_92,knee(R),0
+oedeme_endroitducorps_@_V_93,E_152,M,False,oedeme,Where is the swelling located?,V_93,knee(L),0
+oedeme_endroitducorps_@_V_94,E_152,M,False,oedeme,Where is the swelling located?,V_94,glans,0
+oedeme_endroitducorps_@_V_95,E_152,M,False,oedeme,Where is the swelling located?,V_95,labia majora(R),0
+oedeme_endroitducorps_@_V_96,E_152,M,False,oedeme,Where is the swelling located?,V_96,labia majora(L),0
+oedeme_endroitducorps_@_V_97,E_152,M,False,oedeme,Where is the swelling located?,V_97,big toe(R),0
+oedeme_endroitducorps_@_V_98,E_152,M,False,oedeme,Where is the swelling located?,V_98,big toe(L),0
+oedeme_endroitducorps_@_V_99,E_152,M,False,oedeme,Where is the swelling located?,V_99,hip(R),0
+oedeme_endroitducorps_@_V_100,E_152,M,False,oedeme,Where is the swelling located?,V_100,hip(L),0
+oedeme_endroitducorps_@_V_101,E_152,M,False,oedeme,Where is the swelling located?,V_101,upper chest,0
+oedeme_endroitducorps_@_V_102,E_152,M,False,oedeme,Where is the swelling located?,V_102,hymen,0
+oedeme_endroitducorps_@_V_103,E_152,M,False,oedeme,Where is the swelling located?,V_103,hypochondrium(R),0
+oedeme_endroitducorps_@_V_104,E_152,M,False,oedeme,Where is the swelling located?,V_104,hypochondrium(L),0
+oedeme_endroitducorps_@_V_105,E_152,M,False,oedeme,Where is the swelling located?,V_105,ischio jambier(R),0
+oedeme_endroitducorps_@_V_106,E_152,M,False,oedeme,Where is the swelling located?,V_106,ischio jambier(L),0
+oedeme_endroitducorps_@_V_108,E_152,M,False,oedeme,Where is the swelling located?,V_108,cheek(R),19868
+oedeme_endroitducorps_@_V_109,E_152,M,False,oedeme,Where is the swelling located?,V_109,cheek(L),19789
+oedeme_endroitducorps_@_V_110,E_152,M,False,oedeme,Where is the swelling located?,V_110,internal cheek(R),0
+oedeme_endroitducorps_@_V_111,E_152,M,False,oedeme,Where is the swelling located?,V_111,internal cheek(L),0
+oedeme_endroitducorps_@_V_113,E_152,M,False,oedeme,Where is the swelling located?,V_113,renal fossa(R),0
+oedeme_endroitducorps_@_V_114,E_152,M,False,oedeme,Where is the swelling located?,V_114,renal fossa(L),0
+oedeme_endroitducorps_@_V_115,E_152,M,False,oedeme,Where is the swelling located?,V_115,uvula,0
+oedeme_endroitducorps_@_V_116,E_152,M,False,oedeme,Where is the swelling located?,V_116,bottom lip(R),0
+oedeme_endroitducorps_@_V_117,E_152,M,False,oedeme,Where is the swelling located?,V_117,upper lip(R),0
+oedeme_endroitducorps_@_V_118,E_152,M,False,oedeme,Where is the swelling located?,V_118,chin,0
+oedeme_endroitducorps_@_V_119,E_152,M,False,oedeme,Where is the swelling located?,V_119,calf(R),24870
+oedeme_endroitducorps_@_V_120,E_152,M,False,oedeme,Where is the swelling located?,V_120,calf(L),24475
+oedeme_endroitducorps_@_V_121,E_152,M,False,oedeme,Where is the swelling located?,V_121,jaw,0
+oedeme_endroitducorps_@_V_122,E_152,M,False,oedeme,Where is the swelling located?,V_122,nose,19876
+oedeme_endroitducorps_@_V_124,E_152,M,False,oedeme,Where is the swelling located?,V_124,occiput,0
+oedeme_endroitducorps_@_V_125,E_152,M,False,oedeme,Where is the swelling located?,V_125,eye(R),0
+oedeme_endroitducorps_@_V_126,E_152,M,False,oedeme,Where is the swelling located?,V_126,eye(L),0
+oedeme_endroitducorps_@_V_127,E_152,M,False,oedeme,Where is the swelling located?,V_127,scapula(R),0
+oedeme_endroitducorps_@_V_128,E_152,M,False,oedeme,Where is the swelling located?,V_128,scapula(L),0
+oedeme_endroitducorps_@_V_129,E_152,M,False,oedeme,Where is the swelling located?,V_129,ear(R),0
+oedeme_endroitducorps_@_V_130,E_152,M,False,oedeme,Where is the swelling located?,V_130,ear(L),0
+oedeme_endroitducorps_@_V_131,E_152,M,False,oedeme,Where is the swelling located?,V_131,toe (1)(R),23
+oedeme_endroitducorps_@_V_132,E_152,M,False,oedeme,Where is the swelling located?,V_132,toe (1)(L),10
+oedeme_endroitducorps_@_V_133,E_152,M,False,oedeme,Where is the swelling located?,V_133,toe (2)(R),3
+oedeme_endroitducorps_@_V_134,E_152,M,False,oedeme,Where is the swelling located?,V_134,toe (2)(L),0
+oedeme_endroitducorps_@_V_135,E_152,M,False,oedeme,Where is the swelling located?,V_135,toe (3)(R),0
+oedeme_endroitducorps_@_V_136,E_152,M,False,oedeme,Where is the swelling located?,V_136,toe (3)(L),0
+oedeme_endroitducorps_@_V_137,E_152,M,False,oedeme,Where is the swelling located?,V_137,palace,0
+oedeme_endroitducorps_@_V_139,E_152,M,False,oedeme,Where is the swelling located?,V_139,vaginal wall,0
+oedeme_endroitducorps_@_V_140,E_152,M,False,oedeme,Where is the swelling located?,V_140,vaginal wall(R),0
+oedeme_endroitducorps_@_V_141,E_152,M,False,oedeme,Where is the swelling located?,V_141,vaginal wall(L),0
+oedeme_endroitducorps_@_V_142,E_152,M,False,oedeme,Where is the swelling located?,V_142,palm(R),0
+oedeme_endroitducorps_@_V_143,E_152,M,False,oedeme,Where is the swelling located?,V_143,palm(L),0
+oedeme_endroitducorps_@_V_144,E_152,M,False,oedeme,Where is the swelling located?,V_144,little toe (4)(R),0
+oedeme_endroitducorps_@_V_145,E_152,M,False,oedeme,Where is the swelling located?,V_145,little toe (4)(L),0
+oedeme_endroitducorps_@_V_146,E_152,M,False,oedeme,Where is the swelling located?,V_146,labia minora(R),0
+oedeme_endroitducorps_@_V_147,E_152,M,False,oedeme,Where is the swelling located?,V_147,labia minora(L),0
+oedeme_endroitducorps_@_V_148,E_152,M,False,oedeme,Where is the swelling located?,V_148,pharynx,0
+oedeme_endroitducorps_@_V_149,E_152,M,False,oedeme,Where is the swelling located?,V_149,sole(R),8551
+oedeme_endroitducorps_@_V_150,E_152,M,False,oedeme,Where is the swelling located?,V_150,sole(L),4111
+oedeme_endroitducorps_@_V_151,E_152,M,False,oedeme,Where is the swelling located?,V_151,thumb(R),0
+oedeme_endroitducorps_@_V_152,E_152,M,False,oedeme,Where is the swelling located?,V_152,thumb(L),0
+oedeme_endroitducorps_@_V_153,E_152,M,False,oedeme,Where is the swelling located?,V_153,pubis,0
+oedeme_endroitducorps_@_V_155,E_152,M,False,oedeme,Where is the swelling located?,V_155,penis,0
+oedeme_endroitducorps_@_V_158,E_152,M,False,oedeme,Where is the swelling located?,V_158,scrotum,0
+oedeme_endroitducorps_@_V_159,E_152,M,False,oedeme,Where is the swelling located?,V_159,breast(R),0
+oedeme_endroitducorps_@_V_160,E_152,M,False,oedeme,Where is the swelling located?,V_160,breast(L),0
+oedeme_endroitducorps_@_V_162,E_152,M,False,oedeme,Where is the swelling located?,V_162,under the tongue,0
+oedeme_endroitducorps_@_V_163,E_152,M,False,oedeme,Where is the swelling located?,V_163,under the jaw,0
+oedeme_endroitducorps_@_V_164,E_152,M,False,oedeme,Where is the swelling located?,V_164,heel(R),0
+oedeme_endroitducorps_@_V_165,E_152,M,False,oedeme,Where is the swelling located?,V_165,heel(L),0
+oedeme_endroitducorps_@_V_166,E_152,M,False,oedeme,Where is the swelling located?,V_166,temple(R),0
+oedeme_endroitducorps_@_V_167,E_152,M,False,oedeme,Where is the swelling located?,V_167,temple(L),0
+oedeme_endroitducorps_@_V_168,E_152,M,False,oedeme,Where is the swelling located?,V_168,testicle(R),0
+oedeme_endroitducorps_@_V_169,E_152,M,False,oedeme,Where is the swelling located?,V_169,testicle(L),0
+oedeme_endroitducorps_@_V_170,E_152,M,False,oedeme,Where is the swelling located?,V_170,posterior chest wall(R),0
+oedeme_endroitducorps_@_V_171,E_152,M,False,oedeme,Where is the swelling located?,V_171,posterior chest wall(L),0
+oedeme_endroitducorps_@_V_172,E_152,M,False,oedeme,Where is the swelling located?,V_172,tibia(R),12781
+oedeme_endroitducorps_@_V_173,E_152,M,False,oedeme,Where is the swelling located?,V_173,tibia(L),11002
+oedeme_endroitducorps_@_V_174,E_152,M,False,oedeme,Where is the swelling located?,V_174,trachea,0
+oedeme_endroitducorps_@_V_175,E_152,M,False,oedeme,Where is the swelling located?,V_175,trapezius(R),0
+oedeme_endroitducorps_@_V_176,E_152,M,False,oedeme,Where is the swelling located?,V_176,trapezius(L),0
+oedeme_endroitducorps_@_V_177,E_152,M,False,oedeme,Where is the swelling located?,V_177,triceps(R),0
+oedeme_endroitducorps_@_V_178,E_152,M,False,oedeme,Where is the swelling located?,V_178,triceps(L),0
+oedeme_endroitducorps_@_V_185,E_152,M,False,oedeme,Where is the swelling located?,V_185,urethra,0
+oedeme_endroitducorps_@_V_186,E_152,M,False,oedeme,Where is the swelling located?,V_186,vagina,0
+oedeme_endroitducorps_@_V_187,E_152,M,False,oedeme,Where is the swelling located?,V_187,belly,0
+oedeme_endroitducorps_@_V_188,E_152,M,False,oedeme,Where is the swelling located?,V_188,vermilion(R),0
+oedeme_endroitducorps_@_V_189,E_152,M,False,oedeme,Where is the swelling located?,V_189,vermilion(L),0
+oedeme_endroitducorps_@_V_190,E_152,M,False,oedeme,Where is the swelling located?,V_190,vulval vestibule,0
+oedeme_endroitducorps_@_V_194,E_152,M,False,oedeme,Where is the swelling located?,V_194,shoulder(R),0
+oedeme_endroitducorps_@_V_195,E_152,M,False,oedeme,Where is the swelling located?,V_195,shoulder(L),0
+oedeme_endroitducorps_@_V_197,E_152,M,False,oedeme,Where is the swelling located?,V_197,epigastric,0
+oedeme,E_151,B,False,,Do you have swelling in one or more areas of your body?,,,99055
+crach_sg,E_45,B,False,,Have you been coughing up blood?,,,100801
+stridor,E_194,B,False,,Have you noticed a high pitched sound when breathing in?,,,43076
+faiblesse faciale,E_83,B,False,,Have you noticed weakness in your facial muscles and/or eyes?,,,15139
+paresthesies_bilat,E_157,B,False,,"Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",,,35987
+rds_paralys_gen,E_176,B,False,,"Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?",,,24445
+contact_allergie,E_42,B,False,,Have you been in contact with or ate something that you have an allergy to?,,,21379
+wheez,E_214,B,False,,Have you noticed a wheezing sound when you exhale?,,,74108
+obstipation,E_150,B,False,,Are you unable to pass stools or gas since your symptoms increased?,,,10755
+boire_ped,E_32,B,False,,Do you have a decrease in appetite?,,,151
+ww_valsalva,E_221,B,False,,"Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",,,12155
+toux_Aboy,E_202,B,False,,Does the person have a whooping cough?,,,2077
+ww_nuit,E_219,B,False,,Are your symptoms more prominent at night?,,,31660
+surg1,E_196,B,True,,Have you had surgery within the last month?,,,38980
+prurit_occ,E_170,B,False,,Do you have severe itching in one or both eyes?,,,19093
+expecto,E_77,B,False,,Do you have a cough that produces colored or more abundant sputum than usual?,,,97982
+angor_accelere,E_13,B,False,,Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?,,,14792
+angor_repos,E_14,B,False,,Do you have chest pain even at rest?,,,19783
+prurit_nasal,E_169,B,False,,Is your nose or the back of your throat itchy?,,,21655
+rds_paresthesie_gen,E_177,B,False,,"Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",,,27007
+rds_deg,E_175,B,False,,"Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",,,41670
+rds_anorexie,E_174,B,False,,Have you been unintentionally losing weight or have you lost your appetite?,,,5172
+ménorr,E_145,B,False,,Do you have very abundant or very long menstruation periods?,,,11035
+flushing,E_92,B,False,,Did your cheeks suddenly turn red?,,,18258
+spasme_trapeze,E_192,B,False,,Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?,,,17157
+selles_pale,E_188,B,False,,Do you have pale stools and dark urine?,,,13661
+pls_irreg,E_164,B,False,,Do you feel your heart is beating very irregularly or in a disorganized pattern?,,,16051
+spasmes_msk,E_193,B,False,,"Do you have annoying muscle spasms in your face, neck or any other part of your body?",,,17292
+protu_langue,E_168,B,False,,Do you have trouble keeping your tongue in your mouth?,,,17178
+regard_dévié,E_180,B,False,,Are you unable to control the direction of your eyes?,,,15439
+dyspn_noct,E_67,B,False,,Do you have bouts of choking or shortness of breath that wake you up at night?,,,14099
+f10.129,E_78,B,True,,Do you drink alcohol excessively or do you have an addiction to alcohol?,,,118289
+naco,E_146,B,True,,Are you taking any new oral anticoagulants ((NOACs)?,,,40464
+psy_depers,E_171,B,False,,Do you feel like you are detached from your own body or your surroundings?,,,17890
+impression_mort,E_111,B,False,,Do you feel like you are dying or were you afraid that you were about do die?,,,19223
+rhino_pur,E_182,B,False,,Do you have greenish or yellowish nasal discharge?,,,24743
+hyponos,E_103,B,False,,Have you lost your sense of smell?,,,27394
+apnee,E_23,B,False,,Do you ever temporarily stop breathing while you’re asleep?,,,144
+i25.1,E_105,B,True,,Have you ever had a heart attack or do you have angina (chest pain)?,,,77281
+i73.9,E_108,B,True,,Do you have a problem with poor circulation?,,,15568
+i10,E_104,B,True,,Do you have high blood pressure or do you take medications to treat high blood pressure?,,,81355
+f17.210,E_79,B,True,,Do you smoke cigarettes?,,,287363
+e78.5,E_71,B,True,,Do you have high cholesterol or do you take medications to treat high cholesterol?,,,42901
+contact,E_41,B,True,,Have you been in contact with a person with similar symptoms in the past 2 weeks?,,,92055
+horm1,E_100,B,True,,Do you currently take hormones?,,,8098
+e10_e11,E_69,B,True,,Do you have diabetes?,,,90316
+preg1,E_167,B,True,,Do you think you are pregnant or are you currently pregnant?,,,26411
+itss_risque,E_115,B,True,,Have you had unprotected sex with more than one partner in the last 6 months?,,,20787
+e66,E_70,B,True,,Are you significantly overweight compared to people of the same height as you?,,,108812
+ains,E_10,B,True,,Are you currently taking or have you recently taken anti-inflammatory drugs (NSAIDs)?,,,15774
+pneumothorax,E_165,B,True,,Have any of your family members ever had a pneumothorax?,,,6745
+Z99.2,E_8,B,True,,Do you currently undergo dialysis?,,,14232
+atcd_cluster,E_25,B,True,,Have any of your family members been diagnosed with cluster headaches?,,,17269
+rx_vasodil,E_184,B,True,,Do you take medication that dilates your blood vessels?,,,15605
+s09.90,E_185,B,True,,Have you ever had a head trauma?,,,17853
+histfammigraine,E_99,B,True,,Have you ever had a migraine or is a member of your family known to have migraines?,,,13563
+i60-i69,E_107,B,True,,Have you ever had a stroke?,,,15093
+z84.89,E_226,B,True,,Are you more likely to develop common allergies than the general population?,,,79709
+drogues_stimul,E_62,B,True,,Do you regularly take stimulant drugs?,,,41963
+dayc,E_49,B,True,,Do you attend or work in a daycare?,,,98263
+g20,E_95,B,True,,Do you have Parkinson’s disease?,,,16795
+trav1_@_V_0,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_0,North Africa,3557
+trav1_@_V_1,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_1,West Africa,5096
+trav1_@_V_2,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_2,South Africa,4610
+trav1_@_V_3,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_3,Central America,2612
+trav1_@_V_4,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_4,North America,50238
+trav1_@_V_5,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_5,South America,2528
+trav1_@_V_6,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_6,Asia,3151
+trav1_@_V_7,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_7,South East Asia,2818
+trav1_@_V_8,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_8,Caraibes,2421
+trav1_@_V_9,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_9,Europe,335
+trav1_@_V_13,E_204,C,True,,Have you traveled out of the country in the last 4 weeks?,V_13,Oceania,0
+cancer_méta,E_37,B,True,,Do you have metastatic cancer?,,,3850
+osteoporose,E_153,B,True,,Are you being treated for osteoporosis?,,,4231
+j45,E_124,B,True,,Do you have asthma or have you ever had to use a bronchodilator in the past?,,,138319
+hernie_hiatale,E_98,B,True,,Do you have a hiatal hernia?,,,17760
+j06.9,E_116,B,True,,Have you had a cold in the last 2 weeks?,,,58569
+crowd,E_48,B,True,,Do you live with 4 or more people?,,,99971
+HIV,E_2,B,True,,Are you infected with the human immunodeficiency virus (HIV)?,,,24145
+z92.25,E_227,B,True,,Are you immunosuppressed?,,,65306
+drogues_IV,E_61,B,True,,Are you currently using intravenous drugs?,,,26643
+crohn_cu,E_47,B,True,,Do you suffer from Crohn’s disease or ulcerative colitis (UC)?,,,12642
+atcd_its,E_27,B,True,,Have you ever had a sexually transmitted infection?,,,20831
+move,E_143,B,True,,"Do you exercise regularly, 4 times per week or more?",,,25085
+smokingpast,E_191,B,True,,Are you a former smoker?,,,24127
+v85.0,E_208,B,True,,"Is your BMI less than 18.5, or are you underweight?",,,65503
+k74,E_126,B,True,,Do you have liver cirrhosis?,,,18570
+sex_vih,E_189,B,True,,Have you had sexual intercourse with an HIV-positive partner in the past 12 months?,,,20864
+Mauv_aliment,E_7,B,True,,Do you have a poor diet?,,,37957
+atcd_anem,E_24,B,True,,Have you ever had a diagnosis of anemia?,,,39373
+atcd_fam_anem,E_26,B,True,,Do you have any family members who have been diagnosed with anemia?,,,36097
+irc,E_113,B,True,,Do you have chronic kidney failure?,,,38079
+perinatality,E_160,B,True,,Were you born prematurely or did you suffer any complication at birth?,,,11719
+atcdfam_mg,E_28,B,True,,Are there any members of your family who have been diagnosed myasthenia gravis?,,,12083
+ap_par,E_20,B,True,,Do you have Rheumatoid Arthritis?,,,12765
+f32,E_80,B,True,,Have you ever been diagnosed with depression?,,,18363
+cont_coq,E_40,B,True,,Have you been in contact with someone who has had pertussis (whoooping cough)?,,,4013
+B34.9,E_0,B,True,,Have you recently had a viral infection?,,,40809
+H6690,E_1,B,True,,Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection?,,,14125
+c00-d48,E_34,B,True,,Do you have an active cancer?,,,18561
+vaccination,E_209,B,True,,Are your vaccinations up to date?,,,57592
+malf_cardiaque,E_139,B,True,,Do you have a known heart defect?,,,14015
+ap_hypert4,E_19,B,True,,Have you been diagnosed with hyperthyroidism?,,,14984
+bode,E_31,B,True,,Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?,,,27469
+ap_valve,E_22,B,True,,Do you have a known issue with one of your heart valves?,,,33666
+drink_energie,E_60,B,True,,Do you consume energy drinks regularly?,,,11241
+cafe,E_35,B,True,,Do you regularly drink coffee or tea?,,,10331
+wakeup,E_213,B,True,,Have you recently taken decongestants or other substances that may have stimulant effects?,,,11249
+allergie_sev,E_12,B,True,,Do you have a known severe food allergy?,,,22300
+cortico,E_44,B,True,,Do you take corticosteroids?,,,26516
+J05.0,E_4,B,True,,Have you or any member of your family ever had croup?,,,2239
+f41.9,E_81,B,True,,Do you suffer from chronic anxiety?,,,18812
+i80,E_109,B,True,,Have you ever had deep vein thrombosis (DVT)?,,,33903
+immob1,E_110,B,True,,Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?,,,16766
+ap_asian,E_17,B,True,,Are you of Asian descent?,,,2136
+ap_fk,E_18,B,True,,Do you have cystic fibrosis?,,,14989
+j17_j18,E_118,B,True,,Have you ever had pneumonia?,,,57137
+j44_j42,E_123,B,True,,Do you have a chronic obstructive pulmonary disease (COPD)?,,,72719
+urban1,E_207,B,True,,Do you live in in a big city?,,,27889
+fam_atopie,E_86,B,True,,"Do you have any close family members who suffer from allergies (any type), hay fever or eczema?",,,18152
+fam_j45,E_87,B,True,,Do you have any family members who have asthma?,,,26740
+menarche_hat,E_141,B,True,,Did you have your first menstrual period before the age of 12?,,,4051
+allait_prol,E_11,B,True,,Have you breastfed one of your children for more than 9 months?,,,1207
+sahs,E_186,B,True,,Have you ever been diagnosed with obstructive sleep apnea (OSA)?,,,16717
+i50,E_106,B,True,,Do you have heart failure?,,,57031
+patho_endo,E_158,B,True,,Were you diagnosed with endocrine disease or a hormone dysfunction?,,,15207
+scombroide,E_187,B,True,,Did you eat dark-fleshed fish (such as tuna) or Swiss cheese before the reaction occurred?,,,18122
+K86.1,E_6,B,True,,Do you have chronic pancreatitis?,,,12091
+k21,E_125,B,True,,Have you ever been diagnosed with gastroesophageal reflux?,,,44446
+ap_pneumothorax,E_21,B,True,,Have you ever had a spontaneous pneumothorax?,,,8593
+z77.22,E_222,B,True,,Are you exposed to secondhand cigarette smoke on a daily basis?,,,70030
+antipsy_récent,E_15,B,True,,Have you started or taken any antipsychotic medication within the last 7 days?,,,18382
+nau_psy_recent,E_147,B,True,,"Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route?",,,18330
+lymphoedème,E_137,B,True,,Have you ever had surgery to remove lymph nodes?,,,20923
+norvasc,E_149,B,True,,Do you take a calcium channel blockers (medication)?,,,16696
+synd_nephro,E_197,B,True,,Do you have a known kidney problem resulting in an inability to retain proteins?,,,18552
+I30,E_3,B,True,,Have you ever had a pericarditis?,,,26276
+atcdpsyfam,E_29,B,True,,Do any members of your immediate family have a psychiatric illness?,,,13865
+z82.49,E_225,B,True,,Do you have close family members who had a cardiovascular disease problem before the age of 50?,,,42003
+ebolacase,E_73,B,True,,"In the last month, have you been in contact with anyone infected with the Ebola virus?",,,652
+m79.7,E_138,B,True,,Do you suffer from fibromyalgia?,,,16598
+hosptisasm,E_101,B,True,,Have you been hospitalized for an asthma attack in the past year?,,,14263
+criseasthm,E_46,B,True,,Have you had 2 or more asthma attacks in the past year?,,,15405
+j32,E_119,B,True,,Have you been diagnosed with chronic sinusitis?,,,14706
+eampoc1,E_72,B,True,,Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?,,,12822
+tagri,E_198,B,True,,Do you work in agriculture?,,,23088
+tmine,E_200,B,True,,Do you work in the mining sector?,,,11182
+tconst,E_199,B,True,,Do you work in construction?,,,9921
+j34.2,E_121,B,True,,Do you have a deviated nasal septum?,,,23436
+j33,E_120,B,True,,Do you have polyps in your nose?,,,31092
+momasthma,E_142,B,True,,Does your mother suffer from asthma?,,,147
+suburb,E_195,B,True,,Do you live in the suburbs?,,,144
+rural,E_183,B,True,,Do you live in a rural area?,,,148
+z80.1,E_224,B,True,,Do you have family members who have had lung cancer?,,,9544
+z80.0,E_223,B,True,,Are there members of your family who have been diagnosed with pancreatic cancer?,,,14116
+J81,E_5,B,True,,Have you ever had fluid in your lungs?,,,15726

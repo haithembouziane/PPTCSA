@@ -1,0 +1,50 @@
+{
+  "k": 5,
+  "binary_only": false,
+  "patients": 134529,
+  "patients_with_fewer_than_k": 2120,
+  "unknown_zero": {
+    "top1": 0.7613,
+    "top3": 0.8734,
+    "top5": 0.9009,
+    "top1_severity_correct": 0.8397
+  },
+  "unknown_skip": {
+    "top1": 0.9291,
+    "top3": 0.997,
+    "top5": 0.9995,
+    "top1_severity_correct": 0.9573
+  },
+  "loop_from_k_unknown_zero": {
+    "patients": 500,
+    "top1_after_q_questions": {
+      "0": 0.75,
+      "1": 0.82,
+      "2": 0.86,
+      "3": 0.87,
+      "4": 0.872,
+      "5": 0.874,
+      "6": 0.878,
+      "7": 0.884,
+      "8": 0.888,
+      "9": 0.896,
+      "10": 0.902
+    }
+  },
+  "loop_from_k_unknown_skip": {
+    "patients": 500,
+    "top1_after_q_questions": {
+      "0": 0.928,
+      "1": 0.968,
+      "2": 0.984,
+      "3": 0.986,
+      "4": 0.988,
+      "5": 0.988,
+      "6": 0.988,
+      "7": 0.988,
+      "8": 0.988,
+      "9": 0.988,
+      "10": 0.988
+    }
+  }
+}

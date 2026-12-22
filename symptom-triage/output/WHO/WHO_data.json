@@ -1,0 +1,1508 @@
+{
+  "schema_version": "2.0",
+  "source_documents": [
+    {
+      "id": "who_iitt_adult",
+      "title": "Interagency Integrated Triage Tool: Age ≥ 12",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/iitt/iitt_adult.pdf",
+      "locator": "Page 1: red criteria, yellow criteria, high-risk vital signs"
+    },
+    {
+      "id": "who_iitt_child",
+      "title": "Interagency Integrated Triage Tool: Age < 12",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/iitt/iitt_pediatric.pdf",
+      "locator": "Page 1: red criteria, yellow criteria, high-risk vital signs"
+    },
+    {
+      "id": "who_iitt_reference",
+      "title": "Interagency Integrated Triage: Reference card",
+      "url": "https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/iitt/iitt_reference-card09165e1c-0df5-472d-ab53-45506191a7bd.pdf",
+      "locator": "Page 1: high-risk trauma, threatened limb, respiratory distress, ingestion/exposure"
+    }
+  ],
+  "age_groups": {
+    "adult_12_plus": {
+      "age_rule": "12 years and older",
+      "red": {
+        "destination": "Move to high-acuity resuscitation area immediately.",
+        "questions": [
+          {
+            "symptoms": [
+              "unresponsiveness"
+            ],
+            "question": "Is the person unresponsive?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "rapid breathing",
+              "slow breathing"
+            ],
+            "question": "Is breathing very fast or very slow?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "speech difficulty",
+              "walking difficulty"
+            ],
+            "question": "Is the person unable to talk or walk unaided?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "sleepiness",
+              "agitation",
+              "respiratory distress"
+            ],
+            "question": "Is the person confused, sleepy, or agitated as a sign of respiratory distress?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "accessory muscle use"
+            ],
+            "question": "Is accessory muscle use visible in the neck, between the ribs, or in the abdomen?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "central cyanosis"
+            ],
+            "question": "Is central cyanosis present?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "capillary refill delay"
+            ],
+            "question": "Is capillary refill longer than 3 seconds?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "weak pulse",
+              "fast pulse"
+            ],
+            "question": "Is the pulse both weak and fast?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "heavy bleeding"
+            ],
+            "question": "Is there heavy bleeding?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "heart rate abnormality"
+            ],
+            "question": "Is heart rate below 50 or above 150 beats per minute?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "active convulsions"
+            ],
+            "question": "Are active convulsions occurring?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "low blood sugar"
+            ],
+            "question": "Is hypoglycaemia present?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "high fall"
+            ],
+            "question": "Was there a fall from twice the person's height?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "penetrating injury"
+            ],
+            "question": "Was there penetrating trauma other than a controlled-bleeding injury distal to the knee or elbow?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "crush injury"
+            ],
+            "question": "Was there a crush injury?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "multiple injuries"
+            ],
+            "question": "Are injuries present in multiple body areas?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "bleeding disorder",
+              "anticoagulant use",
+              "trauma"
+            ],
+            "question": "With trauma, does the person have a bleeding disorder or take anticoagulants?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "high-speed crash"
+            ],
+            "question": "Was there a high-speed motor vehicle crash?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "pedestrian injury",
+              "cyclist injury"
+            ],
+            "question": "Was a pedestrian or cyclist hit by a vehicle?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "vehicle crash death"
+            ],
+            "question": "Did another person in the same vehicle die at the scene?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "unrestrained crash"
+            ],
+            "question": "Was there a motor vehicle crash without a seatbelt?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "vehicle entrapment",
+              "vehicle ejection"
+            ],
+            "question": "Was anyone trapped or thrown from a vehicle, including a motorcycle?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury"
+            ],
+            "question": "Is a partial- or full-thickness burn greater than 15% of body surface area?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury",
+              "inhalation injury"
+            ],
+            "question": "Is there an inhalation injury from a burn?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury"
+            ],
+            "question": "Is a burn circumferential or involving the face or neck?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury"
+            ],
+            "question": "Has any partial- or full-thickness burn occurred in a person older than 70?",
+            "applies_if": {
+              "age_years_gt": 70
+            },
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "limb pulselessness",
+              "limb pain",
+              "limb weakness",
+              "limb numbness",
+              "limb swelling"
+            ],
+            "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "poisoning",
+              "ingestion",
+              "chemical exposure"
+            ],
+            "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "snake bite"
+            ],
+            "question": "Has a snake bite occurred?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "ECG ischaemia"
+            ],
+            "question": "If an ECG has been done, does it show acute ischaemia?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "violent behaviour",
+              "aggressive behaviour"
+            ],
+            "question": "Is the person violent or aggressive?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          }
+        ],
+        "any_two_groups": [
+          {
+            "id": "a_red_any_two_disability",
+            "minimum_yes": 2,
+            "source_ids": [
+              "who_iitt_adult"
+            ],
+            "questions": [
+              {
+                "symptoms": [
+                  "altered mental status"
+                ],
+                "question": "Is there altered mental status?",
+                "source_ids": [
+                  "who_iitt_adult"
+                ]
+              },
+              {
+                "symptoms": [
+                  "stiff neck"
+                ],
+                "question": "Is there a stiff neck?",
+                "source_ids": [
+                  "who_iitt_adult"
+                ]
+              },
+              {
+                "symptoms": [
+                  "hypothermia"
+                ],
+                "question": "Is there hypothermia or fever?",
+                "source_ids": [
+                  "who_iitt_adult"
+                ]
+              }
+            ]
+          }
+        ],
+        "pregnancy_questions": [
+          {
+            "symptoms": [
+              "heavy bleeding"
+            ],
+            "question": "During pregnancy, is there heavy bleeding?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "altered mental status"
+            ],
+            "question": "During pregnancy, are there seizures or altered mental status?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "visual changes"
+            ],
+            "question": "During pregnancy, are there visual changes?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "high blood pressure"
+            ],
+            "question": "During pregnancy, is systolic blood pressure at least 160 or diastolic blood pressure at least 110 mmHg?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "active labour"
+            ],
+            "question": "During pregnancy, is there active labour?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "pregnancy trauma"
+            ],
+            "question": "During pregnancy, has trauma occurred?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          }
+        ]
+      },
+      "yellow": {
+        "destination": "Move to clinical treatment area.",
+        "questions": [
+          {
+            "symptoms": [
+              "mouth swelling",
+              "throat swelling",
+              "neck swelling",
+              "mouth mass",
+              "throat mass",
+              "neck mass"
+            ],
+            "question": "Is there swelling or a mass of the mouth, throat, or neck?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "vomiting"
+            ],
+            "question": "Does the person vomit everything or have ongoing diarrhoea?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "feeding difficulty",
+              "drinking difficulty"
+            ],
+            "question": "Is the person unable to feed or drink?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "ongoing bleeding"
+            ],
+            "question": "Is there ongoing bleeding that is not heavy bleeding?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "altered mental status"
+            ],
+            "question": "Is there altered mental status or agitation without a red criterion?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "acute general weakness"
+            ],
+            "question": "Is there acute general weakness?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "focal neurological deficit"
+            ],
+            "question": "Is there an acute focal neurological complaint?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "visual disturbance"
+            ],
+            "question": "Is there an acute visual disturbance?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "severe pain"
+            ],
+            "question": "Is there severe pain without a red criterion?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "rash"
+            ],
+            "question": "Is there a new rash worsening over hours or peeling, without a red criterion?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "limb deformity"
+            ],
+            "question": "Is there a visible acute limb deformity?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "open fracture"
+            ],
+            "question": "Is there an open fracture?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "dislocation"
+            ],
+            "question": "Is dislocation suspected?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "trauma",
+              "burn injury"
+            ],
+            "question": "Is there other trauma or a burn without a red criterion?",
+            "source_ids": [
+              "who_iitt_adult",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "urgent surgery"
+            ],
+            "question": "Is there a known diagnosis requiring urgent surgical intervention?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "sexual assault"
+            ],
+            "question": "Has sexual assault occurred?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "scrotal pain",
+              "priapism"
+            ],
+            "question": "Is there acute testicular or scrotal pain, or priapism?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "difficulty passing urine"
+            ],
+            "question": "Is the person unable to pass urine?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "animal bite",
+              "needlestick exposure"
+            ],
+            "question": "Has there been exposure requiring time-sensitive prophylaxis, such as an animal bite or needlestick?",
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "pregnancy complications"
+            ],
+            "question": "During pregnancy, has the person been referred for complications?",
+            "applies_if": {
+              "pregnancy": "yes"
+            },
+            "source_ids": [
+              "who_iitt_adult"
+            ]
+          }
+        ]
+      },
+      "high_risk_vitals": [
+        {
+          "symptoms": [
+            "high heart rate",
+            "low heart rate"
+          ],
+          "question": "Is heart rate below 60 or above 130 beats per minute?",
+          "source_ids": [
+            "who_iitt_adult"
+          ]
+        },
+        {
+          "symptoms": [
+            "high respiratory rate",
+            "low respiratory rate"
+          ],
+          "question": "Is respiratory rate below 10 or above 30 breaths per minute?",
+          "source_ids": [
+            "who_iitt_adult"
+          ]
+        },
+        {
+          "symptoms": [
+            "high temperature",
+            "low temperature"
+          ],
+          "question": "Is temperature below 36°C or above 39°C?",
+          "source_ids": [
+            "who_iitt_adult"
+          ]
+        },
+        {
+          "symptoms": [
+            "low oxygen saturation"
+          ],
+          "question": "Is SpO₂ below 92%?",
+          "source_ids": [
+            "who_iitt_adult"
+          ]
+        },
+        {
+          "symptoms": [
+            "reduced alertness"
+          ],
+          "question": "Is AVPU anything other than A (Alert)?",
+          "source_ids": [
+            "who_iitt_adult"
+          ]
+        },
+        {
+          "symptoms": [
+            "clinical concern"
+          ],
+          "question": "Does the supervising clinician have other clinical concern requiring up-triage or immediate review?",
+          "source_ids": [
+            "who_iitt_adult"
+          ]
+        }
+      ]
+    },
+    "child_under_12": {
+      "age_rule": "Younger than 12 years",
+      "red": {
+        "destination": "Move to high-acuity resuscitation area immediately.",
+        "questions": [
+          {
+            "symptoms": [
+              "unresponsiveness"
+            ],
+            "question": "Is the child unresponsive?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "rapid breathing",
+              "slow breathing"
+            ],
+            "question": "Is breathing very fast?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "speech difficulty",
+              "eating difficulty",
+              "breastfeeding difficulty"
+            ],
+            "question": "Is the child unable to talk, eat, or breastfeed?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "nasal flaring",
+              "grunting"
+            ],
+            "question": "Is nasal flaring or grunting present?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "accessory muscle use",
+              "head nodding",
+              "chest indrawing"
+            ],
+            "question": "Is accessory muscle use visible, such as head nodding or chest indrawing?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "central cyanosis"
+            ],
+            "question": "Is central cyanosis present?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "capillary refill delay"
+            ],
+            "question": "Is capillary refill longer than 3 seconds?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "weak pulse",
+              "fast pulse"
+            ],
+            "question": "Is the pulse both weak and fast?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "heavy bleeding"
+            ],
+            "question": "Is there heavy bleeding?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "cold extremities"
+            ],
+            "question": "Are the child's extremities cold?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "active convulsions"
+            ],
+            "question": "Are active convulsions occurring?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "altered mental status",
+              "stiff neck",
+              "hypothermia"
+            ],
+            "question": "Is there altered mental status (confused, restless, continuously irritable, or lethargic) together with a stiff neck, hypothermia, or fever?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "low blood sugar"
+            ],
+            "question": "Is hypoglycaemia known?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "newborn"
+            ],
+            "question": "Is the infant younger than 8 days?",
+            "automatic_age_case": "under_8_days",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "high temperature",
+              "low temperature"
+            ],
+            "question": "For an infant younger than 2 months, is temperature below 36°C or above 39°C?",
+            "applies_if": {
+              "age_case": "under_2_months"
+            },
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "high fall"
+            ],
+            "question": "Was there a fall from twice the child's height?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "penetrating injury"
+            ],
+            "question": "Was there penetrating trauma other than a controlled-bleeding injury distal to the knee or elbow?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "crush injury"
+            ],
+            "question": "Was there a crush injury?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "multiple injuries"
+            ],
+            "question": "Are injuries present in multiple body areas?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "bleeding disorder",
+              "anticoagulant use",
+              "trauma"
+            ],
+            "question": "With trauma, does the child have a bleeding disorder or take anticoagulants?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "high-speed crash"
+            ],
+            "question": "Was there a high-speed motor vehicle crash?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "pedestrian injury",
+              "cyclist injury"
+            ],
+            "question": "Was a pedestrian or cyclist hit by a vehicle?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "vehicle crash death"
+            ],
+            "question": "Did another person in the same vehicle die at the scene?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "unrestrained crash"
+            ],
+            "question": "Was there a motor vehicle crash without a seatbelt?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "vehicle entrapment",
+              "vehicle ejection"
+            ],
+            "question": "Was anyone trapped or thrown from a vehicle, including a motorcycle?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury"
+            ],
+            "question": "Is a partial- or full-thickness burn greater than 15% of body surface area?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury",
+              "inhalation injury"
+            ],
+            "question": "Is there an inhalation injury from a burn?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury"
+            ],
+            "question": "Is a burn circumferential or involving the face or neck?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "burn injury"
+            ],
+            "question": "For a child younger than 2 years, has any partial- or full-thickness burn occurred?",
+            "applies_if": {
+              "age_case": "under_2_years"
+            },
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "limb pulselessness",
+              "limb pain",
+              "limb weakness",
+              "limb numbness",
+              "limb swelling"
+            ],
+            "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "poisoning",
+              "ingestion",
+              "chemical exposure"
+            ],
+            "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "scrotal pain",
+              "priapism"
+            ],
+            "question": "Is there acute testicular or scrotal pain, or priapism?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "snake bite"
+            ],
+            "question": "Has a snake bite occurred?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          }
+        ],
+        "any_two_groups": [
+          {
+            "id": "c_red_any_two_dehydration",
+            "minimum_yes": 2,
+            "source_ids": [
+              "who_iitt_child"
+            ],
+            "questions": [
+              {
+                "symptoms": [
+                  "altered mental status"
+                ],
+                "question": "Is there lethargy?",
+                "source_ids": [
+                  "who_iitt_child"
+                ]
+              },
+              {
+                "symptoms": [
+                  "sunken eyes"
+                ],
+                "question": "Are the eyes sunken?",
+                "source_ids": [
+                  "who_iitt_child"
+                ]
+              },
+              {
+                "symptoms": [
+                  "slow skin pinch"
+                ],
+                "question": "Is the skin pinch very slow?",
+                "source_ids": [
+                  "who_iitt_child"
+                ]
+              },
+              {
+                "symptoms": [
+                  "feeding difficulty",
+                  "drinking difficulty"
+                ],
+                "question": "Does the child drink poorly?",
+                "source_ids": [
+                  "who_iitt_child"
+                ]
+              }
+            ]
+          }
+        ],
+        "pregnancy_questions": [
+          {
+            "symptoms": [
+              "heavy bleeding"
+            ],
+            "question": "During pregnancy, is there heavy bleeding?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "altered mental status"
+            ],
+            "question": "During pregnancy, are there seizures or altered mental status?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "visual changes"
+            ],
+            "question": "During pregnancy, are there visual changes?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "high blood pressure"
+            ],
+            "question": "During pregnancy, is systolic blood pressure at least 160 or diastolic blood pressure at least 110 mmHg?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "active labour"
+            ],
+            "question": "During pregnancy, is there active labour?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          },
+          {
+            "symptoms": [
+              "pregnancy trauma"
+            ],
+            "question": "During pregnancy, has trauma occurred?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          }
+        ]
+      },
+      "yellow": {
+        "destination": "Move to clinical treatment area.",
+        "automatic_cases": [
+          {
+            "symptoms": [
+              "young infant"
+            ],
+            "question": "Is the infant aged from 8 days to 6 months?",
+            "age_case": "8_days_to_6_months",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "pregnancy"
+            ],
+            "question": "Is the person pregnant with no red pregnancy criterion?",
+            "condition": "pregnant_no_red",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_adult"
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "symptoms": [
+              "mouth swelling",
+              "throat swelling",
+              "neck swelling",
+              "mouth mass",
+              "throat mass",
+              "neck mass"
+            ],
+            "question": "Is there swelling or a mass of the mouth, throat, or neck?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "feeding difficulty",
+              "drinking difficulty"
+            ],
+            "question": "Is the child unable to feed or drink?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "vomiting"
+            ],
+            "question": "Does the child vomit everything?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "dehydration"
+            ],
+            "question": "Is there dehydration?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "altered mental status"
+            ],
+            "question": "Is the child restless, continuously irritable, or lethargic?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "severe pain"
+            ],
+            "question": "Is there severe pain?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "malnutrition"
+            ],
+            "question": "Is there visible severe wasting or oedema of both feet?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "trauma",
+              "burn injury"
+            ],
+            "question": "Is there trauma or a burn without a red criterion?",
+            "source_ids": [
+              "who_iitt_child",
+              "who_iitt_reference"
+            ]
+          },
+          {
+            "symptoms": [
+              "sexual assault"
+            ],
+            "question": "Has sexual assault occurred?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "urgent surgery"
+            ],
+            "question": "Is there a known diagnosis requiring urgent surgical intervention?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "rash"
+            ],
+            "question": "Is there a new rash worsening over hours or peeling, without a red criterion?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          },
+          {
+            "symptoms": [
+              "animal bite"
+            ],
+            "question": "Has there been exposure requiring time-sensitive prophylaxis, such as an animal bite?",
+            "source_ids": [
+              "who_iitt_child"
+            ]
+          }
+        ]
+      },
+      "high_risk_vitals": [
+        {
+          "symptoms": [
+            "high temperature",
+            "low temperature"
+          ],
+          "question": "Is temperature below 36°C or above 39°C?",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low oxygen saturation"
+          ],
+          "question": "Is SpO₂ below 92%?",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "reduced alertness"
+          ],
+          "question": "Is AVPU anything other than A (Alert)?",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "high respiratory rate"
+          ],
+          "question": "Is respiratory rate in the WHO High range for age under 1 year? Table value: 50 breaths/min.",
+          "threshold": 50,
+          "unit": "breaths/min",
+          "table_range": "High",
+          "age_band": "under_1",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low respiratory rate"
+          ],
+          "question": "Is respiratory rate in the WHO Low range for age under 1 year? Table value: 25 breaths/min.",
+          "threshold": 25,
+          "unit": "breaths/min",
+          "table_range": "Low",
+          "age_band": "under_1",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "high respiratory rate"
+          ],
+          "question": "Is respiratory rate in the WHO High range for age 1–4 years? Table value: 40 breaths/min.",
+          "threshold": 40,
+          "unit": "breaths/min",
+          "table_range": "High",
+          "age_band": "1_to_4",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low respiratory rate"
+          ],
+          "question": "Is respiratory rate in the WHO Low range for age 1–4 years? Table value: 20 breaths/min.",
+          "threshold": 20,
+          "unit": "breaths/min",
+          "table_range": "Low",
+          "age_band": "1_to_4",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "high respiratory rate"
+          ],
+          "question": "Is respiratory rate in the WHO High range for age 5 to under 12 years? Table value: 30 breaths/min.",
+          "threshold": 30,
+          "unit": "breaths/min",
+          "table_range": "High",
+          "age_band": "5_to_11",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low respiratory rate"
+          ],
+          "question": "Is respiratory rate in the WHO Low range for age 5 to under 12 years? Table value: 10 breaths/min.",
+          "threshold": 10,
+          "unit": "breaths/min",
+          "table_range": "Low",
+          "age_band": "5_to_11",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "high heart rate"
+          ],
+          "question": "Is heart rate in the WHO High range for age under 1 year? Table value: 180 beats/min.",
+          "threshold": 180,
+          "unit": "beats/min",
+          "table_range": "High",
+          "age_band": "under_1",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low heart rate"
+          ],
+          "question": "Is heart rate below 90 beats/min for age under 1 year?",
+          "threshold": 90,
+          "unit": "beats/min",
+          "operator": "less_than",
+          "age_band": "under_1",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "high heart rate"
+          ],
+          "question": "Is heart rate in the WHO High range for age 1–4 years? Table value: 160 beats/min.",
+          "threshold": 160,
+          "unit": "beats/min",
+          "table_range": "High",
+          "age_band": "1_to_4",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low heart rate"
+          ],
+          "question": "Is heart rate below 80 beats/min for age 1–4 years?",
+          "threshold": 80,
+          "unit": "beats/min",
+          "operator": "less_than",
+          "age_band": "1_to_4",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "high heart rate"
+          ],
+          "question": "Is heart rate in the WHO High range for age 5 to under 12 years? Table value: 140 beats/min.",
+          "threshold": 140,
+          "unit": "beats/min",
+          "table_range": "High",
+          "age_band": "5_to_11",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "low heart rate"
+          ],
+          "question": "Is heart rate below 70 beats/min for age 5 to under 12 years?",
+          "threshold": 70,
+          "unit": "beats/min",
+          "operator": "less_than",
+          "age_band": "5_to_11",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        },
+        {
+          "symptoms": [
+            "clinical concern"
+          ],
+          "question": "Does the supervising clinician have other clinical concern requiring up-triage or immediate review?",
+          "source_ids": [
+            "who_iitt_child"
+          ]
+        }
+      ]
+    }
+  }
+}

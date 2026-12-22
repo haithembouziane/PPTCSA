@@ -1,0 +1,120 @@
+{
+ "all_features_known": {
+  "patients": 3000,
+  "pathology": 0.9967,
+  "severity": 0.9967,
+  "called_less_severe": 0.0033,
+  "severe_pathology_not_in_top3": 0.0
+ },
+ "start_1_symptom": {
+  "after_0_questions": {
+   "patients": 3000,
+   "pathology": 0.3357,
+   "severity": 0.449,
+   "called_less_severe": 0.4777,
+   "severe_pathology_not_in_top3": 0.4858
+  },
+  "after_1_questions": {
+   "patients": 3000,
+   "pathology": 0.516,
+   "severity": 0.6353,
+   "called_less_severe": 0.2943,
+   "severe_pathology_not_in_top3": 0.2022
+  },
+  "after_3_questions": {
+   "patients": 3000,
+   "pathology": 0.8033,
+   "severity": 0.8673,
+   "called_less_severe": 0.0893,
+   "severe_pathology_not_in_top3": 0.1048
+  },
+  "after_5_questions": {
+   "patients": 3000,
+   "pathology": 0.9023,
+   "severity": 0.9367,
+   "called_less_severe": 0.038,
+   "severe_pathology_not_in_top3": 0.0617
+  },
+  "after_10_questions": {
+   "patients": 3000,
+   "pathology": 0.983,
+   "severity": 0.9867,
+   "called_less_severe": 0.007,
+   "severe_pathology_not_in_top3": 0.0037
+  }
+ },
+ "start_5_symptoms": {
+  "after_0_questions": {
+   "patients": 3000,
+   "pathology": 0.9297,
+   "severity": 0.949,
+   "called_less_severe": 0.0313,
+   "severe_pathology_not_in_top3": 0.0
+  },
+  "after_1_questions": {
+   "patients": 3000,
+   "pathology": 0.978,
+   "severity": 0.987,
+   "called_less_severe": 0.0103,
+   "severe_pathology_not_in_top3": 0.0
+  },
+  "after_3_questions": {
+   "patients": 3000,
+   "pathology": 0.9937,
+   "severity": 0.9947,
+   "called_less_severe": 0.005,
+   "severe_pathology_not_in_top3": 0.0
+  },
+  "after_5_questions": {
+   "patients": 3000,
+   "pathology": 0.9943,
+   "severity": 0.9947,
+   "called_less_severe": 0.004,
+   "severe_pathology_not_in_top3": 0.0
+  },
+  "after_10_questions": {
+   "patients": 3000,
+   "pathology": 0.996,
+   "severity": 0.9963,
+   "called_less_severe": 0.0037,
+   "severe_pathology_not_in_top3": 0.0
+  }
+ },
+ "start_1_symptom_user_names_one_location": {
+  "after_0_questions": {
+   "patients": 3000,
+   "pathology": 0.3357,
+   "severity": 0.449,
+   "called_less_severe": 0.4777,
+   "severe_pathology_not_in_top3": 0.4858
+  },
+  "after_1_questions": {
+   "patients": 3000,
+   "pathology": 0.4703,
+   "severity": 0.5943,
+   "called_less_severe": 0.318,
+   "severe_pathology_not_in_top3": 0.254
+  },
+  "after_3_questions": {
+   "patients": 3000,
+   "pathology": 0.7603,
+   "severity": 0.835,
+   "called_less_severe": 0.1083,
+   "severe_pathology_not_in_top3": 0.1319
+  },
+  "after_5_questions": {
+   "patients": 3000,
+   "pathology": 0.881,
+   "severity": 0.9223,
+   "called_less_severe": 0.0467,
+   "severe_pathology_not_in_top3": 0.0678
+  },
+  "after_10_questions": {
+   "patients": 3000,
+   "pathology": 0.9807,
+   "severity": 0.985,
+   "called_less_severe": 0.0077,
+   "severe_pathology_not_in_top3": 0.0037
+  }
+ }
+}

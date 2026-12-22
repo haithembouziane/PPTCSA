@@ -1,0 +1,51 @@
+{
+  "pathology": "Pneumonia",
+  "severity": 3,
+  "probability": 0.9996,
+  "next_symptom": {
+    "key": "douleurxx_carac",
+    "tree": "pain {quality: ?}",
+    "question": "Characterize your pain:",
+    "data_type": "multi_choice",
+    "information_gain": 0.0031,
+    "values": [
+      "heartbreaking",
+      "haunting",
+      "tedious",
+      "sensitive",
+      "a knife stroke",
+      "tugging",
+      "burning",
+      "a cramp",
+      "heavy",
+      "a pulse",
+      "violent",
+      "sharp",
+      "sickening",
+      "scary",
+      "exhausting"
+    ]
+  },
+  "alternatives": [
+    {
+      "pathology": "Bronchitis",
+      "severity": 4,
+      "probability": 0.0003
+    },
+    {
+      "pathology": "Spontaneous rib fracture",
+      "severity": 3,
+      "probability": 0.0
+    },
+    {
+      "pathology": "Ebola",
+      "severity": 1,
+      "probability": 0.0
+    },
+    {
+      "pathology": "Tuberculosis",
+      "severity": 3,
+      "probability": 0.0
+    }
+  ]
+}
