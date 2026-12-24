@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "source_documents": [
+    {
+      "id": "nhs_common_cold",
+      "organization": "NHS",
+      "title": "Common cold",
+      "url": "https://www.nhs.uk/conditions/common-cold/",
+      "last_reviewed": "2024-03-22",
+      "sections": ["How you can treat a cold yourself", "See a GP if"]
+    },
+    {
+      "id": "nhs_diarrhoea_vomiting",
+      "organization": "NHS",
+      "title": "Diarrhoea and vomiting",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "last_reviewed": "2023-12-21",
+      "sections": [
+        "How to treat diarrhoea and vomiting yourself",
+        "Urgent advice",
+        "Immediate action required"
+      ]
+    },
+    {
+      "id": "nhs_headaches",
+      "organization": "NHS",
+      "title": "Headaches",
+      "url": "https://www.nhs.uk/symptoms/headaches/",
+      "last_reviewed": "2024-04-17",
+      "sections": [
+        "How you can ease headaches yourself",
+        "When and where to get medical help"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "cold-like-symptoms",
+      "symptoms_any": ["toux", "gorge_dlr", "rhino_clair", "rhino_pur"],
+      "exclude_if_any": ["toux_Aboy", "toux_sev", "dyspn"],
+      "source_ids": ["nhs_common_cold"],
+      "localized": {
+        "ar": {
+          "title": "أعراض تشبه الزكام",
+          "advice": [
+            "خذ قسطاً كافياً من الراحة واشرب السوائل بانتظام.",
+            "تناول طعاماً صحياً حسب استطاعتك، وتجنب التدخين.",
+            "اغسل يديك واستعمل المناديل عند السعال أو العطس لتقليل نقل العدوى."
+          ],
+          "seek_help": [
+            "اطلب المشورة الطبية إذا ساءت الأعراض، أو لم تتحسن بعد 10 أيام، أو استمر السعال أكثر من 3 أسابيع.",
+            "اطلب المشورة الطبية إذا استمرت الحرارة المرتفعة أكثر من 3 أيام، أو ظهرت صعوبة في التنفس أو ألم في الصدر."
+          ]
+        },
+        "dz_ar": {
+          "title": "أعراض تشبه الزكام",
+          "advice": [
+            "ريح مليح واشرب السوائل بانتظام.",
+            "كول ماكلة صحية على حساب قدرتك، وتجنب التدخين.",
+            "اغسل يديك واستعمل المناديل كي تكح ولا تعطس باش تنقص نقل العدوى."
+          ],
+          "seek_help": [
+            "سقسي طبيب إذا زادت الأعراض، ولا ما تحسنتش بعد 10 أيام، ولا بقات الكحة أكثر من 3 أسابيع.",
+            "سقسي طبيب إذا بقات السخانة أكثر من 3 أيام، ولا كان عندك ضيق في التنفس أو وجع في الصدر."
+          ]
+        },
+        "fr": {
+          "title": "Symptômes ressemblant à un rhume",
+          "advice": [
+            "Reposez-vous suffisamment et buvez régulièrement.",
+            "Mangez équilibré selon votre appétit et évitez de fumer.",
+            "Lavez-vous les mains et utilisez des mouchoirs lorsque vous toussez ou éternuez afin de limiter la transmission."
+          ],
+          "seek_help": [
+            "Demandez un avis médical si les symptômes s'aggravent, ne s'améliorent pas après 10 jours ou si la toux dure plus de 3 semaines.",
+            "Demandez un avis médical si une forte fièvre dure plus de 3 jours, ou en cas d'essoufflement ou de douleur thoracique."
+          ]
+        }
+      }
+    },
+    {
+      "id": "diarrhoea-or-nausea",
+      "symptoms_any": ["diarrhee", "diarrhoea", "nausee", "vomiting"],
+      "exclude_if_any": ["vo_sg", "vo_violent"],
+      "source_ids": ["nhs_diarrhoea_vomiting"],
+      "localized": {
+        "ar": {
+          "title": "الإسهال أو الغثيان",
+          "advice": [
+            "ارتَح وخذ رشفات صغيرة ومتكررة من السوائل؛ وإذا شعرت بالغثيان فاشرب ببطء.",
+            "تناول الطعام عندما تستطيع، وتجنب الأطعمة الدسمة أو الحارة والعصائر والمشروبات الغازية لأنها قد تزيد الإسهال.",
+            "إذا كان المريض رضيعاً، استمر في الرضاعة الطبيعية أو الحليب المعتاد، واطلب نصيحة مناسبة لعمره. يمكن للصيدلي أن ينصح بشأن محلول الإماهة الفموية."
+          ],
+          "seek_help": [
+            "اطلب المشورة الطبية سريعاً إذا لم تستطع الاحتفاظ بالسوائل، أو ظهرت علامات الجفاف مثل قلة التبول أو البول الداكن، أو ظهر دم في البراز.",
+            "اطلب المشورة الطبية إذا استمر الإسهال أكثر من 7 أيام أو القيء أكثر من يومين، أو عند وجود ألم شديد ومفاجئ في البطن.",
+            "الرضع والأطفال الصغار وكبار السن أو من لديهم ضعف مناعي أو أمراض مزمنة قد يحتاجون إلى المشورة مبكراً."
+          ]
+        },
+        "dz_ar": {
+          "title": "الإسهال ولا الغثيان",
+          "advice": [
+            "ريح واشرب رشفات صغار ومتكررة؛ إذا كنت تحس بالغثيان، اشرب بشوية.",
+            "كول كي تقدر، وتجنب الماكلة الدسمة ولا الحارة والعصير والمشروبات الغازية خاطر يقدرو يزيدو الإسهال.",
+            "إذا كان المريض رضيع، واصل الرضاعة الطبيعية ولا الحليب المعتاد، وسقسي على النصيحة المناسبة لعمره. الصيدلي يقدر ينصحك بمحلول الإماهة."
+          ],
+          "seek_help": [
+            "سقسي طبيب بسرعة إذا ما قدرتش تخلي السوائل في معدتك، ولا بان الجفاف كيما قلة البول ولا لونو غامق، ولا كان دم في البراز.",
+            "سقسي طبيب إذا بقى الإسهال أكثر من 7 أيام ولا القيء أكثر من يومين، ولا كان وجع قوي ومفاجئ في البطن.",
+            "الرضع والصغار وكبار السن والناس لي مناعتهم ضعيفة ولا عندهم أمراض مزمنة يقدرو يحتاجو نصيحة طبية بكري."
+          ]
+        },
+        "fr": {
+          "title": "Diarrhée ou nausées",
+          "advice": [
+            "Reposez-vous et buvez de petites gorgées fréquentes ; si vous avez la nausée, buvez lentement.",
+            "Mangez quand vous le pouvez. Évitez les aliments gras ou épicés, les jus de fruits et les boissons gazeuses, qui peuvent aggraver la diarrhée.",
+            "Pour un bébé, poursuivez l'allaitement ou le lait habituel et demandez un conseil adapté à son âge. Un pharmacien peut conseiller sur la solution de réhydratation orale."
+          ],
+          "seek_help": [
+            "Demandez rapidement un avis médical si vous ne gardez pas les liquides, présentez des signes de déshydratation comme des urines rares ou foncées, ou voyez du sang dans les selles.",
+            "Demandez un avis médical si la diarrhée dure plus de 7 jours, les vomissements plus de 2 jours, ou en cas de douleur abdominale intense et soudaine.",
+            "Les bébés, jeunes enfants, personnes âgées, immunodéprimées ou atteintes d'une maladie chronique peuvent avoir besoin d'un avis plus tôt."
+          ]
+        }
+      }
+    },
+    {
+      "id": "headache",
+      "symptoms_any": ["headache"],
+      "source_ids": ["nhs_headaches"],
+      "localized": {
+        "ar": {
+          "title": "الصداع",
+          "advice": [
+            "اشرب الماء بانتظام، ولا تتخطَّ الوجبات.",
+            "حاول الاسترخاء وخذ قسطاً من الراحة عند الحاجة، وقلل النظر المطول إلى الشاشات.",
+            "تجنب الكحول وحافظ على نمط نومك المعتاد."
+          ],
+          "seek_help": [
+            "اطلب المشورة الطبية إذا لم يتحسن الصداع أو ازداد سوءاً أو تكرر بانتظام.",
+            "اطلب مساعدة عاجلة إذا بدأ الصداع فجأة وكان شديداً جداً، أو صاحبه ضعف أو خدر، تشوش، فقدان للرؤية، قيء، تشنج، حمى مع تيبس الرقبة، أو إصابة حديثة في الرأس."
+          ]
+        },
+        "dz_ar": {
+          "title": "الصداع",
+          "advice": [
+            "اشرب الماء بانتظام وما تفوتش الوجبات.",
+            "حاول ترخي وتريح كي تحتاج، ونقص من التحديق في الشاشة مدة طويلة.",
+            "تجنب الكحول وخلي نومك على العادة."
+          ],
+          "seek_help": [
+            "سقسي طبيب إذا ما تحسنش الصداع، ولا زاد، ولا يجيك بزاف.",
+            "اطلب المساعدة بسرعة إذا بدا الصداع فجأة وكان قوي بزاف، ولا جا معاه ضعف ولا تنميل، تخلاط، نقص في النظر، قيء، تشنج، سخانة مع تيبس الرقبة، ولا ضربة حديثة في الراس."
+          ]
+        },
+        "fr": {
+          "title": "Maux de tête",
+          "advice": [
+            "Buvez de l'eau régulièrement et ne sautez pas de repas.",
+            "Essayez de vous détendre et reposez-vous si nécessaire ; limitez les longues périodes devant un écran.",
+            "Évitez l'alcool et gardez vos horaires de sommeil habituels."
+          ],
+          "seek_help": [
+            "Demandez un avis médical si le mal de tête ne s'améliore pas, s'aggrave ou revient régulièrement.",
+            "Demandez une aide urgente si la douleur commence soudainement et est très intense, ou s'accompagne de faiblesse ou d'engourdissement, confusion, perte de vision, vomissements, convulsions, fièvre avec raideur de la nuque ou traumatisme crânien récent."
+          ]
+        }
+      }
+    }
+  ]
+}

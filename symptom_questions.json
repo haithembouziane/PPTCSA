@@ -1,0 +1,5834 @@
+{
+  "experiment": "E01_symptom_questions",
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "dz_ar",
+    "dz_lat"
+  ],
+  "count": 222,
+  "symptoms": {
+    "ECG ischaemia": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "If an ECG was done, does it show acute ischaemia?",
+        "fr": "Si un ECG a été fait, montre-t-il une ischémie aiguë?",
+        "ar": "إذا أُجري تخطيط للقلب، هل يظهر نقص تروية حادا؟",
+        "dz_ar": "إذا دارو الإلكترو، يبيّن نقص تروية حاد؟",
+        "dz_lat": "ila darou l'électro, ybayyen na9s tarwiya 7ad?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "If an ECG has been done, does it show acute ischaemia?"
+        }
+      ]
+    },
+    "accessory muscle use": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does the person use the muscles of the neck, between the ribs or of the belly to breathe?",
+        "fr": "La personne utilise-t-elle les muscles du cou, entre les côtes ou du ventre pour respirer?",
+        "ar": "هل يستخدم الشخص عضلات الرقبة أو ما بين الأضلاع أو البطن للتنفس؟",
+        "dz_ar": "المريض راه يتنفس بعضلات الرقبة ولا الضلوع ولا الكرش؟",
+        "dz_lat": "lmrid rah ytneffes b 3adalat er9ba wla edhlou3 wla lkerch?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is accessory muscle use visible in the neck, between the ribs, or in the abdomen?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is accessory muscle use visible, such as head nodding or chest indrawing?"
+        }
+      ]
+    },
+    "active labour": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you in labour now (regular contractions, or your waters broke)?",
+        "fr": "Êtes-vous en train d'accoucher (contractions régulières, ou perte des eaux)?",
+        "ar": "هل أنتِ في المخاض الآن (انقباضات منتظمة، أو نزول الماء)؟",
+        "dz_ar": "راكي في الطلق دروك (تجيك الوجعات بانتظام، ولا تكسّر الما)؟",
+        "dz_lat": "raki f tal9 drouk (tjik lwje3at b intidham, wla tkasser lma)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, is there active labour?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, is there active labour?"
+        }
+      ]
+    },
+    "adp_dlr": {
+      "evidence_code": "E_9",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have swollen or painful lymph nodes?",
+        "fr": "Avez-vous des ganglions enflés ou douloureux?",
+        "ar": "هل لديك غدد لمفاوية متورمة أو مؤلمة؟",
+        "dz_ar": "عندك الغدد منفوخين ولا يوجعوك؟",
+        "dz_lat": "3andek lghodad mnefkhin wla yoj3ouk?"
+      }
+    },
+    "aggressive behaviour": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the person aggressive?",
+        "fr": "La personne est-elle agressive?",
+        "ar": "هل الشخص عدواني؟",
+        "dz_ar": "المريض راه عدواني (يتعدّى على الناس)؟",
+        "dz_lat": "lmrid rah 3odwani (yet3adda 3la nnas)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person violent or aggressive?"
+        }
+      ]
+    },
+    "angor_accelere": {
+      "evidence_code": "E_13",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?",
+        "fr": "Trouvez-vous que vos symptômes sont pires depuis environ 2 semaines et que de moins en moins d’effort provoquent les symptômes?",
+        "ar": "هل تجد أن أعراضك ازدادت سوءا منذ حوالي أسبوعين وأن مجهودا أقل فأقل أصبح يسببها؟",
+        "dz_ar": "تحس بلي الأعراض تاعك زادو كثر في هاد الجمعتين اللخرانين، وولاو يجيوك حتى بشوية مجهود؟",
+        "dz_lat": "t7ess belli l a3rad ta3ek zadou kter f had ljem3tin lekhranin, w walaw yjiwk 7ata b chwiya jhad?"
+      }
+    },
+    "angor_repos": {
+      "evidence_code": "E_14",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have chest pain even at rest?",
+        "fr": "Avez-vous des douleurs au thorax même au repos?",
+        "ar": "هل تشعر بألم في الصدر حتى أثناء الراحة؟",
+        "dz_ar": "صدرك يوجعك حتى وانت مريّح؟",
+        "dz_lat": "sadrek yoja3ek 7ata w nta mrayya7?"
+      }
+    },
+    "animal bite": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did an animal bite you?",
+        "fr": "Avez-vous été mordu par un animal?",
+        "ar": "هل عضك حيوان؟",
+        "dz_ar": "عضّك شي حيوان؟",
+        "dz_lat": "3addek chi 7ayawan?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Has there been exposure requiring time-sensitive prophylaxis, such as an animal bite or needlestick?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Has there been exposure requiring time-sensitive prophylaxis, such as an animal bite?"
+        }
+      ]
+    },
+    "anticoagulant use": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you take a medicine that thins the blood (anticoagulant)?",
+        "fr": "Prenez-vous un médicament qui fluidifie le sang (anticoagulant)?",
+        "ar": "هل تتناول دواء مميعا للدم (مضادا للتخثر)؟",
+        "dz_ar": "راك تشرب دوا يسيّل الدم؟",
+        "dz_lat": "rak tachrab dwa ysayyel eddem (anticoagulant)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "With trauma, does the person have a bleeding disorder or take anticoagulants?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "With trauma, does the child have a bleeding disorder or take anticoagulants?"
+        }
+      ]
+    },
+    "anxiete_s": {
+      "evidence_code": "E_16",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel anxious?",
+        "fr": "Ressentez-vous une certaine anxiété, une fébrilité?",
+        "ar": "هل تشعر بالقلق؟",
+        "dz_ar": "راك تحس روحك مقلق؟",
+        "dz_lat": "rak t7ess rou7ek m9alle9?"
+      }
+    },
+    "apnee": {
+      "evidence_code": "E_23",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you ever temporarily stop breathing while you’re asleep?",
+        "fr": "Faites-vous des pauses respiratoires durant votre sommeil?",
+        "ar": "هل يحدث أن يتوقف تنفسك مؤقتا أثناء النوم؟",
+        "dz_ar": "يصرالك يحبس نفسك شوية وانت راقد؟",
+        "dz_lat": "ysralek y7bes nefsek chwiya w nta ra9ed?"
+      }
+    },
+    "ballon_abdo": {
+      "evidence_code": "E_30",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?",
+        "fr": "Ressentez-vous un ballonnement abdominal ou un gonflement de votre ventre?",
+        "ar": "هل تشعر أن بطنك منتفخ أو متمدد (منتفخ بسبب ضغط من الداخل)؟",
+        "dz_ar": "تحس كرشك منفوخة ولا مشدودة (كيما كاين ضغط من الداخل)؟",
+        "dz_lat": "t7ess kerchek manfoukha wla mchdouda (kima kayen daght men eddakhel)?"
+      }
+    },
+    "bleeding disorder": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a bleeding disorder (your blood does not clot well)?",
+        "fr": "Avez-vous un trouble de la coagulation (votre sang coagule mal)?",
+        "ar": "هل لديك اضطراب نزفي (دمك لا يتخثر جيدا)؟",
+        "dz_ar": "عندك مرض في الدم يخلّيه ما يحبسش مليح كي تتجرح؟",
+        "dz_lat": "3andek mard f eddem ykhallih ma y7besch mli7 ki tetjre7?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "With trauma, does the person have a bleeding disorder or take anticoagulants?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "With trauma, does the child have a bleeding disorder or take anticoagulants?"
+        }
+      ]
+    },
+    "boire_ped": {
+      "evidence_code": "E_32",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "companion",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Has the child been eating or drinking less?",
+        "fr": "Avez-vous une diminution de l’appétit ou des boires?",
+        "ar": "هل أصبح الطفل يأكل أو يشرب أقل من المعتاد؟",
+        "dz_ar": "الطفل ولّى ياكل ولا يشرب قل من العادة؟",
+        "dz_lat": "tfel wella yakoul wla yechreb 9al men l3ada?"
+      },
+      "question_en_dataset": "Do you have a decrease in appetite?"
+    },
+    "burn injury": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a burn?",
+        "fr": "Avez-vous une brûlure?",
+        "ar": "هل أصبت بحرق؟",
+        "dz_ar": "تحرقت؟",
+        "dz_lat": "t7ra9t?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a partial- or full-thickness burn greater than 15% of body surface area?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there an inhalation injury from a burn?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a burn circumferential or involving the face or neck?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Has any partial- or full-thickness burn occurred in a person older than 70?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there other trauma or a burn without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a partial- or full-thickness burn greater than 15% of body surface area?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there an inhalation injury from a burn?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a burn circumferential or involving the face or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "For a child younger than 2 years, has any partial- or full-thickness burn occurred?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there trauma or a burn without a red criterion?"
+        }
+      ]
+    },
+    "bw_bending": {
+      "evidence_code": "E_33",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have pain that improves when you lean forward?",
+        "fr": "Avez-vous une douleur qui s’améliore lorsque vous penchez votre corps vers l’avant?",
+        "ar": "هل لديك ألم يخف عندما تنحني إلى الأمام؟",
+        "dz_ar": "عندك وجع يخف كي تميل لقدام؟",
+        "dz_lat": "3andek wja3 ykhef ki tmil l9eddam?"
+      }
+    },
+    "capillary refill delay": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the capillary refill time longer than 3 seconds?",
+        "fr": "Le temps de recoloration capillaire est-il supérieur à 3 secondes?",
+        "ar": "هل يزيد زمن إعادة الامتلاء الشعري عن 3 ثوان؟",
+        "dz_ar": "كي تضغط على الظفر، اللون يرجع من بعد كثر من 3 ثواني؟",
+        "dz_lat": "ki todghot 3la dhfer, elloun yarja3 men ba3d kter men 3 secondes?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is capillary refill longer than 3 seconds?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is capillary refill longer than 3 seconds?"
+        }
+      ]
+    },
+    "central cyanosis": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are your lips or your tongue blue?",
+        "fr": "Vos lèvres ou votre langue sont-elles bleues?",
+        "ar": "هل شفتاك أو لسانك بلون أزرق؟",
+        "dz_ar": "شفايفك ولا لسانك زرقين؟",
+        "dz_lat": "chfayfek wla lsanek zor9in?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is central cyanosis present?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is central cyanosis present?"
+        }
+      ]
+    },
+    "chemical exposure": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you exposed to a dangerous chemical product?",
+        "fr": "Avez-vous été exposé à un produit chimique dangereux?",
+        "ar": "هل تعرضت لمادة كيميائية خطيرة؟",
+        "dz_ar": "تعرّضت لشي مادة كيميائية خطيرة؟",
+        "dz_lat": "t3arradt l chi madda kimiya2iya khatira?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?"
+        }
+      ]
+    },
+    "chest indrawing": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "companion",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does the child's chest pull in when the child breathes in?",
+        "fr": "La poitrine de l'enfant se creuse-t-elle quand il inspire?",
+        "ar": "هل ينسحب صدر الطفل إلى الداخل عند الشهيق؟",
+        "dz_ar": "صدر الطفل يدخل للداخل كي يجبد النفس؟",
+        "dz_lat": "sder tfel yodkhol l dakhel ki yejbed nnfes?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is accessory muscle use visible, such as head nodding or chest indrawing?"
+        }
+      ]
+    },
+    "claud_mâchoire": {
+      "evidence_code": "E_38",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have pain or weakness in your jaw?",
+        "fr": "Avez-vous des douleurs ou une faiblesse au niveau de la mâchoire?",
+        "ar": "هل لديك ألم أو ضعف في فكك؟",
+        "dz_ar": "عندك وجع ولا ضعف في لحناك؟",
+        "dz_lat": "3andek wja3 wla do3f f le7nak?"
+      }
+    },
+    "clinical concern": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does the clinician have another clinical concern that needs immediate review?",
+        "fr": "Le clinicien a-t-il une autre inquiétude clinique qui demande une évaluation immédiate?",
+        "ar": "هل لدى الطبيب المشرف قلق سريري آخر يتطلب مراجعة فورية؟",
+        "dz_ar": "الطبيب عندو شي قلق آخر على حالة المريض يلزمها تتشاف دروك؟",
+        "dz_lat": "tbib 3andou chi 9al9 akhor 3la 7alat lmrid yelzemha tetchaf drouk?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Does the supervising clinician have other clinical concern requiring up-triage or immediate review?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Does the supervising clinician have other clinical concern requiring up-triage or immediate review?"
+        }
+      ]
+    },
+    "cold extremities": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are your hands and feet cold?",
+        "fr": "Vos mains et vos pieds sont-ils froids?",
+        "ar": "هل يداك وقدماك باردتان؟",
+        "dz_ar": "يديك ورجليك باردين؟",
+        "dz_lat": "yeddik w rejlik bardin?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Are the child's extremities cold?"
+        }
+      ]
+    },
+    "confusion": {
+      "evidence_code": "E_39",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you felt confused or disorientated lately?",
+        "fr": "Vous sentez-vous confus ou mélangé?",
+        "ar": "هل شعرت مؤخرا بالارتباك أو بفقدان التوجه؟",
+        "dz_ar": "هاد الأيام تحس روحك مخلّط ولا ما تعرفش وين راك؟",
+        "dz_lat": "had liyamat t7ess rou7ek mkhallat wla ma t3refch win rak?"
+      }
+    },
+    "contact_allergie": {
+      "evidence_code": "E_42",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you been in contact with or ate something that you have an allergy to?",
+        "fr": "Avez-vous été en contact ou mangé une chose à laquelle vous avez une allergie?",
+        "ar": "هل لامست أو أكلت شيئا لديك حساسية منه؟",
+        "dz_ar": "مسّيت ولا كليت حاجة عندك منها الحساسية؟",
+        "dz_lat": "messit wla klit 7aja 3andek menha l7assasiya?"
+      }
+    },
+    "convulsion": {
+      "evidence_code": "E_43",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?",
+        "fr": "Avez-vous eu une épisode de perte de conscience avec des contractions violentes et soutenues d’un ou de plusieurs muscles de votre corps ou une période d'absence?",
+        "ar": "هل فقدت الوعي مع تقلصات عضلية عنيفة ومستمرة، أو أصابتك نوبة غياب؟",
+        "dz_ar": "غابت عليك وتشنجو عضلاتك بقوة ومدة طويلة، ولا جاتك نوبة غياب؟",
+        "dz_lat": "ghabet 3lik w tchennjou 3adalatek b 9ouwa w modda twila, wla jatek nawbat ghiyab?"
+      }
+    },
+    "crach_sg": {
+      "evidence_code": "E_45",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you been coughing up blood?",
+        "fr": "Avez-vous visualisé du sang dans vos crachats?",
+        "ar": "هل كنت تسعل دما؟",
+        "dz_ar": "راك تكح وتخرّج الدم؟",
+        "dz_lat": "rak tko7 w tkharrej eddem?"
+      }
+    },
+    "crush injury": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Was a part of your body crushed?",
+        "fr": "Une partie de votre corps a-t-elle été écrasée?",
+        "ar": "هل تعرض جزء من جسمك للسحق؟",
+        "dz_ar": "شي بلاصة من جسمك تفعصت (تحت حاجة ثقيلة)؟",
+        "dz_lat": "chi blasa men jesmek tef3set (ta7t 7aja t9ila)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was there a crush injury?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was there a crush injury?"
+        }
+      ]
+    },
+    "cyclist injury": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did a vehicle hit you while you were on a bicycle?",
+        "fr": "Avez-vous été heurté par un véhicule pendant que vous étiez à vélo?",
+        "ar": "هل صدمتك مركبة وأنت على دراجة هوائية؟",
+        "dz_ar": "ضربتك طوموبيل وانت راكب البيسكليت؟",
+        "dz_lat": "dharbatek tomobil w nta rakeb lbiciclette?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was a pedestrian or cyclist hit by a vehicle?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was a pedestrian or cyclist hit by a vehicle?"
+        }
+      ]
+    },
+    "dehydration": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you think that you are dehydrated (very thirsty, dry mouth, little urine)?",
+        "fr": "Pensez-vous être déshydraté (très soif, bouche sèche, peu d'urine)?",
+        "ar": "هل تظن أنك مصاب بالجفاف (عطش شديد، جفاف الفم، قلة البول)؟",
+        "dz_ar": "تحس روحك ناشف (عطشان بزاف، فمك ناشف، ما تبولش بزاف)؟",
+        "dz_lat": "t7ess rou7ek nachef (3atchan bezzaf, fommek nachef, ma tboulch bezzaf)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there dehydration?"
+        }
+      ]
+    },
+    "diaph": {
+      "evidence_code": "E_50",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you had significantly increased sweating?",
+        "fr": "Avez-vous eu des sueurs importantes?",
+        "ar": "هل لاحظت زيادة كبيرة في التعرق؟",
+        "dz_ar": "ولّيت تعرق بزاف كثر من العادة؟",
+        "dz_lat": "wellit t3re9 bezzaf kter men l3ada?"
+      }
+    },
+    "diarrhee": {
+      "evidence_code": "E_51",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you had diarrhea or an increase in stool frequency?",
+        "fr": "Avez-vous eu des diarrhées ou une augmentation de la fréquence de vos selles?",
+        "ar": "هل أصبت بإسهال أو بزيادة في عدد مرات التبرز؟",
+        "dz_ar": "كرشك جارية ولا ولّيت تروح للطواليط كثر من العادة؟",
+        "dz_lat": "kerchek jarya wla wellit trou7 l toilette kter men l3ada?"
+      }
+    },
+    "difficulty passing urine": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you unable to pass urine?",
+        "fr": "Êtes-vous incapable d'uriner?",
+        "ar": "هل أنت غير قادر على التبول؟",
+        "dz_ar": "ما تقدرش تبول؟",
+        "dz_lat": "ma t9derch tboul?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is the person unable to pass urine?"
+        }
+      ]
+    },
+    "diplopie": {
+      "evidence_code": "E_52",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?",
+        "fr": "Avez-vous l’impression de voir double ou de voir simultanément 2 images semblables?",
+        "ar": "هل ترى صورتين لنفس الشيء، متراكبتين أو متجاورتين (رؤية مزدوجة)؟",
+        "dz_ar": "تشوف الحاجة الوحدة زوج، فوق بعضاهم ولا حدا بعضاهم؟",
+        "dz_lat": "tchouf l7aja lwa7da zouj, fou9 ba3dahom wla 7da ba3dahom?"
+      }
+    },
+    "dislocation": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you think that a joint is out of its place (dislocated)?",
+        "fr": "Pensez-vous qu'une articulation est déboîtée (luxation)?",
+        "ar": "هل تظن أن أحد مفاصلك خرج من مكانه (خلع)؟",
+        "dz_ar": "تظن بلي شي مفصل خرج من بلاصتو؟",
+        "dz_lat": "tdhenn belli chi mafsal khrej men blastou?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is dislocation suspected?"
+        }
+      ]
+    },
+    "douleurxx": {
+      "evidence_code": "E_53",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have pain somewhere, related to your reason for consulting?",
+        "fr": "Avez-vous de la douleur à quelque part en lien avec votre raison de consultation?",
+        "ar": "هل لديك ألم في مكان ما، له علاقة بسبب استشارتك؟",
+        "dz_ar": "عندك وجع في شي بلاصة، عندو علاقة بالسبة اللي جيت عليها؟",
+        "dz_lat": "3andek wja3 f chi blasa, 3andou 3ala9a b sebba li jit 3liha?"
+      }
+    },
+    "douleurxx_carac": {
+      "evidence_code": "E_54",
+      "type": "M",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Characterize your pain:",
+        "fr": "Caractérisez votre douleur:",
+        "ar": "صف ألمك:",
+        "dz_ar": "وصفلي الوجع تاعك:",
+        "dz_lat": "wassafli lwja3 ta3ek:"
+      }
+    },
+    "douleurxx_endroitducorps": {
+      "evidence_code": "E_55",
+      "type": "M",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel pain somewhere?",
+        "fr": "Avez-vous de la douleur quelque part?",
+        "ar": "هل تشعر بألم في مكان ما؟",
+        "dz_ar": "تحس بوجع في شي بلاصة؟",
+        "dz_lat": "t7ess b wja3 f chi blasa?"
+      }
+    },
+    "douleurxx_intens": {
+      "evidence_code": "E_56",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "How intense is the pain?",
+        "fr": "Quelle est l’intensité de la douleur?",
+        "ar": "ما مدى شدة الألم؟",
+        "dz_ar": "قدّاش قوي الوجع؟",
+        "dz_lat": "9eddach 9wi lwja3?"
+      }
+    },
+    "douleurxx_irrad": {
+      "evidence_code": "E_57",
+      "type": "M",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does the pain radiate to another location?",
+        "fr": "Est-ce que la douleur se propage vers un autre endroit?",
+        "ar": "هل ينتشر الألم إلى مكان آخر؟",
+        "dz_ar": "الوجع يمشي لبلاصة أخرى؟",
+        "dz_lat": "lwja3 yemchi l blasa okhra?"
+      }
+    },
+    "douleurxx_precis": {
+      "evidence_code": "E_58",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "How precisely is the pain located?",
+        "fr": "À quel point la douleur est-elle précisément localisée?",
+        "ar": "ما مدى دقة تحديد مكان الألم؟",
+        "dz_ar": "تقدر تبيّن بالضبط وين يوجعك؟",
+        "dz_lat": "t9der tbayyen bedhabt win yoja3ek?"
+      }
+    },
+    "douleurxx_soudain": {
+      "evidence_code": "E_59",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "How fast did the pain appear?",
+        "fr": "À quelle vitesse la douleur est-elle apparue ?",
+        "ar": "ما مدى سرعة ظهور الألم؟",
+        "dz_ar": "قدّاش بالخف جاك الوجع؟",
+        "dz_lat": "9eddach bel khef jak lwja3?"
+      }
+    },
+    "dysarthrie": {
+      "evidence_code": "E_63",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have difficulty articulating words/speaking?",
+        "fr": "Avez-vous de la difficulté à articuler les mots?",
+        "ar": "هل تجد صعوبة في نطق الكلمات أو في الكلام؟",
+        "dz_ar": "يصعاب عليك تنطق الكلمات ولا تهدر؟",
+        "dz_lat": "yes3ab 3lik tnot9 lkelmat wla tahdar?"
+      }
+    },
+    "dysp_effort": {
+      "evidence_code": "E_64",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel out of breath with minimal physical effort?",
+        "fr": "Vous sentez-vous facilement essoufflé à l’effort?",
+        "ar": "هل تشعر بضيق في التنفس مع أقل مجهود بدني؟",
+        "dz_ar": "يتقطع عليك النفس بأقل مجهود؟",
+        "dz_lat": "yet9atta3 3lik nnfes b a9al jhad?"
+      }
+    },
+    "dysphagie": {
+      "evidence_code": "E_65",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",
+        "fr": "Avez-vous des de la difficulté à avaler ou une sensation de gêne ou de blocage lors de la déglutition?",
+        "ar": "هل تجد صعوبة في البلع، أو تشعر بانزعاج أو انسداد عند البلع؟",
+        "dz_ar": "يصعاب عليك تبلع، ولا تحس بحاجة تحبس ولا تقلقك كي تبلع؟",
+        "dz_lat": "yes3ab 3lik tebla3, wla t7ess b 7aja t7bes wla t9al9ek ki tebla3?"
+      }
+    },
+    "dyspn": {
+      "evidence_code": "E_66",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you experiencing shortness of breath or difficulty breathing in a significant way?",
+        "fr": "Vous sentez-vous essoufflé ou avez vous de la difficulté à respirer de façon importante?",
+        "ar": "هل تعاني من ضيق شديد في التنفس أو صعوبة كبيرة في التنفس؟",
+        "dz_ar": "راك تتضيّق بزاف في النفس ولا يصعاب عليك تتنفس؟",
+        "dz_lat": "rak tetdayya9 bezzaf f nnfes wla yes3ab 3lik tetneffes?"
+      }
+    },
+    "dyspn_noct": {
+      "evidence_code": "E_67",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have bouts of choking or shortness of breath that wake you up at night?",
+        "fr": "Avez-vous des crises de suffocation qui vous réveille la nuit?",
+        "ar": "هل تصيبك نوبات اختناق أو ضيق في التنفس توقظك في الليل؟",
+        "dz_ar": "تجيك نوبات تتخنق فيهم ولا يتقطع عليك النفس وتنوض من النوم في الليل؟",
+        "dz_lat": "tjik nawbat tetkhne9 fihom wla yet9atta3 3lik nnfes w tnoudh men nnoum f lil?"
+      }
+    },
+    "erytheme_occ": {
+      "evidence_code": "E_74",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed a diffuse (widespread) redness in one or both eyes?",
+        "fr": "Avez-vous remarqué une rougeur diffuse à un oeil ou aux 2 yeux?",
+        "ar": "هل لاحظت احمرارا منتشرا في إحدى عينيك أو كلتيهما؟",
+        "dz_ar": "لاحظت عين وحدة ولا الزوج حمرين كامل؟",
+        "dz_lat": "la7dhet 3in wa7da wla zouj 7amrin kamel?"
+      }
+    },
+    "etouff": {
+      "evidence_code": "E_75",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel like you are (or were) choking or suffocating?",
+        "fr": "Avez-vous l’impression que vous étouffez ou avez-vous eu l’impression que vous étouffiez?",
+        "ar": "هل تشعر أنك تختنق (أو كنت تختنق)؟",
+        "dz_ar": "تحس روحك راك تتخنق (ولا كنت تتخنق)؟",
+        "dz_lat": "t7ess rou7ek rak tetkhne9 (wla kont tetkhne9)?"
+      }
+    },
+    "etourdissement": {
+      "evidence_code": "E_76",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel slightly dizzy or lightheaded?",
+        "fr": "Avez-vous l’impression de vous sentir légèrement étourdi ou d’avoir une impression de déséquilibre léger?",
+        "ar": "هل تشعر بدوخة خفيفة أو بخفة في الرأس؟",
+        "dz_ar": "تحس بشوية دوخة ولا راسك خفيف؟",
+        "dz_lat": "t7ess b chwiya dowkha wla rassek khfif?"
+      }
+    },
+    "expecto": {
+      "evidence_code": "E_77",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a cough that produces colored or more abundant sputum than usual?",
+        "fr": "Avez-vous une toux produisant des crachats colorés ou plus abondants qu’habituellement?",
+        "ar": "هل لديك سعال يخرج منه بلغم ملون أو أكثر من المعتاد؟",
+        "dz_ar": "عندك كحة تخرّج معاها البلغم ملوّن ولا كثر من العادة؟",
+        "dz_lat": "3andek ko77a tkharrej m3aha lbelgham mlawwen wla kter men l3ada?"
+      }
+    },
+    "faible": {
+      "evidence_code": "E_82",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel lightheaded and dizzy or do you feel like you are about to faint?",
+        "fr": "Vous sentez-vous faible et étourdi ou avez vous l’impression que vous allez perdre conscience?",
+        "ar": "هل تشعر بالدوخة وخفة الرأس، أو تشعر أنك على وشك الإغماء؟",
+        "dz_ar": "تحس بالدوخة وراسك خفيف، ولا تحس روحك قريب تغيب؟",
+        "dz_lat": "t7ess b ddowkha w rassek khfif, wla t7ess rou7ek 9rib tghib?"
+      }
+    },
+    "faiblesse faciale": {
+      "evidence_code": "E_83",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed weakness in your facial muscles and/or eyes?",
+        "fr": "Avez-vous noté une faiblesse au niveau des muscles du visage et/ou des yeux?",
+        "ar": "هل لاحظت ضعفا في عضلات وجهك و/أو عينيك؟",
+        "dz_ar": "لاحظت ضعف في عضلات وجهك ولا عينيك ولا الزوج؟",
+        "dz_lat": "la7dhet do3f f 3adalat wejhek wla 3inik wla zouj?"
+      }
+    },
+    "faiblesse_msmi": {
+      "evidence_code": "E_84",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel weakness in both arms and/or both legs?",
+        "fr": "Avez-vous présentement une faiblesse des 2 bras et/ou des 2 jambes?",
+        "ar": "هل تشعر بضعف في كلتا ذراعيك و/أو كلتا ساقيك؟",
+        "dz_ar": "تحس بالضعف في يديك الزوج ولا رجليك الزوج؟",
+        "dz_lat": "t7ess b do3f f yeddik ezzouj wla rejlik ezzouj?"
+      }
+    },
+    "fast pulse": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the pulse fast?",
+        "fr": "Le pouls est-il rapide?",
+        "ar": "هل النبض سريع؟",
+        "dz_ar": "النبض راه سريع؟",
+        "dz_lat": "nnabd rah sri3?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the pulse both weak and fast?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the pulse both weak and fast?"
+        }
+      ]
+    },
+    "fatig_ext": {
+      "evidence_code": "E_88",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?",
+        "fr": "Vous sentez-vous incapable de faire vos activités ou êtes-vous cloué au lit toute la journée?",
+        "ar": "هل تشعر بتعب شديد يمنعك من القيام بنشاطاتك المعتادة، أو يجعلك تبقى في سريرك طوال اليوم؟",
+        "dz_ar": "راك عيّان بزاف حتى ما تقدرش تدير خدمتك العادية، ولا تبقى راقد في الفراش النهار كامل؟",
+        "dz_lat": "rak 3ayyan bezzaf 7atta ma t9derch tdir khedmtek l3adiya, wla tab9a ra9ed f lfrach nhar kamel?"
+      }
+    },
+    "fatig_mod": {
+      "evidence_code": "E_89",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you constantly feel fatigued or do you have non-restful sleep?",
+        "fr": "Ressentez-vous une fatigue constante ou avez-vous un sommeil non réparateur?",
+        "ar": "هل تشعر بالتعب بشكل دائم أو أن نومك غير مريح؟",
+        "dz_ar": "تحس روحك عيّان ديما ولا النوم تاعك ما يريّحكش؟",
+        "dz_lat": "t7ess rou7ek 3ayyan dima wla nnoum ta3ek ma yrayy7akch?"
+      }
+    },
+    "fatigabilité_msk": {
+      "evidence_code": "E_90",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do your symptoms of muscle weakness increase with fatigue and/or stress?",
+        "fr": "Est-ce que vos symptômes de faiblesse musculaire augmente avec la fatigue et/ou le stress?",
+        "ar": "هل تزداد أعراض ضعف العضلات مع التعب و/أو التوتر؟",
+        "dz_ar": "الضعف في العضلات يزيد كي تكون عيّان ولا متوتر؟",
+        "dz_lat": "dho3f f l3adalat yzid ki tkoun 3ayyan wla stressé?"
+      }
+    },
+    "fievre": {
+      "evidence_code": "E_91",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a fever (either felt or measured with a thermometer)?",
+        "fr": "Avez-vous objectivé ou ressenti de la fièvre?",
+        "ar": "هل لديك حمى (أحسست بها أو قستها بميزان الحرارة)؟",
+        "dz_ar": "عندك السخانة (حسيت بيها ولا قستها بالترمومتر)؟",
+        "dz_lat": "3andek skhana (7assit biha wla 9estha b thermomètre)?"
+      }
+    },
+    "flushing": {
+      "evidence_code": "E_92",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did your cheeks suddenly turn red?",
+        "fr": "Est-ce que vos joues sont devenues rouges soudainement?",
+        "ar": "هل احمرت وجنتاك فجأة؟",
+        "dz_ar": "خدودك حمارو فجأة؟",
+        "dz_lat": "khdoudek 7marou fej2a?"
+      }
+    },
+    "footnumb": {
+      "evidence_code": "E_93",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have numbness, loss of sensation or tingling in the feet?",
+        "fr": "Avez-vous des engourdissements, une perte de sensibilité ou des fourmillements dans les pieds?",
+        "ar": "هل تشعر بتنميل أو فقدان الإحساس أو وخز في قدميك؟",
+        "dz_ar": "عندك التنمال ولا ما تحسش برجليك ولا فيهم النمل؟",
+        "dz_lat": "3andek tnemmil wla ma t7essch b rejlik wla fihom nmel?"
+      }
+    },
+    "friss": {
+      "evidence_code": "E_94",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you had chills or shivers?",
+        "fr": "Avez-vous eu des frissons?",
+        "ar": "هل أصبت بقشعريرة أو رعشة؟",
+        "dz_ar": "جاتك الرعشة ولا حسيت بالبرد يدخل فيك؟",
+        "dz_lat": "jatek r3cha wla 7assit b lberd yedkhol fik?"
+      }
+    },
+    "gain_poids": {
+      "evidence_code": "E_96",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you gained weight recently?",
+        "fr": "Avez-vous pris du poids récemment?",
+        "ar": "هل زاد وزنك مؤخرا؟",
+        "dz_ar": "زدت في الميزان هاد الأيام؟",
+        "dz_lat": "zedt f lmizan had liyamat?"
+      }
+    },
+    "gorge_dlr": {
+      "evidence_code": "E_97",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a sore throat?",
+        "fr": "Avez-vous mal à la gorge?",
+        "ar": "هل تشعر بألم في الحلق؟",
+        "dz_ar": "حلقك يوجعك؟",
+        "dz_lat": "7al9ek yoja3ek?"
+      }
+    },
+    "grunting": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "companion",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does the child make a grunting sound each time the child breathes out?",
+        "fr": "L'enfant fait-il un bruit de geignement à chaque expiration?",
+        "ar": "هل يصدر الطفل صوت أنين مع كل زفير؟",
+        "dz_ar": "الطفل يدير صوت (يزحر) كل ما يخرّج النفس؟",
+        "dz_lat": "tfel ydir sout (yez7ar) kol ma ykharrej nnfes?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is nasal flaring or grunting present?"
+        }
+      ]
+    },
+    "head nodding": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "companion",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does the child's head move up and down with each breath?",
+        "fr": "La tête de l'enfant bouge-t-elle de haut en bas à chaque respiration?",
+        "ar": "هل يتحرك رأس الطفل إلى الأعلى والأسفل مع كل نفس؟",
+        "dz_ar": "راس الطفل يطلع ويهبط مع كل نفس؟",
+        "dz_lat": "ras tfel yetla3 w yahbat m3a kol nfes?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is accessory muscle use visible, such as head nodding or chest indrawing?"
+        }
+      ]
+    },
+    "heart rate abnormality": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the heart rate below 50 or above 150 beats per minute?",
+        "fr": "La fréquence cardiaque est-elle inférieure à 50 ou supérieure à 150 battements par minute?",
+        "ar": "هل معدل ضربات القلب أقل من 50 أو أكثر من 150 نبضة في الدقيقة؟",
+        "dz_ar": "دقات القلب تحت 50 ولا فوق 150 في الدقيقة؟",
+        "dz_lat": "d9at l9alb ta7t 50 wla fou9 150 f d9i9a?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is heart rate below 50 or above 150 beats per minute?"
+        }
+      ]
+    },
+    "high blood pressure": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the systolic blood pressure 160 mmHg or more, or the diastolic blood pressure 110 mmHg or more?",
+        "fr": "La pression artérielle systolique est-elle d'au moins 160 mmHg, ou la diastolique d'au moins 110 mmHg?",
+        "ar": "هل ضغط الدم الانقباضي 160 ملم زئبق أو أكثر، أو الانبساطي 110 ملم زئبق أو أكثر؟",
+        "dz_ar": "الطونسيو راهي 16 على 11 ولا كثر؟",
+        "dz_lat": "la tension rahi 16 3la 11 wla kter?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, is systolic blood pressure at least 160 or diastolic blood pressure at least 110 mmHg?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, is systolic blood pressure at least 160 or diastolic blood pressure at least 110 mmHg?"
+        }
+      ]
+    },
+    "high fall": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did you fall from a height of more than two times your height?",
+        "fr": "Êtes-vous tombé d'une hauteur de plus de deux fois votre taille?",
+        "ar": "هل سقطت من ارتفاع يزيد عن ضعف طولك؟",
+        "dz_ar": "طحت من علو كثر من زوج خطرات قدّك؟",
+        "dz_lat": "ti7t men 3lou kter men zouj khatrat 9eddek?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was there a fall from twice the person's height?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was there a fall from twice the child's height?"
+        }
+      ]
+    },
+    "high heart rate": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the heart rate above the high limit for the age (adult, above 130 beats per minute)?",
+        "fr": "La fréquence cardiaque est-elle au-dessus de la limite haute pour l'âge (adulte, plus de 130 battements par minute)?",
+        "ar": "هل معدل ضربات القلب فوق الحد الأعلى للعمر (عند البالغ أكثر من 130 نبضة في الدقيقة)؟",
+        "dz_ar": "دقات القلب فوق الحد تاع العمر (عند الكبير كثر من 130 في الدقيقة)؟",
+        "dz_lat": "d9at l9alb fou9 l7add ta3 l3omr (3and lkbir kter men 130 f d9i9a)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate below 60 or above 130 beats per minute?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate in the WHO High range for age under 1 year? Table value: 180 beats/min."
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate in the WHO High range for age 1–4 years? Table value: 160 beats/min."
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate in the WHO High range for age 5 to under 12 years? Table value: 140 beats/min."
+        }
+      ]
+    },
+    "high respiratory rate": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the respiratory rate above the high limit for the age (adult, above 30 breaths per minute)?",
+        "fr": "La fréquence respiratoire est-elle au-dessus de la limite haute pour l'âge (adulte, plus de 30 respirations par minute)?",
+        "ar": "هل معدل التنفس فوق الحد الأعلى للعمر (عند البالغ أكثر من 30 نفسا في الدقيقة)؟",
+        "dz_ar": "التنفس فوق الحد تاع العمر (عند الكبير كثر من 30 نفس في الدقيقة)؟",
+        "dz_lat": "tteneffous fou9 l7add ta3 l3omr (3and lkbir kter men 30 nfes f d9i9a)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate below 10 or above 30 breaths per minute?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate in the WHO High range for age under 1 year? Table value: 50 breaths/min."
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate in the WHO High range for age 1–4 years? Table value: 40 breaths/min."
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate in the WHO High range for age 5 to under 12 years? Table value: 30 breaths/min."
+        }
+      ]
+    },
+    "high temperature": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your temperature above 39°C?",
+        "fr": "Votre température est-elle supérieure à 39 °C?",
+        "ar": "هل درجة حرارتك أعلى من 39 درجة مئوية؟",
+        "dz_ar": "الحرارة تاعك فوق 39؟",
+        "dz_lat": "l7rara ta3ek fou9 39?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is temperature below 36°C or above 39°C?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "For an infant younger than 2 months, is temperature below 36°C or above 39°C?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is temperature below 36°C or above 39°C?"
+        }
+      ]
+    },
+    "high-speed crash": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you in a vehicle crash at high speed?",
+        "fr": "Avez-vous eu un accident de véhicule à grande vitesse?",
+        "ar": "هل تعرضت لحادث سير بسرعة عالية؟",
+        "dz_ar": "درت أكسيدون وانتوما مزربين بزاف؟",
+        "dz_lat": "dert accident w ntouma mzerbin bezzaf?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was there a high-speed motor vehicle crash?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was there a high-speed motor vehicle crash?"
+        }
+      ]
+    },
+    "hyponos": {
+      "evidence_code": "E_103",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you lost your sense of smell?",
+        "fr": "Avez-vous une perte d’odorat accompagnant vos symptômes?",
+        "ar": "هل فقدت حاسة الشم؟",
+        "dz_ar": "ما ولّيتش تشم؟",
+        "dz_lat": "ma wellitch tchemm?"
+      }
+    },
+    "hypothermia": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your body abnormally cold (hypothermia)?",
+        "fr": "Votre corps est-il anormalement froid (hypothermie)?",
+        "ar": "هل جسمك بارد بشكل غير طبيعي (انخفاض حرارة الجسم)؟",
+        "dz_ar": "جسمك بارد بزاف ماشي عادي؟",
+        "dz_lat": "jesmek bared bezzaf machi 3adi?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there hypothermia or fever?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there altered mental status (confused, restless, continuously irritable, or lethargic) together with a stiff neck, hypothermia, or fever?"
+        }
+      ]
+    },
+    "impression_mort": {
+      "evidence_code": "E_111",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel like you are dying or were you afraid that you were about do die?",
+        "fr": "Avez-vous l’impression que vous pourriez mourir ou que vous alliez mourir?",
+        "ar": "هل تشعر أنك تموت، أو كنت خائفا من أنك على وشك الموت؟",
+        "dz_ar": "تحس روحك راك تموت، ولا خفت بلي راك قريب تموت؟",
+        "dz_lat": "t7ess rou7ek rak tmout, wla khaft belli rak 9rib tmout?"
+      }
+    },
+    "ingestion": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did you swallow something dangerous (a medicine, a chemical product or an object)?",
+        "fr": "Avez-vous avalé quelque chose de dangereux (médicament, produit chimique ou objet)?",
+        "ar": "هل ابتلعت شيئا خطيرا (دواء أو مادة كيميائية أو جسما)؟",
+        "dz_ar": "بلعت شي حاجة خطيرة (دوا، مادة كيميائية ولا شي حاجة)؟",
+        "dz_lat": "bla3t chi 7aja khatira (dwa, madda kimiya2iya wla chi 7aja)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?"
+        }
+      ]
+    },
+    "inhalation injury": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did you breathe in smoke or hot air during a fire?",
+        "fr": "Avez-vous respiré de la fumée ou de l'air chaud pendant un incendie?",
+        "ar": "هل استنشقت دخانا أو هواء ساخنا أثناء حريق؟",
+        "dz_ar": "شمّيت الدخان ولا هوا سخون في حريق؟",
+        "dz_lat": "chemmit eddkhan wla hwa skhoun f 7ri9?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there an inhalation injury from a burn?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there an inhalation injury from a burn?"
+        }
+      ]
+    },
+    "insp_siffla": {
+      "evidence_code": "E_112",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you wheeze while inhaling or is your breathing noisy after coughing spells?",
+        "fr": "Avez-vous une inspiration sifflante après vos quintes de toux?",
+        "ar": "هل تصفر عند الشهيق، أو يصبح تنفسك صاخبا بعد نوبات السعال؟",
+        "dz_ar": "كي تجبد النفس يصفّر صدرك، ولا نفسك يولّي يدير الحس من بعد الكحة؟",
+        "dz_lat": "ki tejbed nnfes ysaffar sadrek, wla nefsek ywelli ydir l7ess men ba3d lko77a?"
+      }
+    },
+    "irritable": {
+      "evidence_code": "E_114",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you more irritable or has your mood been very unstable recently?",
+        "fr": "Êtes-vous plus irritable dernièrement ou avez-vous une humeur très changeante?",
+        "ar": "هل أصبحت أكثر عصبية، أو أصبح مزاجك متقلبا جدا مؤخرا؟",
+        "dz_ar": "هاد الأيام ولّيت تتنرفز بزاف، ولا المزاج تاعك يتبدّل بزاف؟",
+        "dz_lat": "had liyamat wellit tetnerva bezzaf, wla lmizaj ta3ek yetbeddel bezzaf?"
+      }
+    },
+    "larmes": {
+      "evidence_code": "E_127",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel that your eyes produce excessive tears?",
+        "fr": "Avez-vous l’impression que votre oeil produit des larmes de façon excessive?",
+        "ar": "هل تشعر أن عينيك تفرزان دموعا بشكل مفرط؟",
+        "dz_ar": "تحس عينيك يدمعو بزاف؟",
+        "dz_lat": "t7ess 3inik ydem3ou bezzaf?"
+      }
+    },
+    "laryngospasme": {
+      "evidence_code": "E_128",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?",
+        "fr": "Avez-vous eu l’impression que vous étouffiez pendant un court instant et que vous étiez incapable de respirer ou parler?",
+        "ar": "هل سبق أن شعرت بالاختناق لفترة قصيرة جدا، مع عدم القدرة على التنفس أو الكلام؟",
+        "dz_ar": "عمرك حسيت روحك تتخنق شوية برك، وما قدرتش تتنفس ولا تهدر؟",
+        "dz_lat": "3omrek 7assit rou7ek tetkhne9 chwiya brk, w ma 9dertch tetneffes wla tahdar?"
+      }
+    },
+    "lesions_peau": {
+      "evidence_code": "E_129",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",
+        "fr": "Avez vous des lésions, rougeurs ou problèmes au niveau de votre peau que vous croyez être reliés à la condition pour laquelle vous consultez?",
+        "ar": "هل لديك أي آفات أو احمرار أو مشاكل في جلدك تعتقد أنها مرتبطة بالحالة التي جئت من أجلها؟",
+        "dz_ar": "عندك شي حبوب ولا حمورية ولا مشكل في جلدك تظن عندو علاقة بالحالة اللي جيت عليها؟",
+        "dz_lat": "3andek chi 7boub wla 7moriya wla mochkil f jeldek tdhenn 3andou 3ala9a b l7ala li jit 3liha?"
+      }
+    },
+    "lesions_peau_couleur": {
+      "evidence_code": "E_130",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "What color is the rash?",
+        "fr": "De quelle couleur sont les lésions?",
+        "ar": "ما لون الطفح الجلدي؟",
+        "dz_ar": "الحبوب واش من لون؟",
+        "dz_lat": "l7boub wach men loun?"
+      }
+    },
+    "lesions_peau_desquame": {
+      "evidence_code": "E_131",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do your lesions peel off?",
+        "fr": "Est-ce que vos lésions pèlent (morceaux de peau qui se détachent)?",
+        "ar": "هل تتقشر آفاتك الجلدية؟",
+        "dz_ar": "الحبوب تاعك يتقشرو؟",
+        "dz_lat": "l7boub ta3ek yet9echrou?"
+      }
+    },
+    "lesions_peau_elevee": {
+      "evidence_code": "E_132",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the rash swollen?",
+        "fr": "La ou les lésions sont-elles surélevées?",
+        "ar": "هل الطفح الجلدي منتفخ؟",
+        "dz_ar": "الحبوب منفوخين (طالعين على الجلد)؟",
+        "dz_lat": "l7boub mnefkhin (tal3in 3la jjeld)?"
+      }
+    },
+    "lesions_peau_endroitducorps": {
+      "evidence_code": "E_133",
+      "type": "M",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Where is the affected region located?",
+        "fr": "À quel endroit est situé chaque lésion?",
+        "ar": "أين تقع المنطقة المصابة؟",
+        "dz_ar": "وين راهي البلاصة اللي فيها المشكل؟",
+        "dz_lat": "win rahi lblasa li fiha lmochkil?"
+      }
+    },
+    "lesions_peau_intens": {
+      "evidence_code": "E_134",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "How intense is the pain caused by the rash?",
+        "fr": "Quelle est l’intensité de la douleur causée par les lésions?",
+        "ar": "ما مدى شدة الألم الذي يسببه الطفح الجلدي؟",
+        "dz_ar": "قدّاش قوي الوجع اللي يديرهولك الحبوب؟",
+        "dz_lat": "9eddach 9wi lwja3 li ydirouhoulek l7boub?"
+      }
+    },
+    "lesions_peau_plusqu1cm": {
+      "evidence_code": "E_135",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the lesion (or are the lesions) larger than 1cm?",
+        "fr": "Est-ce que la ou les lésions sont plus grande que 1 cm?",
+        "ar": "هل الآفة (أو الآفات) أكبر من 1 سم؟",
+        "dz_ar": "الحبة (ولا الحبوب) أكبر من 1 سنتيم؟",
+        "dz_lat": "l7abba (wla l7boub) akbar men 1 cm?"
+      }
+    },
+    "lesions_peau_prurit": {
+      "evidence_code": "E_136",
+      "type": "C",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "How severe is the itching?",
+        "fr": "Quel est le niveau de la démangeaisons?",
+        "ar": "ما مدى شدة الحكة؟",
+        "dz_ar": "قدّاش قوية الحكة؟",
+        "dz_lat": "9eddach 9wiya l7okka?"
+      }
+    },
+    "limb deformity": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Does an arm or a leg have an abnormal shape after an injury?",
+        "fr": "Un bras ou une jambe a-t-il une forme anormale après une blessure?",
+        "ar": "هل يوجد تشوه ظاهر في ذراع أو ساق بعد إصابة؟",
+        "dz_ar": "يدك ولا رجلك راها معوجة ماشي كيما العادة من بعد ضربة؟",
+        "dz_lat": "yeddek wla rejlek raha m3awja machi kima l3ada men ba3d dharba?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there a visible acute limb deformity?"
+        }
+      ]
+    },
+    "limb pulselessness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "After the injury, is there no pulse in an arm or a leg?",
+        "fr": "Après la blessure, le pouls est-il absent dans un bras ou une jambe?",
+        "ar": "بعد الإصابة، هل النبض غائب في ذراع أو ساق؟",
+        "dz_ar": "من بعد الضربة، ما كانش نبض في اليد ولا الرجل؟",
+        "dz_lat": "men ba3d dharba, makanch nabd f lyed wla rrjel?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        }
+      ]
+    },
+    "low blood sugar": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your blood sugar low (hypoglycaemia)?",
+        "fr": "Votre taux de sucre dans le sang est-il bas (hypoglycémie)?",
+        "ar": "هل نسبة السكر في دمك منخفضة؟",
+        "dz_ar": "السكر تاعك راه هابط؟",
+        "dz_lat": "ssokkar ta3ek rah habet?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is hypoglycaemia present?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is hypoglycaemia known?"
+        }
+      ]
+    },
+    "low heart rate": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the heart rate below the low limit for the age (adult, below 60 beats per minute)?",
+        "fr": "La fréquence cardiaque est-elle en dessous de la limite basse pour l'âge (adulte, moins de 60 battements par minute)?",
+        "ar": "هل معدل ضربات القلب تحت الحد الأدنى للعمر (عند البالغ أقل من 60 نبضة في الدقيقة)؟",
+        "dz_ar": "دقات القلب تحت الحد تاع العمر (عند الكبير قل من 60 في الدقيقة)؟",
+        "dz_lat": "d9at l9alb ta7t l7add ta3 l3omr (3and lkbir 9al men 60 f d9i9a)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate below 60 or above 130 beats per minute?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate below 90 beats/min for age under 1 year?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate below 80 beats/min for age 1–4 years?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is heart rate below 70 beats/min for age 5 to under 12 years?"
+        }
+      ]
+    },
+    "low oxygen saturation": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the oxygen saturation (SpO2) below 92%?",
+        "fr": "La saturation en oxygène (SpO2) est-elle inférieure à 92 %?",
+        "ar": "هل تشبع الأكسجين (SpO2) أقل من 92%؟",
+        "dz_ar": "الأكسيجين (الساتوراسيون) تحت 92%؟",
+        "dz_lat": "l'oxygène (la saturation) ta7t 92%?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is SpO₂ below 92%?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is SpO₂ below 92%?"
+        }
+      ]
+    },
+    "low respiratory rate": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the respiratory rate below the low limit for the age (adult, below 10 breaths per minute)?",
+        "fr": "La fréquence respiratoire est-elle en dessous de la limite basse pour l'âge (adulte, moins de 10 respirations par minute)?",
+        "ar": "هل معدل التنفس تحت الحد الأدنى للعمر (عند البالغ أقل من 10 أنفاس في الدقيقة)؟",
+        "dz_ar": "التنفس تحت الحد تاع العمر (عند الكبير قل من 10 نفس في الدقيقة)؟",
+        "dz_lat": "tteneffous ta7t l7add ta3 l3omr (3and lkbir 9al men 10 nfes f d9i9a)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate below 10 or above 30 breaths per minute?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate in the WHO Low range for age under 1 year? Table value: 25 breaths/min."
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate in the WHO Low range for age 1–4 years? Table value: 20 breaths/min."
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is respiratory rate in the WHO Low range for age 5 to under 12 years? Table value: 10 breaths/min."
+        }
+      ]
+    },
+    "low temperature": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your temperature below 36°C?",
+        "fr": "Votre température est-elle inférieure à 36 °C?",
+        "ar": "هل درجة حرارتك أقل من 36 درجة مئوية؟",
+        "dz_ar": "الحرارة تاعك تحت 36؟",
+        "dz_lat": "l7rara ta3ek ta7t 36?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is temperature below 36°C or above 39°C?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "For an infant younger than 2 months, is temperature below 36°C or above 39°C?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is temperature below 36°C or above 39°C?"
+        }
+      ]
+    },
+    "melena": {
+      "evidence_code": "E_140",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you recently had stools that were black (like coal)?",
+        "fr": "Avez-vous eu récemment des selles noires comme du charbon?",
+        "ar": "هل كان برازك أسود (مثل الفحم) مؤخرا؟",
+        "dz_ar": "هاد الأيام خرجلك البراز كحل (كيما الفحم)؟",
+        "dz_lat": "had liyamat kherjlek lbraz k7al (kima lfa7am)?"
+      }
+    },
+    "mouth mass": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a lump in your mouth?",
+        "fr": "Avez-vous une masse (une boule) dans la bouche?",
+        "ar": "هل لديك كتلة في فمك؟",
+        "dz_ar": "عندك شي كويرة في فمك؟",
+        "dz_lat": "3andek chi kwira f fommek?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        }
+      ]
+    },
+    "mouth swelling": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your mouth swollen?",
+        "fr": "Avez-vous un gonflement de la bouche?",
+        "ar": "هل لديك تورم في الفم؟",
+        "dz_ar": "فمك منفوخ؟",
+        "dz_lat": "fommek manfoukh?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        }
+      ]
+    },
+    "msk_dlr": {
+      "evidence_code": "E_144",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have diffuse (widespread) muscle pain?",
+        "fr": "Avez-vous des douleurs musculaires diffuses?",
+        "ar": "هل لديك ألم عضلي منتشر؟",
+        "dz_ar": "عندك وجع في العضلات في الجسم كامل؟",
+        "dz_lat": "3andek wja3 f l3adalat f jjesm kamel?"
+      }
+    },
+    "multiple injuries": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you injured in more than one part of your body?",
+        "fr": "Êtes-vous blessé à plusieurs endroits du corps?",
+        "ar": "هل أنت مصاب في أكثر من منطقة من جسمك؟",
+        "dz_ar": "راك مجروح في كثر من بلاصة في جسمك؟",
+        "dz_lat": "rak majrou7 f kter men blasa f jesmek?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Are injuries present in multiple body areas?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Are injuries present in multiple body areas?"
+        }
+      ]
+    },
+    "ménorr": {
+      "evidence_code": "E_145",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have very abundant or very long menstruation periods?",
+        "fr": "Avez-vous des menstruations très abondantes ou très longues?",
+        "ar": "هل الدورة الشهرية لديكِ غزيرة جدا أو طويلة جدا؟",
+        "dz_ar": "الدورة تاعك تجي قوية بزاف ولا تطوّل بزاف؟",
+        "dz_lat": "ddawra ta3ek tji 9wiya bezzaf wla ttawwel bezzaf?"
+      }
+    },
+    "nasal flaring": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "companion",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do the child's nostrils open wide with each breath?",
+        "fr": "Les narines de l'enfant s'écartent-elles à chaque respiration?",
+        "ar": "هل تتسع فتحتا أنف الطفل مع كل نفس؟",
+        "dz_ar": "منخار الطفل يتحلّو مع كل نفس؟",
+        "dz_lat": "mnakher tfel yet7ellou m3a kol nfes?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is nasal flaring or grunting present?"
+        }
+      ]
+    },
+    "nausee": {
+      "evidence_code": "E_148",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you feeling nauseous or do you feel like vomiting?",
+        "fr": "Avez-vous des nausées ou envie de vomir?",
+        "ar": "هل تشعر بالغثيان أو بالرغبة في التقيؤ؟",
+        "dz_ar": "قلبك راه يقلّب ولا تحس تحب ترجّع؟",
+        "dz_lat": "9albek rah y9alleb wla t7ess t7eb trajja3?"
+      }
+    },
+    "neck swelling": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your neck swollen?",
+        "fr": "Avez-vous un gonflement du cou?",
+        "ar": "هل لديك تورم في الرقبة؟",
+        "dz_ar": "رقبتك منفوخة؟",
+        "dz_lat": "r9ebtek manfoukha?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        }
+      ]
+    },
+    "needlestick exposure": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did a used needle prick you?",
+        "fr": "Vous êtes-vous piqué avec une aiguille déjà utilisée?",
+        "ar": "هل وخزتك إبرة مستعملة؟",
+        "dz_ar": "شكّتك شي إبرة مستعملة؟",
+        "dz_lat": "chekketek chi ibra mosta3mla?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Has there been exposure requiring time-sensitive prophylaxis, such as an animal bite or needlestick?"
+        }
+      ]
+    },
+    "newborn": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "companion",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the baby less than 8 days old?",
+        "fr": "Le bébé a-t-il moins de 8 jours?",
+        "ar": "هل عمر الرضيع أقل من 8 أيام؟",
+        "dz_ar": "البيبي عندو قل من 8 أيام؟",
+        "dz_lat": "lbébé 3andou 9al men 8 iyyam?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the infant younger than 8 days?"
+        }
+      ]
+    },
+    "obstipation": {
+      "evidence_code": "E_150",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you been able to pass stools or gas since your symptoms increased?",
+        "fr": "Passez-vous des selles ou des gaz depuis que vos symptômes sont pires?",
+        "ar": "هل استطعت التبرز أو إخراج الغازات منذ أن ازدادت أعراضك؟",
+        "dz_ar": "من نهار زادو عليك الأعراض، قدرت تروح للطواليط ولا تخرّج الريح؟",
+        "dz_lat": "men nhar zadou 3lik l a3rad, 9dert trou7 l toilette wla tkharrej rri7?"
+      }
+    },
+    "oedeme": {
+      "evidence_code": "E_151",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have swelling in one or more areas of your body?",
+        "fr": "Avez-vous de l’enflure à un ou plusieurs endroits sur votre corps?",
+        "ar": "هل لديك تورم في منطقة أو أكثر من جسمك؟",
+        "dz_ar": "عندك نفخ في بلاصة ولا كثر في جسمك؟",
+        "dz_lat": "3andek nfekh f blasa wla kter f jesmek?"
+      }
+    },
+    "oedeme_endroitducorps": {
+      "evidence_code": "E_152",
+      "type": "M",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Where is the swelling located?",
+        "fr": "À quel endroit est situé l’enflure?",
+        "ar": "أين يوجد التورم؟",
+        "dz_ar": "وين راه النفخ؟",
+        "dz_lat": "win rah nnfekh?"
+      }
+    },
+    "open fracture": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is there a broken bone that comes out through the skin?",
+        "fr": "Y a-t-il un os cassé qui sort à travers la peau?",
+        "ar": "هل يوجد عظم مكسور يخرج من الجلد؟",
+        "dz_ar": "كاين عظم مكسور خارج من الجلد؟",
+        "dz_lat": "kayen 3dham mkesser kharej men jjeld?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there an open fracture?"
+        }
+      ]
+    },
+    "pale": {
+      "evidence_code": "E_154",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your skin much paler than usual?",
+        "fr": "Avez-vous un teint beaucoup plus pâle que d’habitude?",
+        "ar": "هل بشرتك أكثر شحوبا بكثير من المعتاد؟",
+        "dz_ar": "جلدك راه مصفار بزاف كثر من العادة؟",
+        "dz_lat": "jeldek rah msoffar bezzaf kter men l3ada?"
+      }
+    },
+    "palpit": {
+      "evidence_code": "E_155",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",
+        "fr": "Avez-vous l’impression que votre coeur bat vite, de façon irrégulière ou ressentez-vous des palpitations?",
+        "ar": "هل تشعر أن قلبك ينبض بسرعة أو بشكل غير منتظم (يفوّت نبضة)، أو تشعر بخفقان؟",
+        "dz_ar": "تحس قلبك يضرب بالخف، ولا ماشي منظّم (يحبس نبضة)، ولا تحس بالخفقان؟",
+        "dz_lat": "t7ess 9albek yedrab bel khef, wla machi mnaddhem (y7bes nabda), wla t7ess b lkhaf9an?"
+      }
+    },
+    "paralysie_visage": {
+      "evidence_code": "E_156",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?",
+        "fr": "Avez-vous une faiblesse ou une paralysie d’un côté du visage, qui peut être encore présente ou complètement résolue?",
+        "ar": "هل أصبت بضعف أو شلل في جانب واحد من الوجه، سواء كان لا يزال موجودا أو زال تماما؟",
+        "dz_ar": "جاك ضعف ولا شلل في جيهة وحدة من وجهك، سواء مازال ولا راح كامل؟",
+        "dz_lat": "jak do3f wla chalal f jiha wa7da men wejhek, sawa2 mazal wla ra7 kamel?"
+      }
+    },
+    "paresthesies_bilat": {
+      "evidence_code": "E_157",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",
+        "fr": "Avez-vous présentement ou avez-vous eu récemment des engourdissements, une perte de sensibilité ou des fourmillements, dans les mains, les pieds et autour de la bouche?",
+        "ar": "هل شعرت مؤخرا بتنميل أو فقدان الإحساس أو وخز في الذراعين والساقين معا وحول الفم؟",
+        "dz_ar": "هاد الأيام حسيت بالتنمال ولا ما تحسش ولا النمل في يديك ورجليك الزوج وفي دور فمك؟",
+        "dz_lat": "had liyamat 7assit b tnemmil wla ma t7essch wla nmel f yeddik w rejlik ezzouj w f dour fommek?"
+      }
+    },
+    "pdc": {
+      "evidence_code": "E_159",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did you lose consciousness?",
+        "fr": "Avez-vous perdu conscience?",
+        "ar": "هل فقدت الوعي؟",
+        "dz_ar": "غابت عليك (فقدت الوعي)؟",
+        "dz_lat": "ghabet 3lik (fe9dt lwa3i)?"
+      }
+    },
+    "pedestrian injury": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did a vehicle hit you while you were walking?",
+        "fr": "Avez-vous été heurté par un véhicule pendant que vous marchiez?",
+        "ar": "هل صدمتك مركبة وأنت تمشي؟",
+        "dz_ar": "ضربتك طوموبيل وانت تمشي على رجليك؟",
+        "dz_lat": "dharbatek tomobil w nta temchi 3la rejlik?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was a pedestrian or cyclist hit by a vehicle?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was a pedestrian or cyclist hit by a vehicle?"
+        }
+      ]
+    },
+    "penetrating injury": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did a sharp object or a bullet go into your body?",
+        "fr": "Un objet pointu ou une balle a-t-il pénétré dans votre corps?",
+        "ar": "هل دخل جسمك جسم حاد أو رصاصة؟",
+        "dz_ar": "دخلت فيك شي حاجة حادة (موس) ولا رصاصة؟",
+        "dz_lat": "dekhlet fik chi 7aja 7adda (mous) wla rsasa?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was there penetrating trauma other than a controlled-bleeding injury distal to the knee or elbow?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was there penetrating trauma other than a controlled-bleeding injury distal to the knee or elbow?"
+        }
+      ]
+    },
+    "perte_appet": {
+      "evidence_code": "E_161",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you recently had a loss of appetite or do you get full more quickly then usually?",
+        "fr": "Avez-vous une perte d’appétit ou êtes-vous rassasié rapidement?",
+        "ar": "هل فقدت شهيتك مؤخرا، أو أصبحت تشبع أسرع من المعتاد؟",
+        "dz_ar": "هاد الأيام ما ولّيتش تشتهي الماكلة، ولا ولّيت تشبع بالخف كثر من العادة؟",
+        "dz_lat": "had liyamat ma wellitch tachtahi lmakla, wla wellit tchba3 bel khef kter men l3ada?"
+      }
+    },
+    "perte_poids": {
+      "evidence_code": "E_162",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you had an involuntary weight loss over the last 3 months?",
+        "fr": "Avez-vous eu une perte de poids involontaire dans les 3 derniers mois?",
+        "ar": "هل فقدت وزنا دون قصد خلال الأشهر الثلاثة الأخيرة؟",
+        "dz_ar": "نقصت في الميزان بلا ما تحب في هاد 3 شهور اللخرانين؟",
+        "dz_lat": "n9est f lmizan bla ma t7eb f had 3 chhour lekhranin?"
+      }
+    },
+    "pertes_vag": {
+      "evidence_code": "E_163",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you had any vaginal discharge?",
+        "fr": "Avez-vous des pertes vaginales?",
+        "ar": "هل لاحظتِ أي إفرازات مهبلية؟",
+        "dz_ar": "لاحظتي إفرازات من المهبل؟",
+        "dz_lat": "la7dhti des pertes (ifrazat men lmahbal)?"
+      }
+    },
+    "pls_irreg": {
+      "evidence_code": "E_164",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel your heart is beating very irregularly or in a disorganized pattern?",
+        "fr": "Sentez-vous que votre cœur bat de façon très irrégulière ou désorganisée?",
+        "ar": "هل تشعر أن قلبك ينبض بشكل غير منتظم جدا أو بطريقة مضطربة؟",
+        "dz_ar": "تحس قلبك يضرب بلا نظام كامل ولا مخلّط؟",
+        "dz_lat": "t7ess 9albek yedrab bla nidham kamel wla mkhallat?"
+      }
+    },
+    "poisoning": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you think that you are poisoned?",
+        "fr": "Pensez-vous être empoisonné?",
+        "ar": "هل تظن أنك تعرضت للتسمم؟",
+        "dz_ar": "تظن بلي راك متسمّم؟",
+        "dz_lat": "tdhenn belli rak mtsemmem?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is poisoning or ingestion, or dangerous chemical exposure, suspected?"
+        }
+      ]
+    },
+    "posttus_emesis": {
+      "evidence_code": "E_166",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did you vomit after coughing?",
+        "fr": "Avez-vous eu des vomissements après des quintes de toux?",
+        "ar": "هل تقيأت بعد السعال؟",
+        "dz_ar": "رجّعت من بعد الكحة؟",
+        "dz_lat": "rajja3t men ba3d lko77a?"
+      }
+    },
+    "pregnancy": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you pregnant?",
+        "fr": "Êtes-vous enceinte?",
+        "ar": "هل أنتِ حامل؟",
+        "dz_ar": "راكي بالحمل؟",
+        "dz_lat": "raki b l7mel?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is the person pregnant with no red pregnancy criterion?"
+        }
+      ]
+    },
+    "pregnancy complications": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you sent here for a complication of your pregnancy?",
+        "fr": "Avez-vous été adressée ici pour une complication de votre grossesse?",
+        "ar": "هل تمت إحالتكِ إلى هنا بسبب مضاعفات في حملكِ؟",
+        "dz_ar": "بعثوك لهنا على خاطر مشكل في الحمل تاعك؟",
+        "dz_lat": "b3atouk l hna 3la khater mochkil f l7mel ta3ek?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "During pregnancy, has the person been referred for complications?"
+        }
+      ]
+    },
+    "pregnancy trauma": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you pregnant, and did you have an injury (a fall, a hit or an accident)?",
+        "fr": "Êtes-vous enceinte, et avez-vous eu un traumatisme (chute, coup ou accident)?",
+        "ar": "هل أنتِ حامل وتعرضتِ لإصابة (سقوط أو ضربة أو حادث)؟",
+        "dz_ar": "راكي بالحمل وصرالك شي حادث (طحتي، تضربتي ولا أكسيدون)؟",
+        "dz_lat": "raki b l7mel w sralek chi 7adith (ti7ti, tedrebti wla accident)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, has trauma occurred?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, has trauma occurred?"
+        }
+      ]
+    },
+    "priapism": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a painful erection that does not go away?",
+        "fr": "Avez-vous une érection douloureuse qui ne disparaît pas?",
+        "ar": "هل لديك انتصاب مؤلم لا يزول؟",
+        "dz_ar": "عندك انتصاب يوجعك وما يروحش؟",
+        "dz_lat": "3andek intisab yoja3ek w ma yrou7ch?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there acute testicular or scrotal pain, or priapism?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there acute testicular or scrotal pain, or priapism?"
+        }
+      ]
+    },
+    "protu_langue": {
+      "evidence_code": "E_168",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have trouble keeping your tongue in your mouth?",
+        "fr": "Avez-vous de la difficulté à garder votre langue dans votre bouche?",
+        "ar": "هل تجد صعوبة في إبقاء لسانك داخل فمك؟",
+        "dz_ar": "يصعاب عليك تخلّي لسانك داخل فمك؟",
+        "dz_lat": "yes3ab 3lik tkhalli lsanek dakhel fommek?"
+      }
+    },
+    "prurit_nasal": {
+      "evidence_code": "E_169",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your nose or the back of your throat itchy?",
+        "fr": "Avez-vous le nez et/ou le palais qui pique?",
+        "ar": "هل تشعر بحكة في أنفك أو في مؤخرة حلقك؟",
+        "dz_ar": "نيفك ولا اللور تاع حلقك يحكّوك؟",
+        "dz_lat": "nifek wla llour ta3 7al9ek y7okkouk?"
+      }
+    },
+    "prurit_occ": {
+      "evidence_code": "E_170",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have severe itching in one or both eyes?",
+        "fr": "Avez-vous des démangeaisons importantes au niveau d’un oeil ou des 2 yeux simultanément?",
+        "ar": "هل لديك حكة شديدة في إحدى عينيك أو كلتيهما؟",
+        "dz_ar": "عين وحدة ولا الزوج يحكّوك بزاف؟",
+        "dz_lat": "3in wa7da wla zouj y7okkouk bezzaf?"
+      }
+    },
+    "psy_depers": {
+      "evidence_code": "E_171",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel like you are detached from your own body or your surroundings?",
+        "fr": "Avez-vous l’impression que vous êtes détaché de votre propre corps ou de l’environnement qui vous entoure?",
+        "ar": "هل تشعر أنك منفصل عن جسدك أو عن محيطك؟",
+        "dz_ar": "تحس روحك كيما راك برا جسمك ولا بعيد على واش راه دايرك؟",
+        "dz_lat": "t7ess rou7ek kima rak berra jesmek wla b3id 3la wach rah dayrek?"
+      }
+    },
+    "ptose": {
+      "evidence_code": "E_172",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a hard time opening/raising one or both eyelids?",
+        "fr": "Avez-vous de la misère à ouvrir/relever une ou les deux paupières?",
+        "ar": "هل تجد صعوبة في فتح أو رفع جفن واحد أو كلا الجفنين؟",
+        "dz_ar": "يصعاب عليك تحل ولا ترفد جفن واحد ولا الزوج؟",
+        "dz_lat": "yes3ab 3lik t7ell wla terfed jfen wa7ed wla zouj?"
+      }
+    },
+    "pyrosis": {
+      "evidence_code": "E_173",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",
+        "fr": "Avez-vous une sensation de brûlure partant du creux de l’estomac et remontant vers la bouche avec même parfois un goût amer associé?",
+        "ar": "هل تشعر بحرقة تبدأ في معدتك ثم تصعد إلى حلقك، وقد تكون مصحوبة بطعم مر في فمك؟",
+        "dz_ar": "عندك حرقة تبدا من المعدة وتطلع للحلق، ويمكن معاها طعم مرّ في فمك؟",
+        "dz_lat": "3andek 7ar9a tebda men lme3da w tetla3 l 7al9, w ymken m3aha ta3m morr f fommek?"
+      }
+    },
+    "rapid breathing": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you breathing very fast?",
+        "fr": "Respirez-vous très vite?",
+        "ar": "هل تتنفس بسرعة كبيرة؟",
+        "dz_ar": "راك تتنفس بالخف بزاف؟",
+        "dz_lat": "rak tetneffes bel khef bezzaf?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is breathing very fast or very slow?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is breathing very fast?"
+        }
+      ]
+    },
+    "rds_anorexie": {
+      "evidence_code": "E_174",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you been unintentionally losing weight or have you lost your appetite?",
+        "fr": "Avez-vous remarqué une perte de poids involontaire ou une perte d’appétit qui semble en lien avec votre consultation aujourd’hui?",
+        "ar": "هل كنت تفقد وزنك دون قصد، أو فقدت شهيتك؟",
+        "dz_ar": "راك تنقص في الميزان بلا ما تحب، ولا ما ولّيتش تشتهي الماكلة؟",
+        "dz_lat": "rak ten9oss f lmizan bla ma t7eb, wla ma wellitch tachtahi lmakla?"
+      }
+    },
+    "rds_deg": {
+      "evidence_code": "E_175",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",
+        "fr": "Avez-vous de la fatigue, un malaise généralisé, un inconfort vague, des douleurs musculaires diffuses ou une atteinte de votre état général en lien avec votre consultation aujourd’hui?",
+        "ar": "هل لاحظت تعبا جديدا، أو انزعاجا عاما وغامضا، أو آلاما عضلية منتشرة، أو تغيرا في حالتك العامة، له علاقة باستشارتك اليوم؟",
+        "dz_ar": "لاحظت عيا جديد، ولا قلقة عامة ما تعرفش منين، ولا وجع في العضلات في الجسم كامل، ولا حالتك العامة تبدّلت، وعندها علاقة باللي جيت عليه اليوم؟",
+        "dz_lat": "la7dhet 3ya jdid, wla 9al9a 3amma ma t3refch mnin, wla wja3 f l3adalat f jjesm kamel, wla 7altek l3amma tbeddlet, w 3andha 3ala9a b li jit 3lih lyoum?"
+      }
+    },
+    "rds_paralys_gen": {
+      "evidence_code": "E_176",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?",
+        "fr": "Avez-vous noté une faiblesse ou paralysie d’un ou plusieurs de vos membres ou au niveau du visage, encore présentes ou résolues?",
+        "ar": "هل عانيت سابقا، أو تعاني حاليا، من ضعف أو شلل في طرف أو أكثر من أطرافك أو في وجهك؟",
+        "dz_ar": "قبل ولا دروك، عندك ضعف ولا شلل في يد ولا رجل ولا كثر، ولا في وجهك؟",
+        "dz_lat": "9bel wla drouk, 3andek do3f wla chalal f yed wla rjel wla kter, wla f wejhek?"
+      }
+    },
+    "rds_paresthesie_gen": {
+      "evidence_code": "E_177",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",
+        "fr": "Avez-vous présentement ou avez-vous eu récemment des engourdissements, une perte de sensibilité ou des fourmillements, n’importe où sur votre le corps?",
+        "ar": "هل لديك حاليا، أو سبق أن كان لديك، تنميل أو فقدان الإحساس أو وخز في أي مكان من جسمك؟",
+        "dz_ar": "دروك ولا قبل، عندك التنمال ولا ما تحسش ولا النمل في شي بلاصة في جسمك؟",
+        "dz_lat": "drouk wla 9bel, 3andek tnemmil wla ma t7essch wla nmel f chi blasa f jesmek?"
+      }
+    },
+    "rds_sg": {
+      "evidence_code": "E_178",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed any unusual bleeding or bruising related to your consultation today?",
+        "fr": "Avez-vous remarqué des saignement ou des bleus inhabituels en lien avec votre consultation aujourd’hui?",
+        "ar": "هل لاحظت أي نزيف أو كدمات غير عادية لها علاقة باستشارتك اليوم؟",
+        "dz_ar": "لاحظت دم يخرج ولا زرقة في الجلد ماشي عادية، عندهم علاقة باللي جيت عليه اليوم؟",
+        "dz_lat": "la7dhet dem yokhroj wla zor9a f jjeld machi 3adiya, 3andhom 3ala9a b li jit 3lih lyoum?"
+      }
+    },
+    "rectorragie": {
+      "evidence_code": "E_179",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed light red blood or blood clots in your stool?",
+        "fr": "Avez-vous noté du sang rouge clair ou des caillots de sang dans vos selles?",
+        "ar": "هل لاحظت دما أحمر فاتحا أو جلطات دموية في برازك؟",
+        "dz_ar": "لاحظت دم أحمر فاتح ولا قطع تاع دم في البراز؟",
+        "dz_lat": "la7dhet dem 7mer fat7 wla 9ta3 ta3 dem f lbraz?"
+      }
+    },
+    "reduced alertness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the person less than fully alert (AVPU other than A)?",
+        "fr": "La personne est-elle moins que pleinement éveillée (AVPU autre que A)?",
+        "ar": "هل الشخص غير يقظ تماما (AVPU غير A)؟",
+        "dz_ar": "المريض ماشي فايق مليح (AVPU ماشي A)؟",
+        "dz_lat": "lmrid machi fay9 mli7 (AVPU machi A)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "high_risk_vitals",
+          "question": "Is AVPU anything other than A (Alert)?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "high_risk_vitals",
+          "question": "Is AVPU anything other than A (Alert)?"
+        }
+      ]
+    },
+    "regard_dévié": {
+      "evidence_code": "E_180",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you unable to control the direction of your eyes?",
+        "fr": "Êtes-vous incapable de contrôler la direction de votre regard?",
+        "ar": "هل أنت غير قادر على التحكم في اتجاه عينيك؟",
+        "dz_ar": "ما تقدرش تتحكم وين يشوفو عينيك؟",
+        "dz_lat": "ma t9derch tet7akkem win ychoufou 3inik?"
+      }
+    },
+    "rhino_clair": {
+      "evidence_code": "E_181",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have nasal congestion or a clear runny nose?",
+        "fr": "Avez-vous de la congestion nasale ou le nez qui coule clair?",
+        "ar": "هل لديك انسداد في الأنف أو سيلان أنفي شفاف؟",
+        "dz_ar": "نيفك مسدود ولا يسيل بالما الصافي؟",
+        "dz_lat": "nifek msdoud wla ysil b lma ssafi?"
+      }
+    },
+    "rhino_pur": {
+      "evidence_code": "E_182",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have greenish or yellowish nasal discharge?",
+        "fr": "Avez-vous un écoulement nasal coloré?",
+        "ar": "هل لديك إفرازات أنفية مخضرة أو مصفرة؟",
+        "dz_ar": "نيفك يخرّج حاجة خضرا ولا صفرا؟",
+        "dz_lat": "nifek ykharrej 7aja khadra wla safra?"
+      }
+    },
+    "selles_pale": {
+      "evidence_code": "E_188",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have pale stools and dark urine?",
+        "fr": "Avez-vous les selles pâles et les urines foncées?",
+        "ar": "هل برازك فاتح اللون وبولك داكن؟",
+        "dz_ar": "البراز تاعك فاتح (أبيض) والبول تاعك غامق؟",
+        "dz_lat": "lbraz ta3ek fat7 (byed) w lboul ta3ek ghame9?"
+      }
+    },
+    "sexual assault": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you sexually assaulted?",
+        "fr": "Avez-vous subi une agression sexuelle?",
+        "ar": "هل تعرضت لاعتداء جنسي؟",
+        "dz_ar": "تعرّضت لاعتداء جنسي؟",
+        "dz_lat": "t3arradt l i3tida2 jinsi?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Has sexual assault occurred?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Has sexual assault occurred?"
+        }
+      ]
+    },
+    "sialorhee": {
+      "evidence_code": "E_190",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed that you produce more saliva than usual?",
+        "fr": "Avez-vous noté que vous produisez plus de salive que d’habitude?",
+        "ar": "هل لاحظت أنك تفرز لعابا أكثر من المعتاد؟",
+        "dz_ar": "لاحظت بلي ولّى عندك الريق بزاف كثر من العادة؟",
+        "dz_lat": "la7dhet belli wella 3andek rri9 bezzaf kter men l3ada?"
+      }
+    },
+    "sleepiness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you very sleepy, or is it difficult for you to stay awake?",
+        "fr": "Êtes-vous très somnolent, ou avez-vous du mal à rester éveillé?",
+        "ar": "هل تشعر بنعاس شديد، أو يصعب عليك البقاء مستيقظا؟",
+        "dz_ar": "راك ناعس بزاف، ولا يصعاب عليك تبقى فايق؟",
+        "dz_lat": "rak na3es bezzaf, wla yes3ab 3lik tab9a fay9?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person confused, sleepy, or agitated as a sign of respiratory distress?"
+        }
+      ]
+    },
+    "slow breathing": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the person breathing very slowly?",
+        "fr": "La personne respire-t-elle très lentement?",
+        "ar": "هل يتنفس الشخص ببطء شديد؟",
+        "dz_ar": "المريض راه يتنفس بالشوية بزاف؟",
+        "dz_lat": "lmrid rah ytneffes bechwiya bezzaf?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is breathing very fast or very slow?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is breathing very fast?"
+        }
+      ]
+    },
+    "slow skin pinch": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "When you pinch the skin of the belly, does it go back very slowly?",
+        "fr": "Quand on pince la peau du ventre, revient-elle très lentement?",
+        "ar": "عند قرص جلد البطن، هل يعود ببطء شديد؟",
+        "dz_ar": "كي تقرص جلد الكرش، يرجع بالشوية بزاف؟",
+        "dz_lat": "ki t9ros jeld lkerch, yarja3 bechwiya bezzaf?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the skin pinch very slow?"
+        }
+      ]
+    },
+    "snake bite": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did a snake bite you?",
+        "fr": "Avez-vous été mordu par un serpent?",
+        "ar": "هل لدغتك أفعى؟",
+        "dz_ar": "قرصك حنش؟",
+        "dz_lat": "9arsek 7nech?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Has a snake bite occurred?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Has a snake bite occurred?"
+        }
+      ]
+    },
+    "spasme_trapeze": {
+      "evidence_code": "E_192",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?",
+        "fr": "Avez-vous l’impression qu’il y a des muscles spasmés ou endoloris, dans votre cou, qui vous empêchent de tourner votre tête d’un bord ou de l’autre?",
+        "ar": "هل تشعر أن تشنجات أو آلاما في عضلات رقبتك تمنعك من إدارة رأسك إلى جهة واحدة؟",
+        "dz_ar": "تحس بلي التشنج ولا الوجع في رقبتك ما يخلّيكش تدوّر راسك لجيهة؟",
+        "dz_lat": "t7ess belli ttachannoj wla lwja3 f r9ebtek ma ykhallikch tdawwer rassek l jiha?"
+      }
+    },
+    "spasmes_msk": {
+      "evidence_code": "E_193",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have annoying muscle spasms in your face, neck or any other part of your body?",
+        "fr": "Avez-vous des spasmes musculaires très incommodants au niveau du visage, du cou ou de tout autre endroit de votre corps?",
+        "ar": "هل لديك تشنجات عضلية مزعجة في وجهك أو رقبتك أو أي جزء آخر من جسمك؟",
+        "dz_ar": "عندك تشنجات في العضلات تقلقك، في وجهك ولا رقبتك ولا في بلاصة أخرى؟",
+        "dz_lat": "3andek tachannojat f l3adalat t9al9ek, f wejhek wla r9ebtek wla f blasa okhra?"
+      }
+    },
+    "stiff neck": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your neck stiff, so that you cannot bend your head forward?",
+        "fr": "Avez-vous la nuque raide, au point de ne pas pouvoir pencher la tête en avant?",
+        "ar": "هل رقبتك متيبسة بحيث لا تستطيع ثني رأسك إلى الأمام؟",
+        "dz_ar": "رقبتك قاسحة وما تقدرش تطيّح راسك لقدام؟",
+        "dz_lat": "r9ebtek 9as7a w ma t9derch ttayya7 rassek l9eddam?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there a stiff neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there altered mental status (confused, restless, continuously irritable, or lethargic) together with a stiff neck, hypothermia, or fever?"
+        }
+      ]
+    },
+    "stridor": {
+      "evidence_code": "E_194",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed a high pitched sound when breathing in?",
+        "fr": "Avez-vous noté un bruit respiratoire aigu surtout à l’inspiration?",
+        "ar": "هل لاحظت صوتا حادا عند الشهيق؟",
+        "dz_ar": "لاحظت صوت رقيق (صفير) كي تجبد النفس؟",
+        "dz_lat": "la7dhet sout r9i9 (sfir) ki tejbed nnfes?"
+      }
+    },
+    "sunken eyes": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do your eyes look sunken?",
+        "fr": "Vos yeux paraissent-ils enfoncés (creusés)?",
+        "ar": "هل تبدو عيناك غائرتين؟",
+        "dz_ar": "عينيك داخلين (غارقين)؟",
+        "dz_lat": "3inik dakhlin (ghar9in)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Are the eyes sunken?"
+        }
+      ]
+    },
+    "throat mass": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a lump in your throat?",
+        "fr": "Avez-vous une masse (une boule) dans la gorge?",
+        "ar": "هل لديك كتلة في حلقك؟",
+        "dz_ar": "عندك شي كويرة في حلقك؟",
+        "dz_lat": "3andek chi kwira f 7al9ek?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        }
+      ]
+    },
+    "throat swelling": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is your throat swollen?",
+        "fr": "Avez-vous un gonflement de la gorge?",
+        "ar": "هل لديك تورم في الحلق؟",
+        "dz_ar": "حلقك منفوخ؟",
+        "dz_lat": "7al9ek manfoukh?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        }
+      ]
+    },
+    "toux": {
+      "evidence_code": "E_201",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a cough?",
+        "fr": "Avez-vous de la toux?",
+        "ar": "هل لديك سعال؟",
+        "dz_ar": "عندك الكحة؟",
+        "dz_lat": "3andek lko77a?"
+      }
+    },
+    "toux_Aboy": {
+      "evidence_code": "E_202",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have a barking cough?",
+        "fr": "Avez-vous une toux aboyante?",
+        "ar": "هل لديك سعال نباحي؟",
+        "dz_ar": "عندك كحة كيما نباح الكلب؟",
+        "dz_lat": "3andek ko77a kima nbe7 lkelb?"
+      },
+      "question_en_dataset": "Does the person have a whooping cough?"
+    },
+    "toux_sev": {
+      "evidence_code": "E_203",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have intense coughing fits?",
+        "fr": "Avez-vous des quintes de toux intenses et dérangeantes?",
+        "ar": "هل تصيبك نوبات سعال شديدة؟",
+        "dz_ar": "تجيك نوبات تاع كحة قوية؟",
+        "dz_lat": "tjik nawbat ta3 ko77a 9wiya?"
+      }
+    },
+    "trauma": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you injured (a fall, a hit or an accident)?",
+        "fr": "Avez-vous été blessé (chute, coup ou accident)?",
+        "ar": "هل تعرضت لإصابة (سقوط أو ضربة أو حادث)؟",
+        "dz_ar": "تضربت ولا طحت ولا صرالك أكسيدون؟",
+        "dz_lat": "tedrabt wla ti7t wla sralek accident?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "With trauma, does the person have a bleeding disorder or take anticoagulants?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there other trauma or a burn without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "With trauma, does the child have a bleeding disorder or take anticoagulants?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there trauma or a burn without a red criterion?"
+        }
+      ]
+    },
+    "trismus": {
+      "evidence_code": "E_205",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?",
+        "fr": "Avez-vous soudainement de la difficulté ou une incapacité à ouvrir la bouche ou même de la douleur au niveau de la mâchoire lors de l’ouverture de celle-ci?",
+        "ar": "هل أصبحت فجأة تجد صعوبة أو عجزا عن فتح فمك، أو تشعر بألم في فكك عند فتحه؟",
+        "dz_ar": "فجأة ولّى يصعاب عليك ولا ما تقدرش تحل فمك، ولا يوجعك لحناك كي تحلّو؟",
+        "dz_lat": "fej2a wella yes3ab 3lik wla ma t9derch t7ell fommek, wla yoja3ek le7nak ki t7ellou?"
+      }
+    },
+    "ulcères_bouche": {
+      "evidence_code": "E_206",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have painful mouth ulcers or sores?",
+        "fr": "Avez-vous des ulcères ou des lésions ulcérées et douloureuses dans la bouche?",
+        "ar": "هل لديك تقرحات أو جروح مؤلمة في الفم؟",
+        "dz_ar": "عندك جراح ولا حبوب يوجعو في فمك؟",
+        "dz_lat": "3andek jra7 wla 7boub yoj3ou f fommek?"
+      }
+    },
+    "unresponsiveness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the person unresponsive?",
+        "fr": "La personne est-elle sans réaction?",
+        "ar": "هل الشخص لا يستجيب؟",
+        "dz_ar": "المريض ما يجاوبش (ما يتحركش كي تعيّطلو)؟",
+        "dz_lat": "lmrid ma yjawebch (ma yet7errekch ki t3ayyetlou)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person unresponsive?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the child unresponsive?"
+        }
+      ]
+    },
+    "unrestrained crash": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you in a vehicle crash without a seatbelt?",
+        "fr": "Avez-vous eu un accident de véhicule sans ceinture de sécurité?",
+        "ar": "هل تعرضت لحادث سير دون حزام الأمان؟",
+        "dz_ar": "درت أكسيدون وانت ما رابطش السمطة؟",
+        "dz_lat": "dert accident w nta ma rabetch ssemta?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was there a motor vehicle crash without a seatbelt?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was there a motor vehicle crash without a seatbelt?"
+        }
+      ]
+    },
+    "urgent surgery": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did a doctor tell you that you need an urgent operation?",
+        "fr": "Un médecin vous a-t-il dit que vous avez besoin d'une opération urgente?",
+        "ar": "هل أخبرك طبيب أنك تحتاج إلى عملية جراحية عاجلة؟",
+        "dz_ar": "قالك شي طبيب بلي لازمك عملية دغيا؟",
+        "dz_lat": "9alek chi tbib belli lazmek 3amaliya deghya?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there a known diagnosis requiring urgent surgical intervention?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there a known diagnosis requiring urgent surgical intervention?"
+        }
+      ]
+    },
+    "vehicle crash death": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Did another person in your vehicle die in the crash?",
+        "fr": "Une autre personne de votre véhicule est-elle décédée dans l'accident?",
+        "ar": "هل توفي شخص آخر كان معك في المركبة أثناء الحادث؟",
+        "dz_ar": "مات شي واحد آخر كان معاك في الطوموبيل في الأكسيدون؟",
+        "dz_lat": "mat chi wa7ed akhor kan m3ak f tomobil f l'accident?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Did another person in the same vehicle die at the scene?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Did another person in the same vehicle die at the scene?"
+        }
+      ]
+    },
+    "vehicle ejection": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you thrown out of the vehicle (or off a motorcycle) in the crash?",
+        "fr": "Avez-vous été éjecté du véhicule (ou de la moto) lors de l'accident?",
+        "ar": "هل قُذفت خارج المركبة (أو من الدراجة النارية) أثناء الحادث؟",
+        "dz_ar": "طرت برا الطوموبيل (ولا من الموطو) في الأكسيدون؟",
+        "dz_lat": "tert berra tomobil (wla men lmoto) f l'accident?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was anyone trapped or thrown from a vehicle, including a motorcycle?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was anyone trapped or thrown from a vehicle, including a motorcycle?"
+        }
+      ]
+    },
+    "vehicle entrapment": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Were you trapped in the vehicle after the crash?",
+        "fr": "Êtes-vous resté coincé dans le véhicule après l'accident?",
+        "ar": "هل علقت داخل المركبة بعد الحادث؟",
+        "dz_ar": "بقيت محبوس داخل الطوموبيل من بعد الأكسيدون؟",
+        "dz_lat": "b9it ma7bous dakhel tomobil men ba3d l'accident?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Was anyone trapped or thrown from a vehicle, including a motorcycle?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Was anyone trapped or thrown from a vehicle, including a motorcycle?"
+        }
+      ]
+    },
+    "violent behaviour": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the person violent?",
+        "fr": "La personne est-elle violente?",
+        "ar": "هل الشخص عنيف؟",
+        "dz_ar": "المريض راه عنيف (يضرب ولا يكسّر)؟",
+        "dz_lat": "lmrid rah 3nif (yedrab wla ykesser)?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person violent or aggressive?"
+        }
+      ]
+    },
+    "vo_sg": {
+      "evidence_code": "E_210",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you recently thrown up blood or something resembling coffee beans?",
+        "fr": "Avez-vous récemment remarqué du sang dans vos vomissements ou quelque chose qui ressemble à des grains de café?",
+        "ar": "هل تقيأت مؤخرا دما أو شيئا يشبه حبوب القهوة؟",
+        "dz_ar": "هاد الأيام رجّعت الدم ولا حاجة كيما حب القهوة؟",
+        "dz_lat": "had liyamat rajja3t eddem wla 7aja kima 7abb l9ahwa?"
+      }
+    },
+    "vo_violent": {
+      "evidence_code": "E_211",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you vomited several times or have you made several efforts to vomit?",
+        "fr": "Avez-vous eu plusieurs vomissements ou fait plusieurs efforts pour vomir?",
+        "ar": "هل تقيأت عدة مرات، أو حاولت التقيؤ عدة مرات؟",
+        "dz_ar": "رجّعت بزاف المرات، ولا حاولت ترجّع بزاف المرات؟",
+        "dz_lat": "rajja3t bezzaf lmerrat, wla 7awelt trajja3 bezzaf lmerrat?"
+      }
+    },
+    "volume_parole": {
+      "evidence_code": "E_212",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed that the tone of your voice has become deeper, softer or hoarse?",
+        "fr": "Avez-vous remarqué que votre ton de voix a changé, soit diminué, s’est éteint ou est devenu plus grave?",
+        "ar": "هل لاحظت أن نبرة صوتك أصبحت أعمق أو أخفض أو مبحوحة؟",
+        "dz_ar": "لاحظت بلي صوتك ولّى غليظ ولا واطي ولا مبحوح؟",
+        "dz_lat": "la7dhet belli soutek wella ghlidh wla wati wla mab7ou7?"
+      }
+    },
+    "walking difficulty": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "patient",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are you unable to walk without help?",
+        "fr": "Êtes-vous incapable de marcher sans aide?",
+        "ar": "هل أنت غير قادر على المشي دون مساعدة؟",
+        "dz_ar": "ما تقدرش تمشي وحدك بلا ما يعاونوك؟",
+        "dz_lat": "ma t9derch temchi wa7dek bla ma y3awnouk?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person unable to talk or walk unaided?"
+        }
+      ]
+    },
+    "weak pulse": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "clinician",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the pulse weak?",
+        "fr": "Le pouls est-il faible?",
+        "ar": "هل النبض ضعيف؟",
+        "dz_ar": "النبض راه ضعيف؟",
+        "dz_lat": "nnabd rah dh3if?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the pulse both weak and fast?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the pulse both weak and fast?"
+        }
+      ]
+    },
+    "wheez": {
+      "evidence_code": "E_214",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Have you noticed a wheezing sound when you exhale?",
+        "fr": "Avez-vous noté un un son aigu lorsque vous sortez l’air de vos poumons?",
+        "ar": "هل لاحظت صوت صفير عند الزفير؟",
+        "dz_ar": "لاحظت صدرك يصفّر كي تخرّج النفس؟",
+        "dz_lat": "la7dhet sadrek ysaffar ki tkharrej nnfes?"
+      }
+    },
+    "ww_bouffe": {
+      "evidence_code": "E_215",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have symptoms that get worse after eating?",
+        "fr": "Avez-vous des symptômes qui sont pires après les repas?",
+        "ar": "هل لديك أعراض تزداد سوءا بعد الأكل؟",
+        "dz_ar": "الأعراض تاعك يزيدو كي تاكل؟",
+        "dz_lat": "l a3rad ta3ek yzidou ki takoul?"
+      }
+    },
+    "ww_bouger": {
+      "evidence_code": "E_216",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have pain that is increased with movement?",
+        "fr": "Avez-vous une douleur qui est pire lors des mouvements?",
+        "ar": "هل لديك ألم يزداد مع الحركة؟",
+        "dz_ar": "الوجع يزيد كي تتحرك؟",
+        "dz_lat": "lwja3 yzid ki tet7errek?"
+      }
+    },
+    "ww_dd": {
+      "evidence_code": "E_217",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are your symptoms worse when lying down and alleviated while sitting up?",
+        "fr": "Vos symptômes sont-ils pire en position couchée et améliorés en position assise?",
+        "ar": "هل تزداد أعراضك سوءا عند الاستلقاء وتخف عند الجلوس؟",
+        "dz_ar": "الأعراض يزيدو كي تتمدّ ويخفّو كي تقعد؟",
+        "dz_lat": "l a3rad yzidou ki tetmedd w ykheffou ki t9a3ed?"
+      }
+    },
+    "ww_effort": {
+      "evidence_code": "E_218",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have symptoms that are increased with physical exertion but alleviated with rest?",
+        "fr": "Avez-vous des symptômes qui sont pires lors de l’effort physique et soulagés par le repos?",
+        "ar": "هل لديك أعراض تزداد مع المجهود البدني وتخف مع الراحة؟",
+        "dz_ar": "الأعراض يزيدو كي تدير مجهود ويخفّو كي ترتاح؟",
+        "dz_lat": "l a3rad yzidou ki tdir jhad w ykheffou ki terta7?"
+      }
+    },
+    "ww_nuit": {
+      "evidence_code": "E_219",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are your symptoms more prominent at night?",
+        "fr": "Ressentez vous davantage vos symptômes la nuit?",
+        "ar": "هل تكون أعراضك أشد في الليل؟",
+        "dz_ar": "الأعراض تاعك يكونو قوية كثر في الليل؟",
+        "dz_lat": "l a3rad ta3ek ykounou 9wiya kter f lil?"
+      }
+    },
+    "ww_respi": {
+      "evidence_code": "E_220",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Do you have pain that is increased when you breathe in deeply?",
+        "fr": "Avez-vous une douleur qui est pire à l’inspiration profonde?",
+        "ar": "هل لديك ألم يزداد عندما تتنفس بعمق؟",
+        "dz_ar": "الوجع يزيد كي تجبد نفس قوي؟",
+        "dz_lat": "lwja3 yzid ki tejbed nfes 9wi?"
+      }
+    },
+    "ww_valsalva": {
+      "evidence_code": "E_221",
+      "type": "B",
+      "source": "DDXPlus",
+      "origin": "ddxplus",
+      "asked_to": "patient",
+      "status": {
+        "en": "source",
+        "fr": "source",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",
+        "fr": "Les symptômes ou la douleur sont-ils augmentés avec la toux, un effort comme lever un poids ou quand vous forcez pour aller à la selle?",
+        "ar": "هل تزداد الأعراض أو الألم مع السعال، أو مع مجهود مثل رفع شيء ثقيل، أو عند الدفع أثناء التبرز؟",
+        "dz_ar": "الأعراض ولا الوجع يزيدو كي تكح، ولا كي تدير مجهود كيما ترفد حاجة ثقيلة، ولا كي تزيّر في الطواليط؟",
+        "dz_lat": "l a3rad wla lwja3 yzidou ki tko7, wla ki tdir jhad kima terfed 7aja t9ila, wla ki tzayyer f toilette?"
+      }
+    },
+    "young infant": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "generated",
+      "asked_to": "companion",
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {
+        "en": "Is the baby between 8 days and 6 months old?",
+        "fr": "Le bébé a-t-il entre 8 jours et 6 mois?",
+        "ar": "هل عمر الرضيع بين 8 أيام و6 أشهر؟",
+        "dz_ar": "البيبي عندو بين 8 أيام و6 شهور؟",
+        "dz_lat": "lbébé 3andou bin 8 iyyam w 6 chhour?"
+      },
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is the infant aged from 8 days to 6 months?"
+        }
+      ]
+    },
+    "abdominal pain": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there acute chest or abdominal pain?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, is there severe abdominal pain?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, is there severe abdominal pain?"
+        }
+      ]
+    },
+    "active convulsions": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Are active convulsions occurring?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Are active convulsions occurring?"
+        }
+      ]
+    },
+    "acute general weakness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there acute general weakness?"
+        }
+      ]
+    },
+    "agitation": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person confused, sleepy, or agitated as a sign of respiratory distress?"
+        }
+      ]
+    },
+    "altered mental status": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there altered mental status?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, are there seizures or altered mental status?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there altered mental status or agitation without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there altered mental status (confused, restless, continuously irritable, or lethargic) together with a stiff neck, hypothermia, or fever?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there lethargy?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, are there seizures or altered mental status?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is the child restless, continuously irritable, or lethargic?"
+        }
+      ]
+    },
+    "breastfeeding difficulty": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the child unable to talk, eat, or breastfeed?"
+        }
+      ]
+    },
+    "chest pain": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there acute chest or abdominal pain?"
+        }
+      ]
+    },
+    "diarrhoea": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Does the person vomit everything or have ongoing diarrhoea?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there ongoing diarrhoea?"
+        }
+      ]
+    },
+    "drinking difficulty": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is the person unable to feed or drink?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Does the child drink poorly?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is the child unable to feed or drink?"
+        }
+      ]
+    },
+    "eating difficulty": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the child unable to talk, eat, or breastfeed?"
+        }
+      ]
+    },
+    "fainting": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Has there been recent fainting?"
+        }
+      ]
+    },
+    "feeding difficulty": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is the person unable to feed or drink?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Does the child drink poorly?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is the child unable to feed or drink?"
+        }
+      ]
+    },
+    "fever": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there hypothermia or fever?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there altered mental status (confused, restless, continuously irritable, or lethargic) together with a stiff neck, hypothermia, or fever?"
+        }
+      ]
+    },
+    "focal neurological deficit": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there an acute focal neurological complaint?"
+        }
+      ]
+    },
+    "headache": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there a headache?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, is there a severe headache?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, is there a severe headache?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there a headache without a red criterion?"
+        }
+      ]
+    },
+    "heavy bleeding": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is there heavy bleeding?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, is there heavy bleeding?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there heavy bleeding?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, is there heavy bleeding?"
+        }
+      ]
+    },
+    "limb numbness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        }
+      ]
+    },
+    "limb pain": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        }
+      ]
+    },
+    "limb swelling": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        }
+      ]
+    },
+    "limb weakness": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        }
+      ]
+    },
+    "malnutrition": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there visible severe wasting or oedema of both feet?"
+        }
+      ]
+    },
+    "neck mass": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there swelling or a mass of the mouth, throat, or neck?"
+        }
+      ]
+    },
+    "ongoing bleeding": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there ongoing bleeding that is not heavy bleeding?"
+        }
+      ]
+    },
+    "pallor": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there severe pallor without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is a limb pulseless, or painful and pale, weak, numb, or massively swollen after trauma?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there severe pallor without a red criterion?"
+        }
+      ]
+    },
+    "rash": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there a new rash worsening over hours or peeling, without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there a new rash worsening over hours or peeling, without a red criterion?"
+        }
+      ]
+    },
+    "respiratory distress": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person confused, sleepy, or agitated as a sign of respiratory distress?"
+        }
+      ]
+    },
+    "scrotal pain": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there acute testicular or scrotal pain, or priapism?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there acute testicular or scrotal pain, or priapism?"
+        }
+      ]
+    },
+    "seizure": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, are there seizures or altered mental status?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, are there seizures or altered mental status?"
+        }
+      ]
+    },
+    "severe pain": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there severe pain without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is there severe pain?"
+        }
+      ]
+    },
+    "speech difficulty": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "Is the person unable to talk or walk unaided?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is the child unable to talk, eat, or breastfeed?"
+        }
+      ]
+    },
+    "testicular pain": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there acute testicular or scrotal pain, or priapism?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "Is there acute testicular or scrotal pain, or priapism?"
+        }
+      ]
+    },
+    "visual changes": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "red",
+          "question": "During pregnancy, are there visual changes?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "red",
+          "question": "During pregnancy, are there visual changes?"
+        }
+      ]
+    },
+    "visual disturbance": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is there an acute visual disturbance?"
+        }
+      ]
+    },
+    "vomiting": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Does the person vomit everything or have ongoing diarrhoea?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Does the child vomit everything?"
+        }
+      ]
+    },
+    "wheezing": {
+      "evidence_code": null,
+      "type": null,
+      "source": "WHO",
+      "origin": "triage_rule",
+      "asked_to": null,
+      "rule_only": true,
+      "status": {
+        "en": "draft",
+        "fr": "draft",
+        "ar": "draft",
+        "dz_ar": "draft",
+        "dz_lat": "draft"
+      },
+      "question": {},
+      "who_criteria": [
+        {
+          "age_group": "adult_12_plus",
+          "level": "yellow",
+          "question": "Is wheezing present without a red criterion?"
+        },
+        {
+          "age_group": "child_under_12",
+          "level": "yellow",
+          "question": "Is wheezing present without a red criterion?"
+        }
+      ]
+    }
+  }
+}
