@@ -1,7 +1,7 @@
 """Tiny local page for testing the Voice213 KhasbhaSTT API.
 
 Put VOICE213_API_KEY=sk_live_... in a .env file next to this script, then:
-    python3 app.py
+    python3 api/app.py   (from STT-Model/; the .env goes in api/)
 and open http://localhost:8213
 """
 import json

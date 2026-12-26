@@ -1,0 +1,6 @@
+# Datasets, checkpoints and experiment logs are large: keep them out of git.
+data/
+outputs/
+checkpoints/
+runs/
+wandb/
