@@ -43,6 +43,7 @@ inputs give the same output bytes.
 | [E03](experiments/E03_ddxplus_symptom_summary/) | Symptom frequencies for each DDXPlus pathology | `results/DDXPlus/DDXPlus_Final_Symptoms.json` | final |
 | [E04](experiments/E04_symptom_lexicon/) | Multilingual symptom lexicon | `results/lexicon/` | draft |
 | [E05](experiments/E05_abstract_symptoms/) | Abstract form of each symptom: `concept {attribute: value}` | `results/abstract/` | draft |
+| [E06](experiments/E06_abstract_lexicon/) | Multilingual lexicon of the abstract forms, and a prototype matcher for pain | `results/abstract_lexicon/` | draft |
 
 Run all:
 
@@ -52,6 +53,7 @@ python3 experiments/E03_ddxplus_symptom_summary/build_ddxplus_symptom_summary.py
 python3 experiments/E04_symptom_lexicon/build_lexicon.py
 python3 experiments/E01_symptom_questions/build_questions.py
 python3 experiments/E05_abstract_symptoms/build_abstract.py
+python3 experiments/E06_abstract_lexicon/build_abstract_lexicon.py
 ```
 
 ## Tools

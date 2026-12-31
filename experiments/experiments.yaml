@@ -203,3 +203,43 @@ experiments:
     review:
       - scope: types, concepts and the keys in the "Keys to review" section of the report
         by: clinician
+
+  E06_abstract_lexicon:
+    title: Multilingual lexicon of the abstract forms
+    status: draft
+    description: >-
+      This experiment stores the words of each concept, each detail and each full
+      phrase of the abstract forms, for all the 187 keys. It also compares a
+      prototype matcher for pain (scripts/abstract_match.py) with
+      scripts/direct_match.py on test sentences.
+    script: experiments/E06_abstract_lexicon/build_abstract_lexicon.py
+    command: python3 experiments/E06_abstract_lexicon/build_abstract_lexicon.py
+    readme: experiments/E06_abstract_lexicon/README.md
+    inputs:
+      - path: results/lexicon/lexicon.json
+        role: Old lexicon (body parts, sides, scales, pain types, key phrases).
+      - path: results/abstract/abstract_symptoms.json
+        role: Abstract form of each key.
+      - path: experiments/E06_abstract_lexicon/pieces_source.yaml
+        role: New words for pain.
+      - path: experiments/E06_abstract_lexicon/symptoms_source.yaml
+        role: New words for the other symptoms.
+      - path: experiments/E06_abstract_lexicon/eval_cases.yaml
+        role: Test sentences, first set.
+      - path: experiments/E06_abstract_lexicon/eval_cases_2.yaml
+        role: Test sentences, second set.
+    outputs:
+      - path: results/abstract_lexicon/abstract_lexicon.json
+        role: The lexicon (translations only) in 5 languages.
+      - path: results/abstract_lexicon/matcher_helpers.json
+        role: Negations and settings, only for scripts/abstract_match.py.
+      - path: results/abstract_lexicon/lexicon_report.md
+        role: Counts, empty languages and words of two or more concepts.
+      - path: results/abstract_lexicon/pain_report.md
+        role: Comparison of the two matchers, and the old phrases that must stay.
+    parameters:
+      deterministic: true
+      external_calls: none
+    review:
+      - languages: [dz_ar, dz_lat]
+        by: native speaker of Algerian Darija
