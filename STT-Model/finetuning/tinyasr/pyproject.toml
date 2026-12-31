@@ -1,0 +1,30 @@
+# Training environment for TinyASR, kept apart from ../../pyproject.toml (the Qwen pipeline).
+# k2 is a compiled extension built against one exact torch + CUDA + Python, so those three are pinned together.
+# icefall is not installed: setup.sh clones it and the trainer finds it through --icefall-root.
+[project]
+name = "tinyasr-finetune"
+version = "0.1.0"
+requires-python = "==3.14.*"
+dependencies = [
+    "torch==2.15.0",
+    "k2==1.24.4.dev20261125+cuda13.2.torch2.15.0",
+    "lhotse<2",
+    "numba",
+    "sentencepiece",
+    "safetensors",
+    "soundfile",
+    "tensorboard",
+    "jiwer",
+    "kaldialign>=0.12.0",
+    "pypinyin>=0.56.0",
+    "urllib3>=2.8.1",
+    "numba-cuda[cu13]>=0.30.4",
+    "numpy<2.5",
+    "huggingface-hub>=2.9.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+k2 = { url = "https://huggingface.co/csukuangfj2/k2/resolve/main/ubuntu-cuda/1.24.4.dev20260625/k2-1.24.4.dev20261125+cuda13.2.torch2.15.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl" }

@@ -23,6 +23,7 @@ dependencies = [
     "qwen-asr>=0.0.6",
     "jiwer>=4.0.0",
     "ipywidgets>=8.1.9",
+    "nbconvert>=7.16",
 ]
 
 [project.scripts]

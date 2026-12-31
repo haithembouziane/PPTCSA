@@ -1,0 +1,61 @@
+--- a/zipformer_v9a/model.py
++++ b/zipformer_v9a/model.py
+@@ -270,6 +270,9 @@
+ 
+         # decoder_out: [B, S + 1, decoder_dim]
+         decoder_out = self.decoder(sos_y_padded)
++        ld = getattr(self, "lang_dec", None)  # per-language decoder vector, as zapformer_v10 and the TZF4+ runtime
++        if ld is not None and getattr(self, "_v5_lang", None) is not None:
++            decoder_out = decoder_out + ld(self._v5_lang).unsqueeze(1).to(decoder_out.dtype)
+ 
+         # Note: y does not start with SOS
+         # y_padded : [B, S]
+--- a/zipformer_v9a/train.py
++++ b/zipformer_v9a/train.py
+@@ -54,6 +54,7 @@
+ 
+ 
+ import argparse
++import os
+ import sys
+ import collections
+ import copy
+@@ -643,7 +644,7 @@
+             "batch_idx_train": 0,
+             "log_interval": 50,
+             "reset_interval": 200,
+-            "valid_interval": 3000,  # For the 100h subset, use 800
++            "valid_interval": int(os.environ.get("V5_VALID_INTERVAL", 3000)),  # For the 100h subset, use 800
+             # parameters for zipformer
+             "feature_dim": 80,
+             "subsampling_factor": 4,  # not passed in, this is fixed.
+@@ -1471,6 +1472,9 @@
+     # v5: language embedding (zero at start: the pretrained encoder is unchanged) and the output masks
+     model.lang_embed = nn.Embedding(16, int(params.encoder_dim.split(",")[0]))
+     nn.init.zeros_(model.lang_embed.weight)
++    if os.environ.get("V5_LANG_DEC") == "1":  # the shipped Arabic pack has a trained lang_dec; without it v5-init drops it
++        model.lang_dec = nn.Embedding(16, params.decoder_dim)
++        nn.init.zeros_(model.lang_dec.weight)
+     table = torch.full((len(LANGS), params.vocab_size), -1.0e4)
+     import os as _os
+     from v5tok import BASE as _BASE  # zipformer_v9a (2026-11-19, Arabic v1): dialect codes share the ar block (V5_TOK_ALIAS)
+@@ -1626,7 +1630,8 @@
+             args.v9_local_sampler = True  # the sampler of each rank then runs as a single-process sampler
+         else:
+             srcs = [_CS.from_jsonl_lazy(f).repeat() for f in mix]
+-        train_cuts = _CS.mux(*srcs, weights=list(mix.values()), seed=params.seed)
++        # lhotse's mux needs two or more sources; a single-source mix is just that source
++        train_cuts = srcs[0] if len(srcs) == 1 else _CS.mux(*srcs, weights=list(mix.values()), seed=params.seed)
+         # v5.7 end padding happens on the features (compute_loss), see _v5_pad_feats
+     elif params.full_libri:
+         train_cuts = librispeech.train_all_shuf_cuts()
+--- a/support/export_tzf.py
++++ b/support/export_tzf.py
+@@ -6,6 +6,7 @@
+ n_tensors x (u16 name_len, name, u8 ndim, ndim x u32 dims, pad to 4, f32 data), then the token table:
+ u32 n_tokens, n_tokens x (u16 len, utf-8 piece). Config values that are lists are stored as name.0, name.1, ...
+ """
++import os
+ import struct
+ import sys
+ 
