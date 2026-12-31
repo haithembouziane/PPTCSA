@@ -1,0 +1,28 @@
+{
+  "pathology": "Pneumonia",
+  "severity": 2,
+  "probability": 0.9996,
+  "next_symptom": "douleurxx_carac",
+  "alternatives": [
+    {
+      "pathology": "Bronchitis",
+      "severity": 2,
+      "probability": 0.0003
+    },
+    {
+      "pathology": "Spontaneous rib fracture",
+      "severity": 2,
+      "probability": 0.0
+    },
+    {
+      "pathology": "Ebola",
+      "severity": 1,
+      "probability": 0.0
+    },
+    {
+      "pathology": "Tuberculosis",
+      "severity": 2,
+      "probability": 0.0
+    }
+  ]
+}

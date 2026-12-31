@@ -1,0 +1,19 @@
+# DDXPlus patient files: over GitHub's 100 MB limit. See "Train it again" in README.md
+release_*_patients
+release_*_patients.zip
+
+# Made by compare_models.py; large, and can be rebuilt
+naive_bayes_model/model/lgbm.txt
+naive_bayes_model/model/logreg.joblib
+
+# Logs contain local paths
+*_log.txt
+
+# Videos describe the first models
+naive_bayes_model/videos/
+
+# Local files
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

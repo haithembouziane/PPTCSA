@@ -1,0 +1,482 @@
+{
+  "model": "Naive Bayes + age/sex",
+  "severity_patients_in_test": {
+    "1": 10193,
+    "2": 27389,
+    "3": 40483,
+    "4": 41587,
+    "5": 14877
+  },
+  "all_known": {
+    "patients": 134529,
+    "exact": 0.9978,
+    "group": 1.0,
+    "under_triage": 0.0021,
+    "over_triage": 0.0001,
+    "pathology_top1": 0.9972,
+    "severe_with_severe_in_top3": 1.0,
+    "by_true_severity": {
+      "1": {
+        "patients": 10193,
+        "exact": 1.0,
+        "under_triage": 0.0
+      },
+      "2": {
+        "patients": 27389,
+        "exact": 1.0,
+        "under_triage": 0.0
+      },
+      "3": {
+        "patients": 40483,
+        "exact": 1.0,
+        "under_triage": 0.0
+      },
+      "4": {
+        "patients": 41587,
+        "exact": 0.9931,
+        "under_triage": 0.0068
+      },
+      "5": {
+        "patients": 14877,
+        "exact": 0.9993,
+        "under_triage": 0.0
+      }
+    }
+  },
+  "known_5": {
+    "patients": 134529,
+    "exact": 0.9515,
+    "group": 0.9855,
+    "under_triage": 0.0329,
+    "over_triage": 0.0155,
+    "pathology_top1": 0.9308,
+    "severe_with_severe_in_top3": 1.0,
+    "by_true_severity": {
+      "1": {
+        "patients": 10193,
+        "exact": 0.9774,
+        "under_triage": 0.0226
+      },
+      "2": {
+        "patients": 27389,
+        "exact": 0.9772,
+        "under_triage": 0.0061
+      },
+      "3": {
+        "patients": 40483,
+        "exact": 0.9935,
+        "under_triage": 0.0051
+      },
+      "4": {
+        "patients": 41587,
+        "exact": 0.8721,
+        "under_triage": 0.0921
+      },
+      "5": {
+        "patients": 14877,
+        "exact": 0.9942,
+        "under_triage": 0.0
+      }
+    }
+  },
+  "known_1": {
+    "patients": 134529,
+    "exact": 0.4634,
+    "group": 0.6156,
+    "under_triage": 0.4654,
+    "over_triage": 0.0712,
+    "pathology_top1": 0.3491,
+    "severe_with_severe_in_top3": 0.7667,
+    "by_true_severity": {
+      "1": {
+        "patients": 10193,
+        "exact": 0.2221,
+        "under_triage": 0.7779
+      },
+      "2": {
+        "patients": 27389,
+        "exact": 0.4208,
+        "under_triage": 0.5599
+      },
+      "3": {
+        "patients": 40483,
+        "exact": 0.366,
+        "under_triage": 0.5631
+      },
+      "4": {
+        "patients": 41587,
+        "exact": 0.5177,
+        "under_triage": 0.398
+      },
+      "5": {
+        "patients": 14877,
+        "exact": 0.8205,
+        "under_triage": 0.0
+      }
+    }
+  },
+  "loop_from_1": {
+    "0": {
+      "patients": 1000,
+      "exact": 0.418,
+      "group": 0.586,
+      "under_triage": 0.519,
+      "over_triage": 0.063,
+      "pathology_top1": 0.309,
+      "severe_with_severe_in_top3": 0.7698,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.2346,
+          "under_triage": 0.7654
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.3571,
+          "under_triage": 0.6238
+        },
+        "3": {
+          "patients": 305,
+          "exact": 0.3377,
+          "under_triage": 0.5934
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.4519,
+          "under_triage": 0.4647
+        },
+        "5": {
+          "patients": 92,
+          "exact": 0.8696,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "1": {
+      "patients": 1000,
+      "exact": 0.52,
+      "group": 0.708,
+      "under_triage": 0.421,
+      "over_triage": 0.059,
+      "pathology_top1": 0.437,
+      "severe_with_severe_in_top3": 0.7835,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.5432,
+          "under_triage": 0.4568
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.4286,
+          "under_triage": 0.4667
+        },
+        "3": {
+          "patients": 305,
+          "exact": 0.518,
+          "under_triage": 0.4164
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.4487,
+          "under_triage": 0.5096
+        },
+        "5": {
+          "patients": 92,
+          "exact": 0.9565,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "3": {
+      "patients": 1000,
+      "exact": 0.752,
+      "group": 0.812,
+      "under_triage": 0.2,
+      "over_triage": 0.048,
+      "pathology_top1": 0.661,
+      "severe_with_severe_in_top3": 0.9278,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.7901,
+          "under_triage": 0.2099
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.6762,
+          "under_triage": 0.3095
+        },
+        "3": {
+          "patients": 305,
+          "exact": 0.7475,
+          "under_triage": 0.2131
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.75,
+          "under_triage": 0.1699
+        },
+        "5": {
+          "patients": 92,
+          "exact": 0.913,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "5": {
+      "patients": 1000,
+      "exact": 0.84,
+      "group": 0.882,
+      "under_triage": 0.114,
+      "over_triage": 0.046,
+      "pathology_top1": 0.777,
+      "severe_with_severe_in_top3": 0.9759,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.8025,
+          "under_triage": 0.1975
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.7905,
+          "under_triage": 0.1619
+        },
+        "3": {
+          "patients": 305,
+          "exact": 0.8492,
+          "under_triage": 0.1213
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.8462,
+          "under_triage": 0.0865
+        },
+        "5": {
+          "patients": 92,
+          "exact": 0.9348,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "10": {
+      "patients": 1000,
+      "exact": 0.933,
+      "group": 0.953,
+      "under_triage": 0.037,
+      "over_triage": 0.03,
+      "pathology_top1": 0.921,
+      "severe_with_severe_in_top3": 0.9828,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.9012,
+          "under_triage": 0.0988
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.981,
+          "under_triage": 0.0143
+        },
+        "3": {
+          "patients": 305,
+          "exact": 0.9279,
+          "under_triage": 0.0393
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.9006,
+          "under_triage": 0.0449
+        },
+        "5": {
+          "patients": 92,
+          "exact": 0.9783,
+          "under_triage": 0.0
+        }
+      }
+    }
+  },
+  "loop_from_5": {
+    "0": {
+      "patients": 1000,
+      "exact": 0.944,
+      "group": 0.98,
+      "under_triage": 0.036,
+      "over_triage": 0.02,
+      "pathology_top1": 0.922,
+      "severe_with_severe_in_top3": 1.0,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.9877,
+          "under_triage": 0.0123
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.9857,
+          "under_triage": 0.0048
+        },
+        "3": {
+          "patients": 305,
+          "exact": 0.9934,
+          "under_triage": 0.0066
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.8494,
+          "under_triage": 0.1026
+        },
+        "5": {
+          "patients": 92,
+          "exact": 0.9674,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "1": {
+      "patients": 1000,
+      "exact": 0.981,
+      "group": 0.997,
+      "under_triage": 0.017,
+      "over_triage": 0.002,
+      "pathology_top1": 0.969,
+      "severe_with_severe_in_top3": 1.0,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 0.9877,
+          "under_triage": 0.0123
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.9952,
+          "under_triage": 0.0048
+        },
+        "3": {
+          "patients": 305,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.9455,
+          "under_triage": 0.0481
+        },
+        "5": {
+          "patients": 92,
+          "exact": 1.0,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "3": {
+      "patients": 1000,
+      "exact": 0.994,
+      "group": 1.0,
+      "under_triage": 0.006,
+      "over_triage": 0.0,
+      "pathology_top1": 0.992,
+      "severe_with_severe_in_top3": 1.0,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "2": {
+          "patients": 210,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "3": {
+          "patients": 305,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.9808,
+          "under_triage": 0.0192
+        },
+        "5": {
+          "patients": 92,
+          "exact": 1.0,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "5": {
+      "patients": 1000,
+      "exact": 0.993,
+      "group": 0.999,
+      "under_triage": 0.006,
+      "over_triage": 0.001,
+      "pathology_top1": 0.993,
+      "severe_with_severe_in_top3": 0.9966,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.9905,
+          "under_triage": 0.0048
+        },
+        "3": {
+          "patients": 305,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.984,
+          "under_triage": 0.016
+        },
+        "5": {
+          "patients": 92,
+          "exact": 1.0,
+          "under_triage": 0.0
+        }
+      }
+    },
+    "10": {
+      "patients": 1000,
+      "exact": 0.995,
+      "group": 0.999,
+      "under_triage": 0.005,
+      "over_triage": 0.0,
+      "pathology_top1": 0.994,
+      "severe_with_severe_in_top3": 1.0,
+      "by_true_severity": {
+        "1": {
+          "patients": 81,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "2": {
+          "patients": 210,
+          "exact": 0.9952,
+          "under_triage": 0.0048
+        },
+        "3": {
+          "patients": 305,
+          "exact": 1.0,
+          "under_triage": 0.0
+        },
+        "4": {
+          "patients": 312,
+          "exact": 0.9872,
+          "under_triage": 0.0128
+        },
+        "5": {
+          "patients": 92,
+          "exact": 1.0,
+          "under_triage": 0.0
+        }
+      }
+    }
+  }
+}

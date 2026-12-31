@@ -1,0 +1,101 @@
+accessory muscle use
+active convulsions
+active labour
+acute general weakness
+aggressive behaviour
+agitation
+altered mental status
+animal bite
+anticoagulant use
+bleeding disorder
+breastfeeding difficulty
+burn injury
+capillary refill delay
+central cyanosis
+chemical exposure
+chest indrawing
+clinical concern
+cold extremities
+crush injury
+cyclist injury
+dehydration
+difficulty passing urine
+dislocation
+drinking difficulty
+eating difficulty
+ECG ischaemia
+fast pulse
+feeding difficulty
+focal neurological deficit
+grunting
+head nodding
+heart rate abnormality
+heavy bleeding
+high blood pressure
+high fall
+high heart rate
+high respiratory rate
+high temperature
+high-speed crash
+hypothermia
+ingestion
+inhalation injury
+limb deformity
+limb numbness
+limb pain
+limb pulselessness
+limb swelling
+limb weakness
+low blood sugar
+low heart rate
+low oxygen saturation
+low respiratory rate
+low temperature
+malnutrition
+mouth mass
+mouth swelling
+multiple injuries
+nasal flaring
+neck mass
+neck swelling
+needlestick exposure
+newborn
+ongoing bleeding
+open fracture
+pedestrian injury
+penetrating injury
+poisoning
+pregnancy
+pregnancy complications
+pregnancy trauma
+priapism
+rapid breathing
+rash
+reduced alertness
+respiratory distress
+scrotal pain
+severe pain
+sexual assault
+sleepiness
+slow breathing
+slow skin pinch
+snake bite
+speech difficulty
+stiff neck
+sunken eyes
+throat mass
+throat swelling
+trauma
+unresponsiveness
+unrestrained crash
+urgent surgery
+vehicle crash death
+vehicle ejection
+vehicle entrapment
+violent behaviour
+visual changes
+visual disturbance
+vomiting
+walking difficulty
+weak pulse
+young infant

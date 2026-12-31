@@ -1,0 +1,116 @@
+{
+  "features": 957,
+  "train_patients": 1025602,
+  "validate_all_evidence": {
+    "patients": 132448,
+    "top1_accuracy": 0.9968,
+    "top3_accuracy": 1.0,
+    "top5_accuracy": 1.0
+  },
+  "validate_initial_evidence_only": {
+    "patients": 132448,
+    "top1_accuracy": 0.1227,
+    "top3_accuracy": 0.1745,
+    "top5_accuracy": 0.2039
+  },
+  "test_all_evidence": {
+    "patients": 134529,
+    "top1_accuracy": 0.9972,
+    "top3_accuracy": 1.0,
+    "top5_accuracy": 1.0
+  },
+  "test_initial_evidence_only": {
+    "patients": 134529,
+    "top1_accuracy": 0.1274,
+    "top3_accuracy": 0.1794,
+    "top5_accuracy": 0.208
+  },
+  "question_loop_simulation_unknown_zero": {
+    "patients": 500,
+    "questions": 20,
+    "top_k_for_information_gain": 5,
+    "unknown_handling": "zero",
+    "share_of_questions_answered_yes": 0.0948,
+    "accuracy_after_q_questions": {
+      "0": {
+        "top1": 0.126,
+        "top3": 0.176,
+        "top5": 0.202
+      },
+      "1": {
+        "top1": 0.164,
+        "top3": 0.192,
+        "top5": 0.214
+      },
+      "3": {
+        "top1": 0.17,
+        "top3": 0.212,
+        "top5": 0.236
+      },
+      "5": {
+        "top1": 0.184,
+        "top3": 0.222,
+        "top5": 0.25
+      },
+      "10": {
+        "top1": 0.232,
+        "top3": 0.282,
+        "top5": 0.316
+      },
+      "15": {
+        "top1": 0.266,
+        "top3": 0.338,
+        "top5": 0.388
+      },
+      "20": {
+        "top1": 0.346,
+        "top3": 0.39,
+        "top5": 0.434
+      }
+    }
+  },
+  "question_loop_simulation_unknown_skip": {
+    "patients": 500,
+    "questions": 20,
+    "top_k_for_information_gain": 5,
+    "unknown_handling": "skip",
+    "share_of_questions_answered_yes": 0.1159,
+    "accuracy_after_q_questions": {
+      "0": {
+        "top1": 0.372,
+        "top3": 0.624,
+        "top5": 0.75
+      },
+      "1": {
+        "top1": 0.488,
+        "top3": 0.722,
+        "top5": 0.812
+      },
+      "3": {
+        "top1": 0.718,
+        "top3": 0.868,
+        "top5": 0.906
+      },
+      "5": {
+        "top1": 0.846,
+        "top3": 0.902,
+        "top5": 0.93
+      },
+      "10": {
+        "top1": 0.954,
+        "top3": 0.978,
+        "top5": 0.982
+      },
+      "15": {
+        "top1": 0.986,
+        "top3": 0.992,
+        "top5": 0.994
+      },
+      "20": {
+        "top1": 0.994,
+        "top3": 0.996,
+        "top5": 0.998
+      }
+    }
+  }
+}
